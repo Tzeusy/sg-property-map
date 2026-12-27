@@ -1,0 +1,9 @@
+{
+  "comment": "Read from the landing branch, never from the change being landed. The owner enables direct landing by setting enabled to true there.",
+  "enabled": false,
+  "remote": "origin",
+  "branch": "main",
+  "reviewRoute": "Open a pull request; see about/legends-and-lore/rfcs/0005-modular-boundaries-and-change-safety.md",
+  "allow": ["web/", "src/main/home_products/", "src/test/test_home_products.py", "src/test/test_map_assets.py"],
+  "deny": ["web/tools/", "web/landing.json", "web/budgets.json", "web/requirements.json", "web/package.json", "web/package-lock.json", "web/.npmrc", "web/vitest.config.ts", "web/eslint.config.js", "web/tsconfig.json", "web/vite.config.ts", "web/evidence/"]
+}

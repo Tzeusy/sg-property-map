@@ -1,0 +1,78 @@
+# Reusable template for amenity source-research scorecards.
+# Copy this file to docs/geodata/source-research/scorecards/<scorecard_id>.yaml
+# and fill all placeholder values.
+
+scorecard:
+  scorecard_id: "<YYYY-qN-or-date-id>"
+  created_at_utc: "<ISO8601>"
+  created_by_role: "<geo-data-platform>"
+  review:
+    cadence: "quarterly"
+    owner_role: "<geo-data-platform>"
+    reviewer_roles:
+      - "<backend-platform>"
+      - "<product-research>"
+    next_review_due: "<YYYY-MM-DD>"
+    unscheduled_review_triggers:
+      - "<primary freshness breach>"
+      - "<licensing or ToS change>"
+      - "<coverage regression>"
+      - "<endpoint deprecation notice>"
+      - "<material free-source improvement>"
+  paid_source_policy:
+    free_first_required: true
+    require_free_option_insufficiency_rationale: true
+    required_rationale_fields:
+      - "coverage_gap"
+      - "update_cadence_gap"
+      - "operational_reliability_gap"
+      - "cost_benefit_justification"
+  data_gov_sg_rate_limit_plan:
+    reference: "https://guide.data.gov.sg/developer-guide/api-overview/api-rate-limits"
+    api_key_env_var: "DATA_GOV_SG_API_KEY"
+    throttling:
+      requests_per_second_cap: 0.0
+      max_concurrent_requests_per_host: 2
+      scheduler_jitter_seconds: "<integer>"
+    retries:
+      transient_statuses: [408, 429, 500, 502, 503, 504]
+      max_attempts: 5
+      base_delay_seconds: 1
+      multiplier: 2
+      cap_seconds: 60
+      jitter: true
+    caching:
+      prefer_conditional_requests: true
+      response_ttl_hours: "<integer>"
+    safe_cadence:
+      collection_mode: "<bulk_snapshot_with_local_diff>"
+      minimum_refresh_interval_minutes: "<integer>"
+  validation_probes:
+    - probe_id: "<probe_id>"
+      description: "<what this probe validates>"
+      requires_env_var: "DATA_GOV_SG_API_KEY"
+      command: "<non-logging command>"
+      expected_outcome: "<assertion>"
+
+  families:
+    - family_id: "<train_stations|bus_stops|hawker_centres|shopping_malls|supermarkets>"
+      decision:
+        primary_source: "<source_key>"
+        fallback_source: "<source_key>"
+        selected_candidate_id: "<candidate_id>"
+        rationale: "<short decision summary>"
+        free_option_insufficiency_rationale: "<required only when selected primary is paid>"
+      candidates:
+        - candidate_id: "<candidate_id>"
+          source_key: "<stable_source_key>"
+          provider: "<provider_name>"
+          pricing: "<free|paid>"
+          source_type: "<api|bulk_dataset|commercial_api>"
+          scores:
+            cost_free_first: 0
+            scalability: 0
+            licensing: 0
+            update_cadence: 0
+            operational_reliability: 0
+          weighted_total: 0.0
+          notes: "<evidence summary>"

@@ -1,0 +1,9 @@
+[
+  {
+    "park_id": "PARK-001",
+    "park_name": "Sample Park",
+    "lat": 1.3129,
+    "lon": 103.8262,
+    "lifecycle_state": "operational"
+  }
+]

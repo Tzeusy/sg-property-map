@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build & Export Public Static Site"
+  short_description: "End-to-end data refresh, precomputation, and static site publish"
+  default_prompt: "Refresh all data sources and publish the static public site"

@@ -1,0 +1,44 @@
+name: Advisory Local Quality Gates
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch, tag, or SHA to verify
+        required: true
+        default: main
+      base_ref:
+        description: Base ref used to compute the exact-head change set
+        required: true
+        default: origin/main
+
+permissions:
+  contents: read
+
+jobs:
+  advisory-local-quality-gates:
+    name: Advisory Local Quality Gates
+    runs-on: [self-hosted, Linux, X64, tzeusy, docker]
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: ${{ inputs.ref }}
+          fetch-depth: 0
+      - name: Run the repository-owned local gate command
+        env:
+          BASE_REF: ${{ inputs.base_ref }}
+        run: |
+          uv run python scripts/run_local_quality_gates.py \
+            --base-ref "${BASE_REF}" \
+            --expect-head "$(git rev-parse HEAD)" \
+            --all \
+            --report-json build/local-quality-gates/advisory.json
+      - name: Upload advisory local-gate evidence
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: advisory-local-quality-gates
+          path: |
+            build/local-quality-gates/
+            build/supply-chain/
+          if-no-files-found: warn

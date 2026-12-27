@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-02-25T07:46:45Z",
+  "url": "https://eservice.ura.gov.sg/uraDataService/invokeUraDS/v1?service=PMI_Resi_Rental&refPeriod=25q1",
+  "http_status": 200,
+  "content_type": "application/json",
+  "notes": "URA Data Service rental transaction API response. Service: PMI_Resi_Rental, refPeriod: 25q1 (Q1 2025). Auth: AccessKey + daily Token (obtained from insertNewToken/v1). Trimmed to first 20 project groups with up to 10 rental records each. Full response had 2861 project groups."
+}

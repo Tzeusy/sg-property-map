@@ -1,0 +1,18 @@
+[
+  {
+    "mall_id": "M001",
+    "mall_name": "The Shoppes at Marina Bay Sands",
+    "address": "10 Bayfront Avenue",
+    "lat": 1.2839,
+    "lon": 103.8606,
+    "lifecycle_state": "operational"
+  },
+  {
+    "mall_id": "M002",
+    "mall_name": "Marina Square",
+    "address": "6 Raffles Boulevard",
+    "lat": 1.2912,
+    "lon": 103.8579,
+    "lifecycle_state": "operational"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "contract_id": "heatmap-filter-semantics-golden",
+  "schema_version": 1,
+  "property_class_cases": [
+    { "name": "private condominium", "property_type": "Condominium", "expected": "private" },
+    { "name": "private precedence", "property_type": "Executive Condominium", "expected": "private" },
+    { "name": "hdb room type", "property_type": "HDB 4-room", "expected": "hdb" },
+    { "name": "landed terrace", "property_type": "Terrace house", "expected": "landed" },
+    { "name": "unclassified shop house", "property_type": "Shop house", "expected": "other" },
+    { "name": "missing property type", "property_type": null, "expected": "other" }
+  ],
+  "room_count_cases": [
+    { "name": "hyphenated room", "property_type": "HDB 3-room", "room_count": 3, "expected": true },
+    { "name": "spaced room", "property_type": "HDB 3 room", "room_count": 3, "expected": true },
+    { "name": "bedroom", "property_type": "3 bedroom condo", "room_count": 3, "expected": true },
+    { "name": "br abbreviation", "property_type": "3br condo", "room_count": 3, "expected": true },
+    { "name": "different room count", "property_type": "HDB 4 room", "room_count": 3, "expected": false },
+    { "name": "missing property type", "property_type": null, "room_count": 3, "expected": false }
+  ],
+  "contract_date_range_cases": [
+    { "name": "lower bound inclusive", "contract_date": "2025-02-01", "contract_date_from": "2025-02-01", "contract_date_to": "2025-02-28", "expected": true },
+    { "name": "upper bound inclusive", "contract_date": "2025-02-28", "contract_date_from": "2025-02-01", "contract_date_to": "2025-02-28", "expected": true },
+    { "name": "before lower bound", "contract_date": "2025-01-31", "contract_date_from": "2025-02-01", "contract_date_to": "2025-02-28", "expected": false },
+    { "name": "after upper bound", "contract_date": "2025-03-01", "contract_date_from": "2025-02-01", "contract_date_to": "2025-02-28", "expected": false },
+    { "name": "missing contract date", "contract_date": null, "contract_date_from": "2025-02-01", "contract_date_to": "2025-02-28", "expected": false }
+  ],
+  "sqft_range_cases": [
+    { "name": "lower bound inclusive", "size_sqft": 700.0, "min": 700.0, "max": 900.0, "expected": true },
+    { "name": "positive half rounds away from zero", "size_sqft": 699.5, "min": 700.0, "max": 900.0, "expected": true },
+    { "name": "rounded lower boundary", "size_sqft": 699.65, "min": 700.0, "max": 900.0, "expected": true },
+    { "name": "below rounded lower boundary", "size_sqft": 699.49, "min": 700.0, "max": 900.0, "expected": false },
+    { "name": "rounded upper boundary", "size_sqft": 900.49, "min": 700.0, "max": 900.0, "expected": true },
+    { "name": "above rounded upper boundary", "size_sqft": 900.5, "min": 700.0, "max": 900.0, "expected": false },
+    { "name": "negative half rounds away from zero", "size_sqft": -0.5, "min": -1.0, "max": -1.0, "expected": true },
+    { "name": "negative one and a half rounds away from zero", "size_sqft": -1.5, "min": -2.0, "max": -2.0, "expected": true },
+    { "name": "missing sqft", "size_sqft": null, "min": 700.0, "max": 900.0, "expected": false }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "odata.metadata": "https://datamall2.mytransport.sg/ltaodataservice/$metadata#BusServices",
+  "value": [
+    {
+      "ServiceNo": "65",
+      "Operator": "SBST",
+      "Direction": 1,
+      "Category": "TRUNK",
+      "OriginCode": "64009",
+      "DestinationCode": "17009",
+      "AM_Peak_Freq": "06-08",
+      "AM_Offpeak_Freq": "09-15",
+      "PM_Peak_Freq": "06-10",
+      "PM_Offpeak_Freq": "09-15",
+      "LoopDesc": ""
+    },
+    {
+      "ServiceNo": "65",
+      "Operator": "SBST",
+      "Direction": 2,
+      "Category": "TRUNK",
+      "OriginCode": "17009",
+      "DestinationCode": "64009",
+      "AM_Peak_Freq": "06-08",
+      "AM_Offpeak_Freq": "09-15",
+      "PM_Peak_Freq": "06-10",
+      "PM_Offpeak_Freq": "09-15",
+      "LoopDesc": ""
+    },
+    {
+      "ServiceNo": "106",
+      "Operator": "SBST",
+      "Direction": 1,
+      "Category": "TRUNK",
+      "OriginCode": "64009",
+      "DestinationCode": "65009",
+      "AM_Peak_Freq": "07-09",
+      "AM_Offpeak_Freq": "10-15",
+      "PM_Peak_Freq": "07-10",
+      "PM_Offpeak_Freq": "10-15",
+      "LoopDesc": ""
+    }
+  ]
+}

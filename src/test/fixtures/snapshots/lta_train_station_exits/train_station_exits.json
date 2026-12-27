@@ -1,0 +1,68 @@
+[
+  {
+    "stn_name": "MACPHERSON MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.326679,
+    "lon": 103.889793
+  },
+  {
+    "stn_name": "MACPHERSON MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.325855,
+    "lon": 103.890666
+  },
+  {
+    "stn_name": "MACPHERSON MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.325482,
+    "lon": 103.890263
+  },
+  {
+    "stn_name": "TONGKANG LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.389379,
+    "lon": 103.886084
+  },
+  {
+    "stn_name": "TONGKANG LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.389180,
+    "lon": 103.885962
+  },
+  {
+    "stn_name": "RENJONG LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.386698,
+    "lon": 103.890409
+  },
+  {
+    "stn_name": "RENJONG LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.386814,
+    "lon": 103.890438
+  },
+  {
+    "stn_name": "BAKAU LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.388185,
+    "lon": 103.905446
+  },
+  {
+    "stn_name": "BAKAU LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.387841,
+    "lon": 103.905482
+  },
+  {
+    "stn_name": "MARINA BAY MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.276532,
+    "lon": 103.854398
+  },
+  {
+    "stn_name": "MARINA BAY MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.276658,
+    "lon": 103.854655
+  }
+]

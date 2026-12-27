@@ -1,0 +1,20 @@
+{
+"as_of": "2026-07-21",
+"items": [
+{"amenity_id": 1, "facility_type": "primary_school", "name": "SAMPLE PRIMARY SCHOOL 1", "lat": 1.332, "lon": 103.847, "status": "operational", "source_system": "invented", "sports_subtypes": []},
+{"amenity_id": 2, "facility_type": "secondary_school", "name": "SAMPLE SECONDARY SCHOOL 2", "lat": 1.3334, "lon": 103.851, "status": "operational", "source_system": "invented", "sports_subtypes": []},
+{"amenity_id": 3, "facility_type": "junior_college", "name": "SAMPLE JUNIOR COLLEGE 3", "lat": 1.3348, "lon": 103.855, "status": "operational", "source_system": "invented", "sports_subtypes": []},
+{"amenity_id": 4, "facility_type": "preschool", "name": "SAMPLE PRESCHOOL 4", "lat": 1.3362, "lon": 103.859, "status": "operational", "source_system": "invented", "sports_subtypes": []},
+{"amenity_id": 5, "facility_type": "childcare", "name": "SAMPLE CHILDCARE 5", "lat": 1.3376, "lon": 103.847, "status": "operational", "source_system": "invented", "sports_subtypes": []},
+{"amenity_id": 6, "facility_type": "hawker_centre", "name": "SAMPLE HAWKER CENTRE 6", "lat": 1.339, "lon": 103.851, "status": "operational", "source_system": "invented", "sports_subtypes": []},
+{"amenity_id": 7, "facility_type": "shopping_mall", "name": "SAMPLE SHOPPING MALL 7", "lat": 1.3404, "lon": 103.855, "status": "operational", "source_system": "invented", "sports_subtypes": []},
+{"amenity_id": 8, "facility_type": "supermarket", "name": "SAMPLE SUPERMARKET 8", "lat": 1.3418, "lon": 103.859, "status": "operational", "source_system": "invented", "sports_subtypes": []},
+{"amenity_id": 9, "facility_type": "hospital", "name": "SAMPLE HOSPITAL 9", "lat": 1.3432, "lon": 103.847, "status": "operational", "source_system": "invented", "sports_subtypes": []},
+{"amenity_id": 10, "facility_type": "police_station", "name": "SAMPLE POLICE STATION 10", "lat": 1.3446, "lon": 103.851, "status": "operational", "source_system": "invented", "sports_subtypes": []},
+{"amenity_id": 11, "facility_type": "park", "name": "SAMPLE PARK 11", "lat": 1.346, "lon": 103.855, "status": "operational", "source_system": "invented", "sports_subtypes": []},
+{"amenity_id": 12, "facility_type": "sports_facility", "name": "SAMPLE SPORTS FACILITY 12", "lat": 1.3474, "lon": 103.859, "status": "operational", "source_system": "invented", "sports_subtypes": ["swimming_pool", "gym"]},
+{"amenity_id": 13, "facility_type": "bus_stop", "name": "SAMPLE BUS STOP 13", "lat": 1.3488, "lon": 103.847, "status": "operational", "source_system": "invented", "sports_subtypes": []},
+{"amenity_id": 14, "facility_type": "bus_stop", "name": "SAMPLE BUS STOP 14", "lat": 1.3502, "lon": 103.851, "status": "operational", "source_system": "invented", "sports_subtypes": []},
+{"amenity_id": 15, "facility_type": "primary_school", "name": "SAMPLE PRIMARY SCHOOL 15", "lat": 1.3516, "lon": 103.855, "status": "operational", "source_system": "invented", "sports_subtypes": []}
+]
+}

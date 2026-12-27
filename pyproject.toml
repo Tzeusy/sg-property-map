@@ -1,0 +1,77 @@
+[project]
+name = "property-agent"
+version = "0.1.0"
+description = "Singapore static housing-price and preference map data pipeline and offline build"
+requires-python = ">=3.12"
+dependencies = [
+    "sqlalchemy==2.0.46",
+    "asyncpg>=0.30",
+    "psycopg[binary]>=3.2",
+    "alembic>=1.14",
+    "pydantic>=2.10",
+    "pydantic-settings>=2.7",
+    "rapidfuzz>=3.11",
+    "httpx[brotli]>=0.28",
+    "pyyaml>=6.0",
+    "opentelemetry-api>=1.20",
+    "opentelemetry-sdk>=1.20",
+    "opentelemetry-exporter-otlp-proto-http>=1.20",
+    "opentelemetry-instrumentation-sqlalchemy>=0.48b0",
+    "opentelemetry-instrumentation-httpx>=0.44b0",
+    "uuid-utils>=0.9",
+    "structlog>=24.1",
+    "pyshp==3.0.3",
+    "pyproj>=3.6",
+    "numpy>=2.4.3",
+    "geoalchemy2>=0.20.0",
+    "mapbox-vector-tile>=2.1",
+    "pmtiles>=3.4",
+    "shapely>=2.0",
+]
+
+[project.scripts]
+geo-baseline-load = "main.geodata.__main__:main"
+home-products-build = "main.home_products.__main__:main"
+map-assets-refresh = "main.home_products.assets:main"
+map-site-check = "main.home_products.__main__:check_main"
+public-map-export = "main.public_export.__main__:main"
+public-map-verify = "main.public_export.verify:main"
+
+[dependency-groups]
+dev = [
+    "pip-audit==2.10.0",
+    "pip-licenses==5.5.0",
+    "ruff>=0.9",
+    "ty==0.0.15",
+    "pytest>=8.3",
+    "pytest-asyncio>=0.25",
+    {include-group = "footprints"},
+]
+footprints = [
+    "mapbox-vector-tile>=2.1",
+    "pmtiles>=3.4",
+    "shapely>=2.0",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "SIM", "RUF"]
+
+[tool.pytest.ini_options]
+testpaths = ["src/test"]
+asyncio_mode = "auto"
+addopts = "-m 'not integration'"
+markers = [
+    "integration: tests that hit live external services (APIs)",
+    "slow: tests that are intentionally slow (network, browser, etc.)",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/main"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

@@ -1,0 +1,455 @@
+{
+  "api_key_present": false,
+  "captured_at_utc": "2026-03-17T03:21:34.969991+00:00",
+  "errors": {},
+  "probes": {
+    "hawker_centre_data_gov": {
+      "dataset_id": "d_4a086da0a5553be1d89383cd90d07ecd",
+      "http_status": 200,
+      "label": "hawker_centre",
+      "sample": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                103.80036727142618,
+                1.3069001323584224
+              ],
+              "type": "Point"
+            },
+            "properties": {
+              "ADDRESSBLOCKHOUSENUMBER": "31",
+              "ADDRESSBUILDINGNAME": "COMMONWEALTH CRESCENT MARKET",
+              "ADDRESSPOSTALCODE": "149644",
+              "ADDRESSSTREETNAME": "Commonwealth Crescent",
+              "ADDRESS_MYENV": "31, Commonwealth Crescent, Singapore 149644",
+              "AWARDED_DATE": null,
+              "DESCRIPTION": "HUP Rebuilding",
+              "EST_ORIGINAL_COMPLETION_DATE": "1965",
+              "FMEL_UPD_D": "20241211100036",
+              "HUP_COMPLETION_DATE": "18/08/2004",
+              "IMPLEMENTATION_DATE": null,
+              "INC_CRC": "40D5D8D44A44BFA9",
+              "INFO_ON_CO_LOCATORS": null,
+              "LANDXADDRESSPOINT": 24332.82477688,
+              "LANDYADDRESSPOINT": 32135.91866726,
+              "NAME": "Commonwealth Crescent Market",
+              "NUMBER_OF_COOKED_FOOD_STALLS": 39,
+              "OBJECTID": 119477,
+              "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1265167388780.jpg",
+              "STATUS": "Existing"
+            },
+            "type": "Feature"
+          },
+          {
+            "geometry": {
+              "coordinates": [
+                103.83218154655142,
+                1.2847855982150984
+              ],
+              "type": "Point"
+            },
+            "properties": {
+              "ADDRESSBLOCKHOUSENUMBER": "30",
+              "ADDRESSBUILDINGNAME": "TIONG BAHRU MARKET",
+              "ADDRESSPOSTALCODE": "168898",
+              "ADDRESSSTREETNAME": "Seng Poh Road",
+              "ADDRESS_MYENV": "30, Seng Poh Road, Singapore 168898",
+              "AWARDED_DATE": null,
+              "DESCRIPTION": "HUP Rebuilding",
+              "EST_ORIGINAL_COMPLETION_DATE": null,
+              "FMEL_UPD_D": "20241211100036",
+              "HUP_COMPLETION_DATE": "10/02/2006",
+              "IMPLEMENTATION_DATE": null,
+              "INC_CRC": "2AC5BFAA02772895",
+              "INFO_ON_CO_LOCATORS": null,
+              "LANDXADDRESSPOINT": 27873.45773709,
+              "LANDYADDRESSPOINT": 29690.58348755,
+              "NAME": "Tiong Bahru Market",
+              "NUMBER_OF_COOKED_FOOD_STALLS": 83,
+              "OBJECTID": 119478,
+              "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1262156378375.jpg",
+              "STATUS": "Existing"
+            },
+            "type": "Feature"
+          },
+          {
+            "geometry": {
+              "coordinates": [
+                103.863877615715,
+                1.303141753061011
+              ],
+              "type": "Point"
+            },
+            "properties": {
+              "ADDRESSBLOCKHOUSENUMBER": "505",
+              "ADDRESSBUILDINGNAME": "GOLDEN MILE FOOD CENTRE",
+              "ADDRESSPOSTALCODE": "199583",
+              "ADDRESSSTREETNAME": "Beach Road",
+              "ADDRESS_MYENV": "505, Beach Road, Singapore 199583",
+              "AWARDED_DATE": null,
+              "DESCRIPTION": "HUP Standard Upgrading",
+              "EST_ORIGINAL_COMPLETION_DATE": "1975",
+              "FMEL_UPD_D": "20241211100036",
+              "HUP_COMPLETION_DATE": "04/07/2002",
+              "IMPLEMENTATION_DATE": null,
+              "INC_CRC": "34F599BC64ED5790",
+              "INFO_ON_CO_LOCATORS": null,
+              "LANDXADDRESSPOINT": 31400.94255759,
+              "LANDYADDRESSPOINT": 31720.33301563,
+              "NAME": "Golden Mile Food Centre",
+              "NUMBER_OF_COOKED_FOOD_STALLS": 112,
+              "OBJECTID": 119479,
+              "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1262155571228.jpg",
+              "STATUS": "Existing"
+            },
+            "type": "Feature"
+          }
+        ]
+      },
+      "schema": {
+        "feature_keys": [
+          "geometry",
+          "properties",
+          "type"
+        ],
+        "format": "geojson",
+        "geometry_type_sample": "Point",
+        "property_keys": [
+          "ADDRESSBLOCKHOUSENUMBER",
+          "ADDRESSBUILDINGNAME",
+          "ADDRESSPOSTALCODE",
+          "ADDRESSSTREETNAME",
+          "ADDRESS_MYENV",
+          "AWARDED_DATE",
+          "DESCRIPTION",
+          "EST_ORIGINAL_COMPLETION_DATE",
+          "FMEL_UPD_D",
+          "HUP_COMPLETION_DATE",
+          "IMPLEMENTATION_DATE",
+          "INC_CRC",
+          "INFO_ON_CO_LOCATORS",
+          "LANDXADDRESSPOINT",
+          "LANDYADDRESSPOINT",
+          "NAME",
+          "NUMBER_OF_COOKED_FOOD_STALLS",
+          "OBJECTID",
+          "PHOTOURL",
+          "STATUS"
+        ],
+        "row_count": 129,
+        "top_level_keys": [
+          "features",
+          "name",
+          "type"
+        ]
+      },
+      "source": "data_gov_sg_api"
+    },
+    "shopping_mall_overpass": {
+      "label": "shopping_mall",
+      "sample": {
+        "elements": [
+          {
+            "id": 410463765,
+            "lat": 1.3080015,
+            "lon": 103.7883825,
+            "tags": {
+              "name": "The Star Vista",
+              "operator": "CapitaLand Ltd",
+              "shop": "mall"
+            },
+            "type": "node"
+          },
+          {
+            "id": 4233370769,
+            "lat": 1.2981814,
+            "lon": 103.8496472,
+            "tags": {
+              "name": "Bencoolen Underground Mall",
+              "shop": "mall"
+            },
+            "type": "node"
+          },
+          {
+            "id": 4233370770,
+            "lat": 1.2992237,
+            "lon": 103.8507551,
+            "tags": {
+              "name": "Bencoolen Underground Mall",
+              "shop": "mall"
+            },
+            "type": "node"
+          },
+          {
+            "id": 4682788852,
+            "lat": 1.3031334,
+            "lon": 103.9032312,
+            "tags": {
+              "name": "Katong V",
+              "shop": "mall"
+            },
+            "type": "node"
+          },
+          {
+            "id": 6440064328,
+            "lat": 1.331436,
+            "lon": 103.8685709,
+            "tags": {
+              "name": "The Poiz Centre",
+              "operator": "MCC Singapore",
+              "shop": "mall",
+              "website": "https://thepoizcentre.com.sg/"
+            },
+            "type": "node"
+          }
+        ]
+      },
+      "schema": {
+        "element_type_counts": {
+          "node": 5
+        },
+        "format": "overpass_json",
+        "row_count": 274,
+        "sample_tag_keys": [
+          "addr:city",
+          "addr:country",
+          "addr:housename",
+          "addr:housenumber",
+          "addr:postcode",
+          "addr:street",
+          "air_conditioning",
+          "bench",
+          "bin",
+          "building",
+          "building:levels",
+          "building:part",
+          "bus",
+          "check_date",
+          "currency:SGD",
+          "fixme",
+          "height",
+          "highway",
+          "image",
+          "level",
+          "lit",
+          "location",
+          "mapillary",
+          "name",
+          "name:en",
+          "name:zh",
+          "opening_hours",
+          "operator",
+          "payment:cash",
+          "payment:credit_cards",
+          "payment:debit_cards",
+          "public_transport",
+          "ref",
+          "route_ref",
+          "shelter",
+          "shop",
+          "source",
+          "tactile_paving",
+          "website",
+          "wheelchair",
+          "wikidata"
+        ],
+        "top_level_keys": [
+          "elements",
+          "generator",
+          "osm3s",
+          "version"
+        ]
+      },
+      "source": "osm_overpass"
+    },
+    "supermarket_data_gov": {
+      "dataset_id": "d_cac2c32f01960a3ad7202a99c27268a0",
+      "http_status": 200,
+      "label": "supermarket",
+      "sample": {
+        "features": [
+          {
+            "geometry": {
+              "coordinates": [
+                103.901262393433,
+                1.40230300615945,
+                0.0
+              ],
+              "type": "Point"
+            },
+            "properties": {
+              "Description": "<center><table><tr><th colspan='2' align='center'><em>Attributes</em></th></tr><tr bgcolor=\"#E3E3F3\"> <th>LIC_NAME</th> <td>LI LI CHENG SUPERMARKET (PUNGGOL) PTE. LTD.</td> </tr><tr bgcolor=\"\"> <th>BLK_HOUSE</th> <td>273C</td> </tr><tr bgcolor=\"#E3E3F3\"> <th>STR_NAME</th> <td>PUNGGOL PLACE</td> </tr><tr bgcolor=\"\"> <th>UNIT_NO</th> <td>884</td> </tr><tr bgcolor=\"#E3E3F3\"> <th>POSTCODE</th> <td>823273</td> </tr><tr bgcolor=\"\"> <th>LIC_NO</th> <td>NE12I65N000</td> </tr><tr bgcolor=\"#E3E3F3\"> <th>INC_CRC</th> <td>3DE8AF6E76F9D3D4</td> </tr><tr bgcolor=\"\"> <th>FMEL_UPD_D</th> <td>20171129183653</td> </tr></table></center>",
+              "Name": "kml_1"
+            },
+            "type": "Feature"
+          },
+          {
+            "geometry": {
+              "coordinates": [
+                103.870914035563,
+                1.31423937057047,
+                0.0
+              ],
+              "type": "Point"
+            },
+            "properties": {
+              "Description": "<center><table><tr><th colspan='2' align='center'><em>Attributes</em></th></tr><tr bgcolor=\"#E3E3F3\"> <th>LIC_NAME</th> <td>SHENG SIONG SUPERMARKET PTE LTD</td> </tr><tr bgcolor=\"\"> <th>BLK_HOUSE</th> <td>11</td> </tr><tr bgcolor=\"#E3E3F3\"> <th>STR_NAME</th> <td>UPPER BOON KENG ROAD</td> </tr><tr bgcolor=\"\"> <th>UNIT_NO</th> <td>901</td> </tr><tr bgcolor=\"#E3E3F3\"> <th>POSTCODE</th> <td>380011</td> </tr><tr bgcolor=\"\"> <th>LIC_NO</th> <td>E73010V000</td> </tr><tr bgcolor=\"#E3E3F3\"> <th>INC_CRC</th> <td>F361759A8261CD6E</td> </tr><tr bgcolor=\"\"> <th>FMEL_UPD_D</th> <td>20171129183653</td> </tr></table></center>",
+              "Name": "kml_2"
+            },
+            "type": "Feature"
+          },
+          {
+            "geometry": {
+              "coordinates": [
+                103.886365538231,
+                1.3733212172841,
+                0.0
+              ],
+              "type": "Point"
+            },
+            "properties": {
+              "Description": "<center><table><tr><th colspan='2' align='center'><em>Attributes</em></th></tr><tr bgcolor=\"#E3E3F3\"> <th>LIC_NAME</th> <td>COLD STORAGE SINGAPORE (1983) PTE LTD</td> </tr><tr bgcolor=\"\"> <th>BLK_HOUSE</th> <td>683</td> </tr><tr bgcolor=\"#E3E3F3\"> <th>STR_NAME</th> <td>HOUGANG AVENUE 8</td> </tr><tr bgcolor=\"\"> <th>UNIT_NO</th> <td>903</td> </tr><tr bgcolor=\"#E3E3F3\"> <th>POSTCODE</th> <td>530683</td> </tr><tr bgcolor=\"\"> <th>LIC_NO</th> <td>NE11909C000</td> </tr><tr bgcolor=\"#E3E3F3\"> <th>INC_CRC</th> <td>1DC69902E02077CE</td> </tr><tr bgcolor=\"\"> <th>FMEL_UPD_D</th> <td>20171129183653</td> </tr></table></center>",
+              "Name": "kml_3"
+            },
+            "type": "Feature"
+          }
+        ]
+      },
+      "schema": {
+        "feature_keys": [
+          "geometry",
+          "properties",
+          "type"
+        ],
+        "format": "geojson",
+        "geometry_type_sample": "Point",
+        "property_keys": [
+          "Description",
+          "Name"
+        ],
+        "row_count": 526,
+        "top_level_keys": [
+          "crs",
+          "features",
+          "type"
+        ]
+      },
+      "source": "data_gov_sg_api"
+    },
+    "supermarket_overpass": {
+      "label": "supermarket",
+      "sample": {
+        "elements": [
+          {
+            "id": 369123892,
+            "lat": 1.3856119,
+            "lon": 103.9025772,
+            "tags": {
+              "brand": "NTUC Fairprice",
+              "name": "NTUC Fairprice",
+              "operator": "NTUC FairPrice",
+              "shop": "supermarket"
+            },
+            "type": "node"
+          },
+          {
+            "id": 369127276,
+            "lat": 1.3794345,
+            "lon": 103.88795,
+            "tags": {
+              "name": "Giant",
+              "shop": "supermarket"
+            },
+            "type": "node"
+          },
+          {
+            "id": 369128055,
+            "lat": 1.3725281,
+            "lon": 103.8939238,
+            "tags": {
+              "brand": "NTUC Fairprice",
+              "name": "NTUC FairPrice",
+              "shop": "supermarket"
+            },
+            "type": "node"
+          },
+          {
+            "id": 369128171,
+            "lat": 1.3824983,
+            "lon": 103.893624,
+            "tags": {
+              "brand": "NTUC Fairprice",
+              "name": "NTUC Fairprice",
+              "operator": "NTUC",
+              "shop": "supermarket"
+            },
+            "type": "node"
+          },
+          {
+            "id": 369130468,
+            "lat": 1.3923199,
+            "lon": 103.904213,
+            "tags": {
+              "brand": "NTUC Fairprice",
+              "name": "NTUC FairPrice",
+              "shop": "supermarket",
+              "website": "https://www.fairprice.com.sg/"
+            },
+            "type": "node"
+          }
+        ]
+      },
+      "schema": {
+        "element_type_counts": {
+          "node": 5
+        },
+        "format": "overpass_json",
+        "row_count": 600,
+        "sample_tag_keys": [
+          "addr:city",
+          "addr:housenumber",
+          "addr:postcode",
+          "addr:street",
+          "addr:unit",
+          "branch",
+          "brand",
+          "brand:wikidata",
+          "brand:wikipedia",
+          "level",
+          "name",
+          "name:en",
+          "name:zh",
+          "note",
+          "opening_hours",
+          "operator",
+          "phone",
+          "shop",
+          "website",
+          "wheelchair"
+        ],
+        "top_level_keys": [
+          "elements",
+          "generator",
+          "osm3s",
+          "version"
+        ]
+      },
+      "source": "osm_overpass"
+    }
+  },
+  "retry_policy": {
+    "base_delay_seconds": 1.0,
+    "cap_seconds": 60.0,
+    "max_attempts": 5,
+    "multiplier": 2.0,
+    "transient_statuses": [
+      408,
+      429,
+      500,
+      502,
+      503,
+      504
+    ]
+  }
+}

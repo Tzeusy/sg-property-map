@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database & local data
+data/
+*.db
+
+# Dev logs
+logs/
+
+# Worktrees & local agent state
+.worktrees/
+state.json
+.coord
+.beads/
+.bv/
+.dolt/
+
+# Frontend / Node
+node_modules

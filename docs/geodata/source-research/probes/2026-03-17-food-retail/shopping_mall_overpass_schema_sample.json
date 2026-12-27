@@ -1,0 +1,117 @@
+{
+  "label": "shopping_mall",
+  "sample": {
+    "elements": [
+      {
+        "id": 410463765,
+        "lat": 1.3080015,
+        "lon": 103.7883825,
+        "tags": {
+          "name": "The Star Vista",
+          "operator": "CapitaLand Ltd",
+          "shop": "mall"
+        },
+        "type": "node"
+      },
+      {
+        "id": 4233370769,
+        "lat": 1.2981814,
+        "lon": 103.8496472,
+        "tags": {
+          "name": "Bencoolen Underground Mall",
+          "shop": "mall"
+        },
+        "type": "node"
+      },
+      {
+        "id": 4233370770,
+        "lat": 1.2992237,
+        "lon": 103.8507551,
+        "tags": {
+          "name": "Bencoolen Underground Mall",
+          "shop": "mall"
+        },
+        "type": "node"
+      },
+      {
+        "id": 4682788852,
+        "lat": 1.3031334,
+        "lon": 103.9032312,
+        "tags": {
+          "name": "Katong V",
+          "shop": "mall"
+        },
+        "type": "node"
+      },
+      {
+        "id": 6440064328,
+        "lat": 1.331436,
+        "lon": 103.8685709,
+        "tags": {
+          "name": "The Poiz Centre",
+          "operator": "MCC Singapore",
+          "shop": "mall",
+          "website": "https://thepoizcentre.com.sg/"
+        },
+        "type": "node"
+      }
+    ]
+  },
+  "schema": {
+    "element_type_counts": {
+      "node": 5
+    },
+    "format": "overpass_json",
+    "row_count": 274,
+    "sample_tag_keys": [
+      "addr:city",
+      "addr:country",
+      "addr:housename",
+      "addr:housenumber",
+      "addr:postcode",
+      "addr:street",
+      "air_conditioning",
+      "bench",
+      "bin",
+      "building",
+      "building:levels",
+      "building:part",
+      "bus",
+      "check_date",
+      "currency:SGD",
+      "fixme",
+      "height",
+      "highway",
+      "image",
+      "level",
+      "lit",
+      "location",
+      "mapillary",
+      "name",
+      "name:en",
+      "name:zh",
+      "opening_hours",
+      "operator",
+      "payment:cash",
+      "payment:credit_cards",
+      "payment:debit_cards",
+      "public_transport",
+      "ref",
+      "route_ref",
+      "shelter",
+      "shop",
+      "source",
+      "tactile_paving",
+      "website",
+      "wheelchair",
+      "wikidata"
+    ],
+    "top_level_keys": [
+      "elements",
+      "generator",
+      "osm3s",
+      "version"
+    ]
+  },
+  "source": "osm_overpass"
+}

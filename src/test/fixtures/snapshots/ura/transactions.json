@@ -1,0 +1,949 @@
+{
+  "Status": "Success",
+  "Message": "",
+  "Result": [
+    {
+      "street": "LADY HILL ROAD",
+      "x": "27107.4972",
+      "project": "SHANGRI-LA RESIDENCES",
+      "y": "32559.33503",
+      "rental": [
+        {
+          "areaSqm": "190-200",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "2100-2200",
+          "noOfBedRoom": "4",
+          "rent": 14000
+        },
+        {
+          "areaSqm": "170-180",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "1800-1900",
+          "noOfBedRoom": "NA",
+          "rent": 11370
+        },
+        {
+          "areaSqm": "190-200",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "2000-2100",
+          "noOfBedRoom": "4",
+          "rent": 14484
+        },
+        {
+          "areaSqm": "190-200",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "2000-2100",
+          "noOfBedRoom": "4",
+          "rent": 14484
+        },
+        {
+          "areaSqm": "150-160",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "1600-1700",
+          "noOfBedRoom": "NA",
+          "rent": 10728
+        }
+      ]
+    },
+    {
+      "street": "LIM TUA TOW ROAD",
+      "x": "32687.47201",
+      "project": "CASA RIVIERA",
+      "y": "37427.10251",
+      "rental": [
+        {
+          "areaSqm": "110-120",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "19",
+          "areaSqft": "1200-1300",
+          "noOfBedRoom": "NA",
+          "rent": 3700
+        }
+      ]
+    },
+    {
+      "street": "TANJONG RHU ROAD",
+      "x": "32570.66612",
+      "project": "TANJONG RIA CONDOMINIUM",
+      "y": "30989.74224",
+      "rental": [
+        {
+          "areaSqm": "110-120",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "15",
+          "areaSqft": "1200-1300",
+          "noOfBedRoom": "3",
+          "rent": 5650
+        },
+        {
+          "areaSqm": "120-130",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "15",
+          "areaSqft": "1300-1400",
+          "noOfBedRoom": "3",
+          "rent": 5000
+        },
+        {
+          "areaSqm": "110-120",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "15",
+          "areaSqft": "1200-1300",
+          "noOfBedRoom": "3",
+          "rent": 5700
+        },
+        {
+          "areaSqm": "50-60",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "15",
+          "areaSqft": "600-700",
+          "noOfBedRoom": "1",
+          "rent": 2850
+        },
+        {
+          "areaSqm": "50-60",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "15",
+          "areaSqft": "600-700",
+          "noOfBedRoom": "1",
+          "rent": 3000
+        },
+        {
+          "areaSqm": "70-80",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "15",
+          "areaSqft": "800-900",
+          "noOfBedRoom": "2",
+          "rent": 3800
+        },
+        {
+          "areaSqm": "50-60",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "15",
+          "areaSqft": "600-700",
+          "noOfBedRoom": "1",
+          "rent": 2800
+        },
+        {
+          "areaSqm": "120-130",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "15",
+          "areaSqft": "1300-1400",
+          "noOfBedRoom": "3",
+          "rent": 5900
+        }
+      ]
+    },
+    {
+      "street": "MARINE PARADE ROAD",
+      "x": "39140.90324",
+      "project": "TAIPAN GRAND",
+      "y": "32655.63524",
+      "rental": [
+        {
+          "areaSqm": "110-120",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "15",
+          "areaSqft": "1200-1300",
+          "noOfBedRoom": "3",
+          "rent": 4200
+        }
+      ]
+    },
+    {
+      "street": "ROSEWOOD DRIVE",
+      "x": "22726.02892",
+      "project": "ROSEWOOD SUITES",
+      "y": "45696.29803",
+      "rental": [
+        {
+          "areaSqm": "110-120",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "25",
+          "areaSqft": "1200-1300",
+          "noOfBedRoom": "3",
+          "rent": 3800
+        },
+        {
+          "areaSqm": "140-150",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "25",
+          "areaSqft": "1500-1600",
+          "noOfBedRoom": "4",
+          "rent": 6000
+        },
+        {
+          "areaSqm": "110-120",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "25",
+          "areaSqft": "1200-1300",
+          "noOfBedRoom": "3",
+          "rent": 4800
+        }
+      ]
+    },
+    {
+      "street": "WALLICH STREET",
+      "x": "29379.37798",
+      "project": "WALLICH RESIDENCE",
+      "y": "28835.93389",
+      "rental": [
+        {
+          "areaSqm": "150-160",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "02",
+          "areaSqft": "1600-1700",
+          "noOfBedRoom": "4",
+          "rent": 18000
+        },
+        {
+          "areaSqm": "50-60",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "02",
+          "areaSqft": "600-700",
+          "noOfBedRoom": "1",
+          "rent": 7500
+        },
+        {
+          "areaSqm": "100-110",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "02",
+          "areaSqft": "1000-1100",
+          "noOfBedRoom": "3",
+          "rent": 9200
+        },
+        {
+          "areaSqm": "70-80",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "02",
+          "areaSqft": "800-900",
+          "noOfBedRoom": "2",
+          "rent": 9000
+        },
+        {
+          "areaSqm": "120-130",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "02",
+          "areaSqft": "1300-1400",
+          "noOfBedRoom": "3",
+          "rent": 14500
+        },
+        {
+          "areaSqm": "120-130",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "02",
+          "areaSqft": "1300-1400",
+          "noOfBedRoom": "3",
+          "rent": 13500
+        },
+        {
+          "areaSqm": "150-160",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "02",
+          "areaSqft": "1600-1700",
+          "noOfBedRoom": "4",
+          "rent": 16000
+        },
+        {
+          "areaSqm": "80-90",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "02",
+          "areaSqft": "900-1000",
+          "noOfBedRoom": "2",
+          "rent": 10500
+        },
+        {
+          "areaSqm": "70-80",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "02",
+          "areaSqft": "800-900",
+          "noOfBedRoom": "2",
+          "rent": 9400
+        },
+        {
+          "areaSqm": "70-80",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "02",
+          "areaSqft": "800-900",
+          "noOfBedRoom": "2",
+          "rent": 10800
+        }
+      ]
+    },
+    {
+      "street": "ST. MICHAEL'S ROAD",
+      "x": "31474.68208",
+      "project": "RIVERSIDE MELODIES",
+      "y": "34398.78892",
+      "rental": [
+        {
+          "areaSqm": "130-140",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "12",
+          "areaSqft": "1400-1500",
+          "noOfBedRoom": "3",
+          "rent": 5000
+        },
+        {
+          "areaSqm": "130-140",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "12",
+          "areaSqft": "1400-1500",
+          "noOfBedRoom": "3",
+          "rent": 4900
+        }
+      ]
+    },
+    {
+      "street": "AKYAB ROAD",
+      "x": "29604.45558",
+      "project": "ONE AKYAB",
+      "y": "33879.32137",
+      "rental": [
+        {
+          "areaSqm": ">300",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "11",
+          "areaSqft": ">3000",
+          "noOfBedRoom": "5",
+          "rent": 5000
+        }
+      ]
+    },
+    {
+      "street": "EWE BOON ROAD",
+      "x": "27530.10736",
+      "project": "CLIFTEN",
+      "y": "33337.25117",
+      "rental": [
+        {
+          "areaSqm": "100-110",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "1100-1200",
+          "noOfBedRoom": "3",
+          "rent": 5300
+        }
+      ]
+    },
+    {
+      "street": "SIMS DRIVE",
+      "x": "33355.79502",
+      "project": "SIMS URBAN OASIS",
+      "y": "33501.83548",
+      "rental": [
+        {
+          "areaSqm": "60-70",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "14",
+          "areaSqft": "600-700",
+          "noOfBedRoom": "2",
+          "rent": 4000
+        },
+        {
+          "areaSqm": "70-80",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "14",
+          "areaSqft": "800-900",
+          "noOfBedRoom": "2",
+          "rent": 4000
+        },
+        {
+          "areaSqm": "40-50",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "14",
+          "areaSqft": "400-500",
+          "noOfBedRoom": "1",
+          "rent": 3100
+        },
+        {
+          "areaSqm": "40-50",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "14",
+          "areaSqft": "400-500",
+          "noOfBedRoom": "1",
+          "rent": 3400
+        },
+        {
+          "areaSqm": "40-50",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "14",
+          "areaSqft": "400-500",
+          "noOfBedRoom": "1",
+          "rent": 3300
+        },
+        {
+          "areaSqm": "50-60",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "14",
+          "areaSqft": "600-700",
+          "noOfBedRoom": "2",
+          "rent": 3700
+        },
+        {
+          "areaSqm": "50-60",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "14",
+          "areaSqft": "600-700",
+          "noOfBedRoom": "2",
+          "rent": 4200
+        },
+        {
+          "areaSqm": "40-50",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "14",
+          "areaSqft": "400-500",
+          "noOfBedRoom": "1",
+          "rent": 3300
+        },
+        {
+          "areaSqm": "50-60",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "14",
+          "areaSqft": "600-700",
+          "noOfBedRoom": "2",
+          "rent": 3950
+        },
+        {
+          "areaSqm": "50-60",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "14",
+          "areaSqft": "600-700",
+          "noOfBedRoom": "2",
+          "rent": 3700
+        }
+      ]
+    },
+    {
+      "street": "ENG KONG GARDEN",
+      "x": "21002.01118",
+      "project": "LANDED HOUSING DEVELOPMENT",
+      "y": "35147.07431",
+      "rental": [
+        {
+          "areaSqm": "200-250",
+          "leaseDate": "0325",
+          "propertyType": "Semi-Detached House",
+          "district": "21",
+          "areaSqft": "2500-3000",
+          "noOfBedRoom": "NA",
+          "rent": 8600
+        },
+        {
+          "areaSqm": "200-250",
+          "leaseDate": "0325",
+          "propertyType": "Terrace House",
+          "district": "21",
+          "areaSqft": "2000-2500",
+          "noOfBedRoom": "NA",
+          "rent": 9000
+        }
+      ]
+    },
+    {
+      "street": "ST. THOMAS WALK",
+      "x": "28387.02234",
+      "project": "SKYLINE 360 @ SAINT THOMAS WALK",
+      "y": "31020.7281",
+      "rental": [
+        {
+          "areaSqm": "160-170",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "09",
+          "areaSqft": "1700-1800",
+          "noOfBedRoom": "3",
+          "rent": 10500
+        },
+        {
+          "areaSqm": "190-200",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "09",
+          "areaSqft": "2100-2200",
+          "noOfBedRoom": "4",
+          "rent": 14000
+        },
+        {
+          "areaSqm": "160-170",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "09",
+          "areaSqft": "1700-1800",
+          "noOfBedRoom": "3",
+          "rent": 9500
+        },
+        {
+          "areaSqm": "190-200",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "09",
+          "areaSqft": "2100-2200",
+          "noOfBedRoom": "4",
+          "rent": 14000
+        },
+        {
+          "areaSqm": "160-170",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "09",
+          "areaSqft": "1700-1800",
+          "noOfBedRoom": "3",
+          "rent": 10000
+        }
+      ]
+    },
+    {
+      "street": "JALAN LAYANG LAYANG",
+      "x": "20671.38795",
+      "project": "LANDED HOUSING DEVELOPMENT",
+      "y": "36194.82608",
+      "rental": [
+        {
+          "areaSqm": "200-250",
+          "leaseDate": "0325",
+          "propertyType": "Semi-Detached House",
+          "district": "21",
+          "areaSqft": "2000-2500",
+          "noOfBedRoom": "NA",
+          "rent": 8550
+        }
+      ]
+    },
+    {
+      "street": "BISHAN STREET 25",
+      "x": "29348.17214",
+      "project": "CLOVER BY THE PARK",
+      "y": "37918.60246",
+      "rental": [
+        {
+          "areaSqm": "160-170",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "20",
+          "areaSqft": "1700-1800",
+          "noOfBedRoom": "4",
+          "rent": 8500
+        },
+        {
+          "areaSqm": "110-120",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "20",
+          "areaSqft": "1200-1300",
+          "noOfBedRoom": "3",
+          "rent": 5500
+        },
+        {
+          "areaSqm": "160-170",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "20",
+          "areaSqft": "1700-1800",
+          "noOfBedRoom": "4",
+          "rent": 7600
+        },
+        {
+          "areaSqm": "110-120",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "20",
+          "areaSqft": "1200-1300",
+          "noOfBedRoom": "3",
+          "rent": 5800
+        },
+        {
+          "areaSqm": "160-170",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "20",
+          "areaSqft": "1700-1800",
+          "noOfBedRoom": "4",
+          "rent": 6300
+        },
+        {
+          "areaSqm": "110-120",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "20",
+          "areaSqft": "1200-1300",
+          "noOfBedRoom": "3",
+          "rent": 6000
+        },
+        {
+          "areaSqm": "160-170",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "20",
+          "areaSqft": "1700-1800",
+          "noOfBedRoom": "4",
+          "rent": 7700
+        },
+        {
+          "areaSqm": "160-170",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "20",
+          "areaSqft": "1700-1800",
+          "noOfBedRoom": "4",
+          "rent": 6700
+        },
+        {
+          "areaSqm": "160-170",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "20",
+          "areaSqft": "1700-1800",
+          "noOfBedRoom": "4",
+          "rent": 7200
+        },
+        {
+          "areaSqm": "160-170",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "20",
+          "areaSqft": "1700-1800",
+          "noOfBedRoom": "4",
+          "rent": 8200
+        }
+      ]
+    },
+    {
+      "street": "JERVOIS CLOSE",
+      "x": "27076.28021",
+      "project": "ONE JERVOIS",
+      "y": "30581.35259",
+      "rental": [
+        {
+          "areaSqm": "120-130",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "1300-1400",
+          "noOfBedRoom": "3",
+          "rent": 7000
+        },
+        {
+          "areaSqm": "90-100",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "900-1000",
+          "noOfBedRoom": "2",
+          "rent": 5000
+        },
+        {
+          "areaSqm": "100-110",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "1000-1100",
+          "noOfBedRoom": "2",
+          "rent": 5000
+        },
+        {
+          "areaSqm": "90-100",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "900-1000",
+          "noOfBedRoom": "2",
+          "rent": 5300
+        },
+        {
+          "areaSqm": "90-100",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "900-1000",
+          "noOfBedRoom": "2",
+          "rent": 6400
+        },
+        {
+          "areaSqm": "90-100",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "1000-1100",
+          "noOfBedRoom": "2",
+          "rent": 5000
+        },
+        {
+          "areaSqm": "90-100",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "900-1000",
+          "noOfBedRoom": "2",
+          "rent": 5500
+        },
+        {
+          "areaSqm": "90-100",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "900-1000",
+          "noOfBedRoom": "2",
+          "rent": 5400
+        },
+        {
+          "areaSqm": ">300",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": ">3000",
+          "noOfBedRoom": "5",
+          "rent": 13750
+        },
+        {
+          "areaSqm": "90-100",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "10",
+          "areaSqft": "1000-1100",
+          "noOfBedRoom": "2",
+          "rent": 5400
+        }
+      ]
+    },
+    {
+      "street": "BROOKE ROAD",
+      "x": "35847.97962",
+      "project": "THE PALLADIUM",
+      "y": "31734.84519",
+      "rental": [
+        {
+          "areaSqm": "80-90",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "15",
+          "areaSqft": "800-900",
+          "noOfBedRoom": "2",
+          "rent": 5200
+        },
+        {
+          "areaSqm": "80-90",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "15",
+          "areaSqft": "800-900",
+          "noOfBedRoom": "2",
+          "rent": 4500
+        },
+        {
+          "areaSqm": "80-90",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "15",
+          "areaSqft": "800-900",
+          "noOfBedRoom": "2",
+          "rent": 5000
+        }
+      ]
+    },
+    {
+      "street": "CHENG SOON GARDEN",
+      "x": "21266.05597",
+      "project": "CHENG SOON GARDEN",
+      "y": "35267.65983",
+      "rental": [
+        {
+          "areaSqm": "150-200",
+          "leaseDate": "0125",
+          "propertyType": "Terrace House",
+          "district": "21",
+          "areaSqft": "1500-2000",
+          "noOfBedRoom": "NA",
+          "rent": 4500
+        }
+      ]
+    },
+    {
+      "street": "SEMBAWANG ROAD",
+      "x": "27138.667564372",
+      "project": "SEMBAWANG PARK",
+      "y": "45299.8198297278",
+      "rental": [
+        {
+          "areaSqm": "90-100",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "27",
+          "areaSqft": "900-1000",
+          "noOfBedRoom": "NA",
+          "rent": 3500
+        },
+        {
+          "areaSqm": "90-100",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "27",
+          "areaSqft": "1000-1100",
+          "noOfBedRoom": "NA",
+          "rent": 3500
+        }
+      ]
+    },
+    {
+      "street": "HOW SUN CLOSE",
+      "x": "33415.04046",
+      "project": "CRYSTAL DE AZURE",
+      "y": "36192.08637",
+      "rental": [
+        {
+          "areaSqm": "80-90",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "19",
+          "areaSqft": "900-1000",
+          "noOfBedRoom": "2",
+          "rent": 3300
+        }
+      ]
+    },
+    {
+      "street": "JURONG WEST CENTRAL 3",
+      "x": "13837.57573",
+      "project": "THE CENTRIS",
+      "y": "35714.86559",
+      "rental": [
+        {
+          "areaSqm": "120-130",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "22",
+          "areaSqft": "1300-1400",
+          "noOfBedRoom": "3",
+          "rent": 5200
+        },
+        {
+          "areaSqm": "120-130",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "22",
+          "areaSqft": "1300-1400",
+          "noOfBedRoom": "3",
+          "rent": 6400
+        },
+        {
+          "areaSqm": "110-120",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "22",
+          "areaSqft": "1200-1300",
+          "noOfBedRoom": "2",
+          "rent": 5000
+        },
+        {
+          "areaSqm": "140-150",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "22",
+          "areaSqft": "1500-1600",
+          "noOfBedRoom": "3",
+          "rent": 5300
+        },
+        {
+          "areaSqm": "80-90",
+          "leaseDate": "0325",
+          "propertyType": "Non-landed Properties",
+          "district": "22",
+          "areaSqft": "900-1000",
+          "noOfBedRoom": "2",
+          "rent": 4700
+        },
+        {
+          "areaSqm": "80-90",
+          "leaseDate": "0225",
+          "propertyType": "Non-landed Properties",
+          "district": "22",
+          "areaSqft": "900-1000",
+          "noOfBedRoom": "2",
+          "rent": 4700
+        },
+        {
+          "areaSqm": "80-90",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "22",
+          "areaSqft": "900-1000",
+          "noOfBedRoom": "2",
+          "rent": 4500
+        },
+        {
+          "areaSqm": "140-150",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "22",
+          "areaSqft": "1500-1600",
+          "noOfBedRoom": "2",
+          "rent": 4800
+        },
+        {
+          "areaSqm": "90-100",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "22",
+          "areaSqft": "1000-1100",
+          "noOfBedRoom": "3",
+          "rent": 5100
+        },
+        {
+          "areaSqm": "90-100",
+          "leaseDate": "0125",
+          "propertyType": "Non-landed Properties",
+          "district": "22",
+          "areaSqft": "1000-1100",
+          "noOfBedRoom": "3",
+          "rent": 5700
+        }
+      ]
+    }
+  ]
+}

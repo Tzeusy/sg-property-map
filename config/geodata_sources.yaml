@@ -1,0 +1,221 @@
+# geodata_sources.yaml — Core amenity source policies and baseline fixtures.
+#
+# Each dataset defines a primary source and optional fallback sources.
+# Primary sources use data_gov_sg_api when a viable dataset exists on
+# data.gov.sg, falling back to fixture_json when the API is unreachable.
+#
+# hawker_centre and sports_facility use data.gov.sg API
+# datasets as primary sources. bus_stop, bus_route, and bus_service use LTA
+# DataMall API.
+# shopping_mall uses the Wikipedia Singapore shopping-mall list as primary,
+# then geocodes each extracted mall name via the app's geocoding service
+# (OneMap first, Nominatim fallback). Fixture JSON remains as fallback.
+#
+# school uses the MOE school directory dataset on data.gov.sg as primary.
+# preschool and childcare use ECDA datasets on data.gov.sg as primary.
+# hospital uses a Wikipedia Singapore hospitals list as primary name extraction.
+# police_station uses a data.gov.sg dataset as primary. They keep fixture
+# fallbacks.
+#
+# park and supermarket come from OpenStreetMap, out of the map's basemap extract
+# (run map-assets-refresh first). SFA withdrew its supermarket list, and NParks
+# cut its parks list from 461 to 105. Their fixtures hold one or two invented
+# rows: "sample: true" keeps them out of every run except fixture-only ones.
+#
+# train_station uses the LTA-published shapefile (Aug 2025) as its primary
+# source, with the pre-generated fixture JSON as a fallback in case the
+# shapefile is unavailable.
+#
+# LTA DataMall dataset_id values are endpoint suffixes (BusStops, BusRoutes,
+# BusServices), NOT UUIDs.
+
+datasets:
+  train_station:
+    primary:
+      source_name: lta_train_stations_aug2025_shapefile
+      adapter: train_station
+      extraction_method: shapefile
+      path: config/geodata_baselines/raw/TrainStation_Aug2025/RapidTransitSystemStation.shp
+    fallbacks:
+      - source_name: lta_datamall_train_stations_fixture
+        adapter: train_station
+        extraction_method: fixture_json
+        path: config/geodata_baselines/train_stations.json
+
+  train_station_exit:
+    primary:
+      source_name: train_station_exit_feb2025_shapefile
+      adapter: train_station_exit
+      extraction_method: shapefile
+      path: config/geodata_baselines/raw/TrainStationExit_Feb2025/Train_Station_Exit_Layer.shp
+    fallbacks:
+      - source_name: train_station_exit_feb2025_fixture
+        adapter: train_station_exit
+        extraction_method: fixture_json
+        path: config/geodata_baselines/train_station_exits.json
+
+  bus_stop:
+    primary:
+      source_name: lta_datamall_bus_stops
+      adapter: bus_stop
+      extraction_method: lta_datamall_api
+      dataset_id: BusStops
+    fallbacks:
+      - source_name: lta_datamall_bus_stops_fixture
+        adapter: bus_stop
+        extraction_method: fixture_json
+        path: config/geodata_baselines/bus_stops.json
+
+  bus_route:
+    primary:
+      source_name: lta_datamall_bus_routes
+      adapter: bus_route
+      extraction_method: lta_datamall_api
+      dataset_id: BusRoutes
+    fallbacks:
+      - source_name: lta_datamall_bus_routes_fixture
+        adapter: bus_route
+        extraction_method: fixture_json
+        path: config/geodata_baselines/bus_routes.json
+
+  bus_service:
+    primary:
+      source_name: lta_datamall_bus_services
+      adapter: bus_service
+      extraction_method: lta_datamall_api
+      dataset_id: BusServices
+    fallbacks:
+      - source_name: lta_datamall_bus_services_fixture
+        adapter: bus_service
+        extraction_method: fixture_json
+        path: config/geodata_baselines/bus_services.json
+
+  hawker_centre:
+    primary:
+      source_name: data_gov_sg_hawker_centres
+      adapter: hawker_centre
+      extraction_method: data_gov_sg_api
+      dataset_id: d_4a086da0a5553be1d89383cd90d07ecd
+    fallbacks:
+      - source_name: data_gov_sg_hawker_centres_fixture
+        adapter: hawker_centre
+        extraction_method: fixture_json
+        path: config/geodata_baselines/hawker_centres.json
+
+  shopping_mall:
+    primary:
+      source_name: wikipedia_shopping_malls
+      adapter: shopping_mall
+      extraction_method: wikipedia_shopping_malls
+      dataset_id: https://en.wikipedia.org/wiki/List_of_shopping_malls_in_Singapore
+    fallbacks:
+      - source_name: onemap_themes_shopping_malls_fixture
+        adapter: shopping_mall
+        extraction_method: fixture_json
+        path: config/geodata_baselines/shopping_malls.json
+
+  supermarket:
+    primary:
+      source_name: openstreetmap_supermarkets
+      adapter: supermarket
+      extraction_method: basemap_places
+      path: build/map-assets
+    fallbacks:
+      - source_name: onemap_themes_supermarkets_fixture
+        adapter: supermarket
+        extraction_method: fixture_json
+        path: config/geodata_baselines/supermarkets.json
+        sample: true
+
+  sports_facility:
+    primary:
+      source_name: data_gov_sg_sports_facilities
+      adapter: sports_facility
+      extraction_method: data_gov_sg_api
+      dataset_id: d_2cfb0867cdeb2b7303068995699dc33b
+    fallbacks:
+      - source_name: data_gov_sg_sports_facilities_fixture
+        adapter: sports_facility
+        extraction_method: fixture_json
+        path: config/geodata_baselines/sports_facilities.json
+
+  school:
+    primary:
+      source_name: data_gov_sg_moe_schools
+      adapter: school
+      extraction_method: data_gov_sg_api
+      dataset_id: d_688b934f82c1059ed0a6993d2a829089
+    fallbacks:
+      - source_name: data_gov_sg_moe_schools_fixture
+        adapter: school
+        extraction_method: fixture_json
+        path: config/geodata_baselines/schools.json
+
+  preschool:
+    primary:
+      source_name: data_gov_sg_preschools
+      adapter: preschool
+      extraction_method: data_gov_sg_api
+      dataset_id: d_61eefab99958fd70e6aab17320a71f1c
+    fallbacks:
+      - source_name: data_gov_sg_preschools_fixture
+        adapter: preschool
+        extraction_method: fixture_json
+        path: config/geodata_baselines/preschools.json
+
+  childcare:
+    primary:
+      source_name: data_gov_sg_childcare_centres
+      adapter: childcare
+      extraction_method: data_gov_sg_api
+      dataset_id: d_5d668e3f544335f8028f546827b773b4
+    fallbacks:
+      - source_name: data_gov_sg_childcare_centres_fixture
+        adapter: childcare
+        extraction_method: fixture_json
+        path: config/geodata_baselines/childcare_centres.json
+
+  hospital:
+    primary:
+      source_name: wikipedia_hospitals
+      adapter: hospital
+      extraction_method: wikipedia_hospitals
+      dataset_id: https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore
+    fallbacks:
+      - source_name: wikipedia_hospitals_fixture
+        adapter: hospital
+        extraction_method: fixture_json
+        path: config/geodata_baselines/hospitals.json
+
+  park:
+    primary:
+      source_name: openstreetmap_parks
+      adapter: park
+      extraction_method: basemap_places
+      path: build/map-assets
+    fallbacks:
+      - source_name: data_gov_sg_parks_fixture
+        adapter: park
+        extraction_method: fixture_json
+        path: config/geodata_baselines/parks.json
+        sample: true
+
+  police_station:
+    primary:
+      source_name: data_gov_sg_police_stations
+      adapter: police_station
+      extraction_method: data_gov_sg_api
+      dataset_id: d_83525629a0051cffb0d3979b1cbfea96
+    fallbacks:
+      - source_name: data_gov_sg_police_stations_fixture
+        adapter: police_station
+        extraction_method: fixture_json
+        path: config/geodata_baselines/police_stations.json
+
+  transit_topology:
+    primary:
+      source_name: lta_datamall_transit_topology
+      adapter: transit_topology
+      extraction_method: fixture_json
+      path: config/geodata_baselines/transit_topology.json
+    fallbacks: []

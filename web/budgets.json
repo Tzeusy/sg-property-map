@@ -1,0 +1,8 @@
+{
+  "comment": "Compressed KiB. See REQ-property-map-responsiveness-004. Changing a limit needs owner review.",
+  "shell": 100,
+  "engine": 450,
+  "startupHomes": 400,
+  "firstMap": 1280,
+  "homeTransactions": 64
+}

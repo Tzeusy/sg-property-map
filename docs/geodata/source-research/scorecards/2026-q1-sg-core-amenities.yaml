@@ -1,0 +1,508 @@
+scorecard:
+  scorecard_id: "2026-q1-sg-core-amenities"
+  created_at_utc: "2026-02-24T00:00:00Z"
+  created_by_role: "geo-data-platform"
+  review:
+    cadence: "quarterly"
+    owner_role: "geo-data-platform"
+    reviewer_roles:
+      - "backend-platform"
+      - "product-research"
+    next_review_due: "2026-04-15"
+    unscheduled_review_triggers:
+      - "Primary source freshness SLO breached in two consecutive refresh windows."
+      - "Source licensing or usage terms change."
+      - "Coverage for Singapore target areas drops below 95%."
+      - "Official deprecation or schema-breaking change notice."
+      - "A newly discovered free source materially improves quality or reliability."
+  paid_source_policy:
+    free_first_required: true
+    require_free_option_insufficiency_rationale: true
+    required_rationale_fields:
+      - "coverage_gap"
+      - "update_cadence_gap"
+      - "operational_reliability_gap"
+      - "cost_benefit_justification"
+  data_gov_sg_rate_limit_plan:
+    reference: "https://guide.data.gov.sg/developer-guide/api-overview/api-rate-limits"
+    api_key_env_var: "DATA_GOV_SG_API_KEY"
+    throttling:
+      requests_per_second_cap: 1.0
+      max_concurrent_requests_per_host: 2
+      scheduler_jitter_seconds: 45
+    retries:
+      transient_statuses: [408, 429, 500, 502, 503, 504]
+      max_attempts: 5
+      base_delay_seconds: 1
+      multiplier: 2
+      cap_seconds: 60
+      jitter: true
+    caching:
+      prefer_conditional_requests: true
+      response_ttl_hours: 24
+    safe_cadence:
+      collection_mode: "bulk_snapshot_with_local_diff"
+      minimum_refresh_interval_minutes: 60
+  validation_probes:
+    - probe_id: "data_gov_supermarkets_auth_probe"
+      description: "Authenticated probe against the supermarkets dataset endpoint."
+      requires_env_var: "DATA_GOV_SG_API_KEY"
+      command: "uv run pytest src/test/test_amenity_source_research.py -k data_gov_rate_limit_plan"
+      expected_outcome: "Rate-limit plan fields and env-var wiring are present."
+    - probe_id: "data_gov_scorecard_alignment_probe"
+      description: "Ensure scorecard and operational config both select the supermarkets data.gov.sg baseline."
+      requires_env_var: "DATA_GOV_SG_API_KEY"
+      command: "uv run pytest src/test/test_amenity_source_research.py -k supermarket_data_gov_baseline"
+      expected_outcome: "Supermarket candidate baseline is scored and selected."
+    - probe_id: "data_gov_mapped_layer_completeness_probe"
+      description: "Verify all required data.gov.sg dataset IDs are documented in the scorecard."
+      requires_env_var: "DATA_GOV_SG_API_KEY"
+      command: "uv run pytest src/test/test_amenity_source_research.py -k data_gov_mapped_layer_ids"
+      expected_outcome: "All required dataset IDs are present in scorecard candidate notes."
+
+  # Operational families: active source selection used by config/amenity_sources.yaml.
+  # Deprioritized families: research-only entries documenting data.gov.sg mapped dataset IDs
+  # and rationale for not selecting data.gov.sg as primary for those layers.
+
+  families:
+    - family_id: "train_stations"
+      decision:
+        primary_source: "lta_datamall_train_stations"
+        fallback_source: "onemap_themes_train_stations"
+        selected_candidate_id: "train_lta_datamall"
+        rationale: "Government transport authority dataset is most authoritative and stable."
+        free_option_insufficiency_rationale: ""
+      candidates:
+        - candidate_id: "train_lta_datamall"
+          source_key: "lta_datamall_train_stations"
+          provider: "LTA DataMall"
+          pricing: "free"
+          source_type: "api"
+          scores:
+            cost_free_first: 5
+            scalability: 4
+            licensing: 5
+            update_cadence: 4
+            operational_reliability: 4
+          weighted_total: 4.4
+          notes: "Government transport source; good reliability and clear licensing."
+        - candidate_id: "train_onemap_themes"
+          source_key: "onemap_themes_train_stations"
+          provider: "OneMap Themes"
+          pricing: "free"
+          source_type: "api"
+          scores:
+            cost_free_first: 5
+            scalability: 4
+            licensing: 5
+            update_cadence: 3
+            operational_reliability: 3
+          weighted_total: 4.0
+          notes: "Useful fallback; lower confidence than transport authority data."
+        - candidate_id: "train_google_places"
+          source_key: "google_places_transit_stations"
+          provider: "Google Places API"
+          pricing: "paid"
+          source_type: "commercial_api"
+          scores:
+            cost_free_first: 1
+            scalability: 4
+            licensing: 3
+            update_cadence: 4
+            operational_reliability: 4
+          weighted_total: 3.2
+          notes: "Operationally strong but paid and license constraints are less favorable."
+
+    - family_id: "bus_stops"
+      decision:
+        primary_source: "lta_datamall_bus_stops"
+        fallback_source: "onemap_themes_bus_stops"
+        selected_candidate_id: "bus_lta_datamall"
+        rationale: "Bus stop canonical records are best maintained by LTA DataMall."
+        free_option_insufficiency_rationale: ""
+      candidates:
+        - candidate_id: "bus_lta_datamall"
+          source_key: "lta_datamall_bus_stops"
+          provider: "LTA DataMall"
+          pricing: "free"
+          source_type: "api"
+          scores:
+            cost_free_first: 5
+            scalability: 5
+            licensing: 5
+            update_cadence: 4
+            operational_reliability: 4
+          weighted_total: 4.6
+          notes: "Authoritative transport feed with strong scale characteristics."
+        - candidate_id: "bus_onemap_themes"
+          source_key: "onemap_themes_bus_stops"
+          provider: "OneMap Themes"
+          pricing: "free"
+          source_type: "api"
+          scores:
+            cost_free_first: 5
+            scalability: 4
+            licensing: 5
+            update_cadence: 3
+            operational_reliability: 3
+          weighted_total: 4.0
+          notes: "Good backup when DataMall is unavailable."
+        - candidate_id: "bus_data_gov"
+          source_key: "data_gov_sg_bus_stops"
+          provider: "data.gov.sg"
+          pricing: "free"
+          source_type: "bulk_dataset"
+          data_gov_sg_dataset_id: "d_3f172c6feb3f4f92a2f47d93eed2908a"
+          scores:
+            cost_free_first: 5
+            scalability: 3
+            licensing: 5
+            update_cadence: 2
+            operational_reliability: 3
+          weighted_total: 3.6
+          notes: >-
+            Dataset d_3f172c6feb3f4f92a2f47d93eed2908a is evaluated as a mapped candidate.
+            Deprioritized: update cadence is less frequent than LTA DataMall real-time feed,
+            and bulk snapshot format adds operational overhead relative to DataMall API.
+            Retained as a secondary research reference.
+        - candidate_id: "bus_commercial_poi"
+          source_key: "commercial_poi_bus_stops"
+          provider: "Commercial POI Vendor"
+          pricing: "paid"
+          source_type: "commercial_api"
+          scores:
+            cost_free_first: 1
+            scalability: 4
+            licensing: 2
+            update_cadence: 4
+            operational_reliability: 4
+          weighted_total: 3.0
+          notes: "Paid and weaker legal flexibility than government data."
+
+    - family_id: "hawker_centres"
+      decision:
+        primary_source: "data_gov_sg_hawker_centres"
+        fallback_source: "onemap_themes_hawker_centres"
+        selected_candidate_id: "hawker_data_gov"
+        rationale: "Open dataset with clear schema and periodic updates is preferred."
+        free_option_insufficiency_rationale: ""
+      candidates:
+        - candidate_id: "hawker_data_gov"
+          source_key: "data_gov_sg_hawker_centres"
+          provider: "data.gov.sg"
+          pricing: "free"
+          source_type: "bulk_dataset"
+          data_gov_sg_dataset_id: "d_4a086da0a5553be1d89383cd90d07ecd"
+          scores:
+            cost_free_first: 5
+            scalability: 4
+            licensing: 5
+            update_cadence: 4
+            operational_reliability: 4
+          weighted_total: 4.4
+          notes: >-
+            Dataset d_4a086da0a5553be1d89383cd90d07ecd is the selected baseline candidate.
+            Structured open data with good licensing and stable publishing cadence.
+        - candidate_id: "hawker_onemap_themes"
+          source_key: "onemap_themes_hawker_centres"
+          provider: "OneMap Themes"
+          pricing: "free"
+          source_type: "api"
+          scores:
+            cost_free_first: 5
+            scalability: 4
+            licensing: 5
+            update_cadence: 3
+            operational_reliability: 3
+          weighted_total: 4.0
+          notes: "Good API fallback and cross-check source."
+        - candidate_id: "hawker_commercial_places"
+          source_key: "commercial_places_hawker"
+          provider: "Commercial Places API"
+          pricing: "paid"
+          source_type: "commercial_api"
+          scores:
+            cost_free_first: 1
+            scalability: 4
+            licensing: 3
+            update_cadence: 4
+            operational_reliability: 4
+          weighted_total: 3.2
+          notes: "Paid option reserved for future if free data quality becomes insufficient."
+
+    - family_id: "shopping_malls"
+      decision:
+        primary_source: "onemap_themes_shopping_malls"
+        fallback_source: "osm_overpass_shopping_malls"
+        selected_candidate_id: "mall_onemap_themes"
+        rationale: "OneMap themes offer broad local coverage and easy operational integration."
+        free_option_insufficiency_rationale: ""
+      candidates:
+        - candidate_id: "mall_onemap_themes"
+          source_key: "onemap_themes_shopping_malls"
+          provider: "OneMap Themes"
+          pricing: "free"
+          source_type: "api"
+          scores:
+            cost_free_first: 5
+            scalability: 4
+            licensing: 5
+            update_cadence: 3
+            operational_reliability: 4
+          weighted_total: 4.2
+          notes: "Strong free baseline for SG shopping mall points of interest."
+        - candidate_id: "mall_osm_overpass"
+          source_key: "osm_overpass_shopping_malls"
+          provider: "OpenStreetMap Overpass"
+          pricing: "free"
+          source_type: "api"
+          scores:
+            cost_free_first: 5
+            scalability: 3
+            licensing: 4
+            update_cadence: 3
+            operational_reliability: 3
+          weighted_total: 3.6
+          notes: "Fallback with broader schema variance and lower reliability."
+        - candidate_id: "mall_google_places"
+          source_key: "google_places_shopping_malls"
+          provider: "Google Places API"
+          pricing: "paid"
+          source_type: "commercial_api"
+          scores:
+            cost_free_first: 1
+            scalability: 4
+            licensing: 3
+            update_cadence: 4
+            operational_reliability: 4
+          weighted_total: 3.2
+          notes: "Operationally strong but not selected due to paid-first tradeoff."
+
+    - family_id: "supermarkets"
+      decision:
+        primary_source: "data_gov_sg_supermarkets"
+        fallback_source: "onemap_themes_supermarkets"
+        selected_candidate_id: "supermarket_data_gov"
+        rationale: "data.gov.sg supermarkets dataset is a high-feasibility free baseline with predictable bulk refresh."
+        free_option_insufficiency_rationale: ""
+      candidates:
+        - candidate_id: "supermarket_data_gov"
+          source_key: "data_gov_sg_supermarkets"
+          provider: "data.gov.sg"
+          pricing: "free"
+          source_type: "bulk_dataset"
+          data_gov_sg_dataset_id: "d_cac2c32f01960a3ad7202a99c27268a0"
+          scores:
+            cost_free_first: 5
+            scalability: 5
+            licensing: 5
+            update_cadence: 4
+            operational_reliability: 4
+          weighted_total: 4.6
+          notes: >-
+            Dataset d_cac2c32f01960a3ad7202a99c27268a0 is the selected baseline candidate
+            and supports free-first ingestion.
+        - candidate_id: "supermarket_onemap_themes"
+          source_key: "onemap_themes_supermarkets"
+          provider: "OneMap Themes"
+          pricing: "free"
+          source_type: "api"
+          scores:
+            cost_free_first: 5
+            scalability: 4
+            licensing: 5
+            update_cadence: 3
+            operational_reliability: 4
+          weighted_total: 4.2
+          notes: "Best free operational fit for SG supermarket amenity points."
+        - candidate_id: "supermarket_osm_overpass"
+          source_key: "osm_overpass_supermarkets"
+          provider: "OpenStreetMap Overpass"
+          pricing: "free"
+          source_type: "api"
+          scores:
+            cost_free_first: 5
+            scalability: 3
+            licensing: 4
+            update_cadence: 3
+            operational_reliability: 3
+          weighted_total: 3.6
+          notes: "Fallback when OneMap layer responses fail or drift."
+        - candidate_id: "supermarket_google_places"
+          source_key: "google_places_supermarkets"
+          provider: "Google Places API"
+          pricing: "paid"
+          source_type: "commercial_api"
+          scores:
+            cost_free_first: 1
+            scalability: 4
+            licensing: 3
+            update_cadence: 4
+            operational_reliability: 4
+          weighted_total: 3.2
+          notes: "Paid alternative retained for contingency only."
+
+    # -------------------------------------------------------------------------
+    # Deprioritized research entries.
+    #
+    # These families document data.gov.sg mapped dataset IDs that were evaluated
+    # but not selected as primary operational sources. They carry no entry in
+    # config/amenity_sources.yaml and are not ingested by the current pipeline.
+    #
+    # Each entry includes:
+    #   deprioritized: true   — signals this is research-only, not operational.
+    #   deprioritization_rationale — documents why data.gov.sg is not primary here.
+    # -------------------------------------------------------------------------
+
+    - family_id: "transport_data_gov_layers"
+      deprioritized: true
+      deprioritization_rationale: >-
+        The data.gov.sg rail and station-exit datasets (rail line layer
+        d_222bfc84eb86c7c11994d02f8939da8d, rail line amendment
+        d_9a6bdc9d93bd041eb0cfbb6a8cb3248f, and train station exits
+        d_b39d3a0871985372d7e1637193335da5) are evaluated research candidates.
+        LTA DataMall is selected as the operational primary for all transport
+        layers because: (1) LTA DataMall provides real-time and frequently
+        updated authoritative feeds with well-defined API contracts; (2) the
+        data.gov.sg bulk snapshots for these layers have lower update cadence
+        and require heavier ETL for topology-linked segment/exit geometry;
+        (3) the amendment dataset (d_9a6bdc9d93bd041eb0cfbb6a8cb3248f) adds
+        operational complexity via delta-merge logic; (4) OneMap Themes is
+        retained as a secondary fallback. These data.gov.sg datasets are
+        documented here for completeness and future reconsideration if LTA
+        DataMall availability degrades.
+      decision:
+        primary_source: "lta_datamall_transit_topology"
+        fallback_source: "onemap_themes_train_stations"
+        selected_candidate_id: "transport_lta_datamall"
+        rationale: >-
+          LTA DataMall is the authoritative transport network operator source
+          with real-time update cadence superior to data.gov.sg bulk exports.
+        free_option_insufficiency_rationale: ""
+      candidates:
+        - candidate_id: "transport_lta_datamall"
+          source_key: "lta_datamall_transit_topology"
+          provider: "LTA DataMall"
+          pricing: "free"
+          source_type: "api"
+          scores:
+            cost_free_first: 5
+            scalability: 5
+            licensing: 5
+            update_cadence: 5
+            operational_reliability: 4
+          weighted_total: 4.8
+          notes: "Authoritative MRT/LRT/bus route topology from the transport regulator."
+        - candidate_id: "transport_data_gov_rail_lines"
+          source_key: "data_gov_sg_rail_lines"
+          provider: "data.gov.sg"
+          pricing: "free"
+          source_type: "bulk_dataset"
+          data_gov_sg_dataset_id: "d_222bfc84eb86c7c11994d02f8939da8d"
+          scores:
+            cost_free_first: 5
+            scalability: 3
+            licensing: 5
+            update_cadence: 2
+            operational_reliability: 3
+          weighted_total: 3.6
+          notes: >-
+            Dataset d_222bfc84eb86c7c11994d02f8939da8d (rail line layer) is a
+            mapped data.gov.sg candidate. Deprioritized: bulk snapshot cadence
+            is slower than DataMall; topology geometry requires significant ETL
+            to reconstruct segment-level links.
+        - candidate_id: "transport_data_gov_rail_amendment"
+          source_key: "data_gov_sg_rail_lines_amendment"
+          provider: "data.gov.sg"
+          pricing: "free"
+          source_type: "bulk_dataset"
+          data_gov_sg_dataset_id: "d_9a6bdc9d93bd041eb0cfbb6a8cb3248f"
+          scores:
+            cost_free_first: 5
+            scalability: 2
+            licensing: 5
+            update_cadence: 2
+            operational_reliability: 2
+          weighted_total: 3.2
+          notes: >-
+            Dataset d_9a6bdc9d93bd041eb0cfbb6a8cb3248f (rail line amendment) is a
+            mapped data.gov.sg candidate. Deprioritized: adds delta-merge complexity
+            on top of the base rail line snapshot, lowering operational reliability
+            and scalability. Retained as a cross-check reference only.
+        - candidate_id: "transport_data_gov_station_exits"
+          source_key: "data_gov_sg_train_station_exits"
+          provider: "data.gov.sg"
+          pricing: "free"
+          source_type: "bulk_dataset"
+          data_gov_sg_dataset_id: "d_b39d3a0871985372d7e1637193335da5"
+          scores:
+            cost_free_first: 5
+            scalability: 3
+            licensing: 5
+            update_cadence: 3
+            operational_reliability: 3
+          weighted_total: 3.8
+          notes: >-
+            Dataset d_b39d3a0871985372d7e1637193335da5 (train station exits) is a
+            mapped data.gov.sg candidate. Deprioritized: exit-level granularity is
+            not required for the initial proximity-scoring use case; LTA DataMall
+            station records are sufficient for the current scoring model. This dataset
+            is a candidate for future pedestrian-access scoring enhancements.
+
+    - family_id: "childcare"
+      deprioritized: true
+      deprioritization_rationale: >-
+        The data.gov.sg childcare dataset (d_5d668e3f544335f8028f546827b773b4)
+        is evaluated and documented here but deprioritized for the initial
+        amenity pipeline scope. Rationale: (1) childcare proximity is not
+        included in the initial neighborhood scoring weights defined in
+        config/scoring.yaml (transport and food_retail families only);
+        (2) the education amenity family (kindergartens, childcare, schools)
+        is listed as a future enhancement in the neighborhood-scoring spec
+        but has no active scoring dimension in Q1-2026; (3) ingestion of
+        childcare data adds operational overhead (schema mapping, refresh
+        cadence management) without a current consumer. This entry will be
+        promoted to operational status when the education scoring dimension
+        is implemented. At that point, data.gov.sg is the preferred primary
+        source given the government-authoritative dataset and clear licensing.
+      decision:
+        primary_source: "data_gov_sg_childcare"
+        fallback_source: "onemap_themes_childcare"
+        selected_candidate_id: "childcare_data_gov"
+        rationale: >-
+          data.gov.sg is the preferred source when this family becomes
+          operational: government-authoritative, free, and stable licensing.
+          Not activated for Q1-2026 initial scope.
+        free_option_insufficiency_rationale: ""
+      candidates:
+        - candidate_id: "childcare_data_gov"
+          source_key: "data_gov_sg_childcare"
+          provider: "data.gov.sg"
+          pricing: "free"
+          source_type: "bulk_dataset"
+          data_gov_sg_dataset_id: "d_5d668e3f544335f8028f546827b773b4"
+          scores:
+            cost_free_first: 5
+            scalability: 4
+            licensing: 5
+            update_cadence: 4
+            operational_reliability: 4
+          weighted_total: 4.4
+          notes: >-
+            Dataset d_5d668e3f544335f8028f546827b773b4 (childcare centres) is the
+            mapped data.gov.sg candidate. Government-authoritative and well-maintained.
+            Designated as future primary when the education scoring dimension is
+            activated. Not ingested in the Q1-2026 initial rollout.
+        - candidate_id: "childcare_onemap_themes"
+          source_key: "onemap_themes_childcare"
+          provider: "OneMap Themes"
+          pricing: "free"
+          source_type: "api"
+          scores:
+            cost_free_first: 5
+            scalability: 4
+            licensing: 5
+            update_cadence: 3
+            operational_reliability: 3
+          weighted_total: 4.0
+          notes: "Fallback for childcare POIs; lower update cadence than data.gov.sg."

@@ -1,0 +1,58 @@
+[
+  {
+    "ServiceNo": "65",
+    "Operator": "SBST",
+    "Direction": 1,
+    "StopSequence": 1,
+    "BusStopCode": "64009",
+    "Distance": 0.0,
+    "WD_FirstBus": "0500",
+    "WD_LastBus": "2300",
+    "SAT_FirstBus": "0500",
+    "SAT_LastBus": "2300",
+    "SUN_FirstBus": "0600",
+    "SUN_LastBus": "2300"
+  },
+  {
+    "ServiceNo": "65",
+    "Operator": "SBST",
+    "Direction": 1,
+    "StopSequence": 2,
+    "BusStopCode": "64019",
+    "Distance": 0.8,
+    "WD_FirstBus": "0502",
+    "WD_LastBus": "2302",
+    "SAT_FirstBus": "0502",
+    "SAT_LastBus": "2302",
+    "SUN_FirstBus": "0602",
+    "SUN_LastBus": "2302"
+  },
+  {
+    "ServiceNo": "65",
+    "Operator": "SBST",
+    "Direction": 2,
+    "StopSequence": 1,
+    "BusStopCode": "17009",
+    "Distance": 0.0,
+    "WD_FirstBus": "0530",
+    "WD_LastBus": "2330",
+    "SAT_FirstBus": "0530",
+    "SAT_LastBus": "2330",
+    "SUN_FirstBus": "0630",
+    "SUN_LastBus": "2330"
+  },
+  {
+    "ServiceNo": "225G",
+    "Operator": "SBST",
+    "Direction": 1,
+    "StopSequence": 1,
+    "BusStopCode": "44009",
+    "Distance": 0.0,
+    "WD_FirstBus": "0600",
+    "WD_LastBus": "2200",
+    "SAT_FirstBus": "0600",
+    "SAT_LastBus": "2200",
+    "SUN_FirstBus": "0700",
+    "SUN_LastBus": "2200"
+  }
+]

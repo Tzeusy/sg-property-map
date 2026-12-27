@@ -1,0 +1,10 @@
+# Mark snapshot fixtures as vendored (linguist stats) and prevent merge conflicts
+# Using merge=ours ensures that in case of merge conflicts, the local version is kept
+src/test/fixtures/snapshots/**/*.html linguist-vendored merge=ours
+src/test/fixtures/snapshots/**/*.json linguist-vendored merge=ours
+
+# Force language classification and hide generated/static noise from Linguist
+*.py linguist-language=Python
+*.html linguist-detectable=false
+*.css linguist-detectable=false
+*.log linguist-detectable=false

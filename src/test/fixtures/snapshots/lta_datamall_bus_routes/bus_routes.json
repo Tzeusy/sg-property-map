@@ -1,0 +1,47 @@
+{
+  "odata.metadata": "https://datamall2.mytransport.sg/ltaodataservice/$metadata#BusRoutes",
+  "value": [
+    {
+      "ServiceNo": "65",
+      "Operator": "SBST",
+      "Direction": 1,
+      "StopSequence": 1,
+      "BusStopCode": "64009",
+      "Distance": 0.0,
+      "WD_FirstBus": "0500",
+      "WD_LastBus": "2300",
+      "SAT_FirstBus": "0500",
+      "SAT_LastBus": "2300",
+      "SUN_FirstBus": "0600",
+      "SUN_LastBus": "2300"
+    },
+    {
+      "ServiceNo": "65",
+      "Operator": "SBST",
+      "Direction": 1,
+      "StopSequence": 2,
+      "BusStopCode": "64018",
+      "Distance": 0.5,
+      "WD_FirstBus": "0503",
+      "WD_LastBus": "2303",
+      "SAT_FirstBus": "0503",
+      "SAT_LastBus": "2303",
+      "SUN_FirstBus": "0603",
+      "SUN_LastBus": "2303"
+    },
+    {
+      "ServiceNo": "65",
+      "Operator": "SBST",
+      "Direction": 2,
+      "StopSequence": 1,
+      "BusStopCode": "17009",
+      "Distance": 0.0,
+      "WD_FirstBus": "0500",
+      "WD_LastBus": "2300",
+      "SAT_FirstBus": "0500",
+      "SAT_LastBus": "2300",
+      "SUN_FirstBus": "0600",
+      "SUN_LastBus": "2300"
+    }
+  ]
+}

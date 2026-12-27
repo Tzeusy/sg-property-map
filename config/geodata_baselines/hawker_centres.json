@@ -1,0 +1,18 @@
+[
+  {
+    "hawker_id": "HC001",
+    "name": "Maxwell Food Centre",
+    "address": "1 Kadayanallur Street",
+    "lat": 1.2803,
+    "lon": 103.8449,
+    "lifecycle_state": "operational"
+  },
+  {
+    "hawker_id": "HC002",
+    "name": "Lau Pa Sat",
+    "address": "18 Raffles Quay",
+    "lat": 1.2802,
+    "lon": 103.8505,
+    "lifecycle_state": "operational"
+  }
+]

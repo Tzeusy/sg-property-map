@@ -1,0 +1,31 @@
+{
+  "room_count_match_templates": [
+    "{room_count} room",
+    "{room_count}-room",
+    "{room_count}br",
+    "{room_count} bed",
+    "{room_count} bedroom"
+  ],
+  "property_class_match_terms": {
+    "private": [
+      "condo",
+      "condominium",
+      "apartment",
+      "executive condominium",
+      "non-landed",
+      "private"
+    ],
+    "hdb": [
+      "hdb",
+      "-room",
+      " room"
+    ],
+    "landed": [
+      "landed",
+      "detached",
+      "semi-detached",
+      "terrace",
+      "bungalow"
+    ]
+  }
+}

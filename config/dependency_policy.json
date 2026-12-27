@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "vulnerability_policy": {
+    "python": "any-known",
+    "npm_fail_at": "high",
+    "lower_severities": "report"
+  },
+  "license_policy": {
+    "deny_contains": [
+      "AGPL",
+      "SSPL",
+      "BUSL",
+      "Commons Clause",
+      "PolyForm"
+    ],
+    "unknown_values": [
+      "",
+      "UNKNOWN",
+      "UNLICENSED"
+    ]
+  },
+  "override_policy": {
+    "required_fields": [
+      "ecosystem",
+      "package",
+      "version",
+      "introduced_on",
+      "review_by",
+      "reason",
+      "removal_test"
+    ]
+  },
+  "overrides": [],
+  "compatibility_constraints": [
+    {
+      "id": "python-typing-toolchain",
+      "ecosystem": "uv",
+      "constraints": [
+        {
+          "package": "ty",
+          "version": "0.0.15",
+          "unconstrained": "ty>=0.0.1a6"
+        },
+        {
+          "package": "pyshp",
+          "version": "3.0.3",
+          "unconstrained": "pyshp>=2.3"
+        },
+        {
+          "package": "sqlalchemy",
+          "version": "2.0.46",
+          "unconstrained": "sqlalchemy>=2.0"
+        }
+      ],
+      "introduced_on": "2026-07-18",
+      "review_by": "2027-03-31",
+      "reason": "The alpha ty 0.0.61 checker plus PyShp 3.1 and SQLAlchemy 2.0.51 typing changes create 421 incompatible diagnostics across unchanged code; this last-green tuple preserves the mandatory type gate and has no known vulnerability hold.",
+      "removal_test": true,
+      "probe_command": [
+        "uv",
+        "run",
+        "ty",
+        "check"
+      ]
+    }
+  ]
+}

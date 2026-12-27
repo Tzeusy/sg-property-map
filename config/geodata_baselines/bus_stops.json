@@ -1,0 +1,16 @@
+[
+  {
+    "bus_stop_code": "03509",
+    "description": "Opp AIA Twr",
+    "latitude": 1.2771,
+    "longitude": 103.8506,
+    "lifecycle_state": "operational"
+  },
+  {
+    "bus_stop_code": "03218",
+    "description": "Bef Marina Stn Exit A",
+    "latitude": 1.2769,
+    "longitude": 103.8547,
+    "lifecycle_state": "operational"
+  }
+]

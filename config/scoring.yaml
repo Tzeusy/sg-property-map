@@ -1,0 +1,217 @@
+# scoring.yaml — Deal scoring weights and thresholds
+#
+# Controls how the Analyst Agent scores listings and flags deals.
+# Two benchmarks are computed for each listing:
+#   1. Listing median  — rolling median PSF from active portal listings
+#   2. Market benchmark — rolling median PSF from URA transaction data
+#
+# A listing is flagged as a deal when its blended benchmark deviation
+# falls at or below `deal_threshold_pct`.
+
+# ---------------------------------------------------------------------------
+# Deal detection
+# ---------------------------------------------------------------------------
+# Percentage below blended benchmark PSF to flag as a deal.
+# -10 means the listing's PSF must be >= 10% below benchmark.
+deal_threshold_pct: -10
+
+# ---------------------------------------------------------------------------
+# Rolling median calculation
+# ---------------------------------------------------------------------------
+# Number of trailing days used to compute rolling median PSF for both
+# listing-based and URA transaction-based benchmarks.
+rolling_median_days: 90
+
+# ---------------------------------------------------------------------------
+# Market (URA) benchmark validity
+# ---------------------------------------------------------------------------
+# Minimum number of URA transactions within the rolling window for the
+# market benchmark to be considered statistically valid. If fewer
+# transactions exist, the market benchmark is ignored and scoring falls
+# back to listing-median only.
+min_txn_count: 5
+
+# ---------------------------------------------------------------------------
+# Dual-benchmark weighting
+# ---------------------------------------------------------------------------
+# Weights for blending the two benchmark deviations into a single score.
+# Must sum to 1.0. When the market benchmark is unavailable (too few
+# transactions), the listing weight is automatically set to 1.0.
+benchmark_weights:
+  listing_median: 0.4
+  market_ura: 0.6
+
+# ---------------------------------------------------------------------------
+# PSF sanity-check ranges
+# ---------------------------------------------------------------------------
+# Listings with PSF outside these bounds are flagged as suspect and
+# excluded from deal scoring and benchmark calculations.
+#
+# Rental PSF ($ per sq ft per month) — typical CBD Singapore range.
+# Sale PSF ($ per sq ft) — typical CBD condo range.
+psf_range:
+  rental:
+    min: 2.0
+    max: 8.0
+  sale:
+    min: 1200.0
+    max: 3500.0
+
+# ---------------------------------------------------------------------------
+# Score grading
+# ---------------------------------------------------------------------------
+# Thresholds (in percentage deviation from blended benchmark) used to
+# assign qualitative grades in reports and alerts.
+#   strong_deal <=  listing PSF is well below benchmark
+#   deal        <=  listing PSF is moderately below benchmark
+#   fair        <=  listing PSF is near benchmark
+#   above       >   listing PSF is above benchmark
+grade_thresholds:
+  strong_deal: -15
+  deal: -10
+  fair: 0
+
+# ---------------------------------------------------------------------------
+# Liveness sweep
+# ---------------------------------------------------------------------------
+# Controls the automated stale listing liveness sweep that runs on a
+# configurable schedule.
+#
+# stale_threshold_days: Listings last seen more than this many days ago are
+#   treated as stale candidates and queued for liveness revalidation.
+# min_recheck_hours: Minimum interval between successive checks of the same
+#   listing.  Prevents excessive re-checking during rapid sweep cycles.
+# max_sweep_batch: Maximum number of listings processed per sweep run.
+#   Limits sweep job runtime and cumulative request volume per invocation.
+liveness:
+  stale_threshold_days: 3
+  min_recheck_hours: 6
+  max_sweep_batch: 200
+
+# ---------------------------------------------------------------------------
+# Geocoding backfill
+# ---------------------------------------------------------------------------
+# Controls the scheduler geocode backfill slicing behavior to prevent
+# sustained first-run pressure against upstream geocoding providers.
+#
+# backfill_batch_size: Max missing-coordinate listings processed per batch.
+# max_backfill_batches_per_run: Max batches per scheduled run.
+#   Set to null to allow an unbounded sweep in a single run.
+geocoding:
+  backfill_batch_size: 200
+  max_backfill_batches_per_run: 1
+
+# ---------------------------------------------------------------------------
+# Canonical neighborhood amenity scoring
+# ---------------------------------------------------------------------------
+# Weights and temporal/lifecycle controls for canonical amenity inputs used by
+# neighborhood scoring. Only canonical amenities are eligible inputs.
+neighborhood_amenity_scoring:
+  default_mode: operational_only
+
+  # Mode controls lifecycle inclusion.
+  # - operational_only: only currently operational amenities are eligible.
+  # - include_construction: includes under_construction and planned assets.
+  modes:
+    operational_only:
+      include_construction: false
+    include_construction:
+      include_construction: true
+
+  # Family-level multipliers.
+  family_weights:
+    transport: 1.0
+    food_retail: 1.0
+
+  # Type-level multipliers for the initial canonical amenity set.
+  type_weights:
+    train_station: 1.0
+    bus_stop: 0.7
+    hawker_centre: 0.8
+    supermarket: 0.8
+    shopping_mall: 0.6
+
+  # Nearby amenities per type that may contribute before diminishing returns.
+  max_count_by_type:
+    train_station: 3
+    bus_stop: 6
+    hawker_centre: 3
+    supermarket: 3
+    shopping_mall: 2
+
+  # Distance caps (meters) per type for zero-to-full proximity scoring.
+  radius_m_by_type:
+    train_station: 1500
+    bus_stop: 900
+    hawker_centre: 1200
+    supermarket: 1200
+    shopping_mall: 1500
+
+  # Multiplicative diminishing-return factors applied by rank within a type.
+  # First candidate uses factor 1.0, second uses factor, third uses factor^2.
+  diminishing_returns_by_type:
+    train_station: 0.7
+    bus_stop: 0.55
+    hawker_centre: 0.7
+    supermarket: 0.7
+    shopping_mall: 0.7
+
+# ---------------------------------------------------------------------------
+# Heatmap accessibility scoring precompute
+# ---------------------------------------------------------------------------
+# Weighted proximity components for the heatmap accessibility metric.
+# Scores are computed from nearest-point proximity and normalized by total
+# weight. The same config is hashed into precompute fingerprints.
+heatmap_accessibility_scoring:
+  weights:
+    train_proximity: 0.5
+    bus_proximity: 0.3
+    facilities_proximity: 0.2
+  radius_m:
+    train_proximity: 1500
+    bus_proximity: 900
+    facilities_proximity: 1200
+    expressway: 3000
+  train_station_multiline:
+    bonus_weight: 0.3
+    decay: 0.6
+    radius_m: 2500
+
+# ---------------------------------------------------------------------------
+# Accessibility weight presets
+# ---------------------------------------------------------------------------
+# Named weight profiles for the heatmap accessibility metric.
+# Each preset specifies integer weights (0-100) per FacilityFamily code.
+# Codes are sourced from the facility_families table (e.g. train_station,
+# bus_stop, hawker_centre, shopping_mall, supermarket).
+# Built-in presets are read-only via the API (cannot be modified or deleted
+# by users). Custom user profiles are stored per-user on the User model.
+accessibility_weight_presets:
+  - name: Default
+    description: Balanced weights across train stations, bus stops, and common facilities.
+    weights:
+      train_station: 50
+      bus_stop: 30
+      hawker_centre: 20
+  - name: Families
+    description: Emphasises nearby amenities (hawkers, supermarkets, malls) for family living.
+    weights:
+      train_station: 30
+      bus_stop: 20
+      hawker_centre: 30
+      supermarket: 20
+      shopping_mall: 10
+  - name: Commuter
+    description: Prioritises train station and expressway access for commuters.
+    weights:
+      train_station: 50
+      bus_stop: 20
+      expressway: 40
+      hawker_centre: 10
+  - name: Retirees
+    description: Focuses on bus access and nearby daily-errand amenities.
+    weights:
+      train_station: 30
+      bus_stop: 40
+      hawker_centre: 20
+      supermarket: 10

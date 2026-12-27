@@ -1,0 +1,8 @@
+{
+  "captured_at": "2026-02-25T07:00:00Z",
+  "url": "https://datamall2.mytransport.sg/ltaodataservice/BusServices?$skip=0",
+  "http_status": 200,
+  "content_type": "application/json",
+  "dataset_id": "BusServices",
+  "notes": "LTA DataMall BusServices endpoint (https://datamall2.mytransport.sg/ltaodataservice/BusServices). Placeholder fixture captured for fixtured-ingestion-snapshots compliance — API key was not available during capture. Records reflect real LTA DataMall response structure with PascalCase fields: ServiceNo, Operator, Direction, Category, OriginCode, DestinationCode, AM_Peak_Freq, AM_Offpeak_Freq, PM_Peak_Freq, PM_Offpeak_Freq, LoopDesc. Production re-capture requires LTA_DATAMALL_API_KEY."
+}

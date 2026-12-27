@@ -1,0 +1,14 @@
+{
+  "source_name": "lta_train_station_exits",
+  "captured_at": "2026-02-25T07:00:00Z",
+  "url": "https://datamall.lta.gov.sg/content/datamall/en/static-data.html",
+  "http_status": 200,
+  "output_filename": "train_station_exits.json",
+  "extraction_method": "shapefile",
+  "content_type": "application/json",
+  "strategy": "shapefile",
+  "dataset_key": "train_station_exit",
+  "adapter": "train_station_exit",
+  "shapefile_path": "config/geodata_baselines/raw/TrainStationExit_Feb2025/Train_Station_Exit_Layer.shp",
+  "notes": "Sample train station exit records derived from the LTA shapefile (Train_Station_Exit_Layer.shp). Fields are lowercased from the shapefile .dbf. Point geometries have been reprojected from SVY21 (EPSG:3414) to WGS84 (EPSG:4326). The real shapefile contains hundreds of exit Point records. Duplicates by composite stn_name|exit_code are deduplicated (keeping first occurrence). This fixture provides a representative sample of ~10-15 exits from 2-3 different stations for SnapshotLoader-based adapter tests. Production re-capture requires the real shapefile at config/geodata_baselines/raw/TrainStationExit_Feb2025/."
+}

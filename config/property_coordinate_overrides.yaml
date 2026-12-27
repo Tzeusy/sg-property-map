@@ -1,0 +1,23 @@
+# Canonical property coordinate overrides.
+#
+# Use this for known developments whose geocoded/listing-derived coordinates
+# need deterministic correction.
+overrides:
+  The Sail @ Marina Bay:
+    lat: 1.281019
+    lon: 103.852639
+  # New launches that URA publishes without coordinates; positions from OpenStreetMap, 2026-12-24.
+  Amberwood at Holland: {lat: 1.327903, lon: 103.78769}
+  Canberra Crescent Residences: {lat: 1.450089, lon: 103.82959}
+  Dunearn House: {lat: 1.333529, lon: 103.79343}
+  Hudson Place Residences: {lat: 1.293163, lon: 103.7952}
+  Lentor Gardens Residences: {lat: 1.384716, lon: 103.83176}
+  Lucerne Grand: {lat: 1.343413, lon: 103.72006}
+  Newport Residences: {lat: 1.273149, lon: 103.84347}
+  Novo Place: {lat: 1.349118, lon: 103.73707}
+  Otto Place: {lat: 1.347681, lon: 103.73684}
+  Rivelle Tampines: {lat: 1.341932, lon: 103.94045}
+  River Modern: {lat: 1.293262, lon: 103.83469}
+  Tengah Garden Residences: {lat: 1.358255, lon: 103.72517}
+  Vela Bay: {lat: 1.31206, lon: 103.9416}
+  W Residences Marina View - Singapore: {lat: 1.276541, lon: 103.8502}

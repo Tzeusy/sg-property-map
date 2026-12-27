@@ -1,0 +1,280 @@
+[
+  {
+    "id": "wiki-sg-hospital:singapore-general-hospital",
+    "name": "Singapore General Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.2739,
+    "lon": 103.8339,
+    "lifecycle_state": "operational",
+    "type": "public_acute",
+    "cluster": "SingHealth"
+  },
+  {
+    "id": "wiki-sg-hospital:tan-tock-seng-hospital",
+    "name": "Tan Tock Seng Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3196,
+    "lon": 103.8463,
+    "lifecycle_state": "operational",
+    "type": "public_acute",
+    "cluster": "NHG"
+  },
+  {
+    "id": "wiki-sg-hospital:national-university-hospital",
+    "name": "National University Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.2937,
+    "lon": 103.7831,
+    "lifecycle_state": "operational",
+    "type": "public_acute",
+    "cluster": "NUHS"
+  },
+  {
+    "id": "wiki-sg-hospital:changi-general-hospital",
+    "name": "Changi General Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3377,
+    "lon": 103.9428,
+    "lifecycle_state": "operational",
+    "type": "public_acute",
+    "cluster": "SingHealth"
+  },
+  {
+    "id": "wiki-sg-hospital:khoo-teck-puat-hospital",
+    "name": "Khoo Teck Puat Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.4246,
+    "lon": 103.8382,
+    "lifecycle_state": "operational",
+    "type": "public_acute",
+    "cluster": "NHG"
+  },
+  {
+    "id": "wiki-sg-hospital:sengkang-general-hospital",
+    "name": "Sengkang General Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3939,
+    "lon": 103.8931,
+    "lifecycle_state": "operational",
+    "type": "public_acute",
+    "cluster": "SingHealth"
+  },
+  {
+    "id": "wiki-sg-hospital:ng-teng-fong-general-hospital",
+    "name": "Ng Teng Fong General Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3326,
+    "lon": 103.7466,
+    "lifecycle_state": "operational",
+    "type": "public_acute",
+    "cluster": "NUHS"
+  },
+  {
+    "id": "wiki-sg-hospital:alexandra-hospital",
+    "name": "Alexandra Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.2852,
+    "lon": 103.8007,
+    "lifecycle_state": "operational",
+    "type": "public_acute",
+    "cluster": "NUHS"
+  },
+  {
+    "id": "wiki-sg-hospital:kk-women-s-and-children-s-hospital",
+    "name": "KK Women's and Children's Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3098,
+    "lon": 103.8460,
+    "lifecycle_state": "operational",
+    "type": "public_acute",
+    "cluster": "SingHealth"
+  },
+  {
+    "id": "wiki-sg-hospital:woodlands-hospital",
+    "name": "Woodlands Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.4246,
+    "lon": 103.7946,
+    "lifecycle_state": "operational",
+    "type": "public_acute",
+    "cluster": "NHG"
+  },
+  {
+    "id": "wiki-sg-hospital:mount-elizabeth-hospital",
+    "name": "Mount Elizabeth Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3027,
+    "lon": 103.8344,
+    "lifecycle_state": "operational",
+    "type": "private_acute",
+    "cluster": "Parkway Pantai"
+  },
+  {
+    "id": "wiki-sg-hospital:mount-elizabeth-novena-hospital",
+    "name": "Mount Elizabeth Novena Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3220,
+    "lon": 103.8443,
+    "lifecycle_state": "operational",
+    "type": "private_acute",
+    "cluster": "Parkway Pantai"
+  },
+  {
+    "id": "wiki-sg-hospital:gleneagles-hospital",
+    "name": "Gleneagles Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3072,
+    "lon": 103.8197,
+    "lifecycle_state": "operational",
+    "type": "private_acute",
+    "cluster": "Parkway Pantai"
+  },
+  {
+    "id": "wiki-sg-hospital:parkway-east-hospital",
+    "name": "Parkway East Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3149,
+    "lon": 103.9091,
+    "lifecycle_state": "operational",
+    "type": "private_acute",
+    "cluster": "Parkway Pantai"
+  },
+  {
+    "id": "wiki-sg-hospital:raffles-hospital",
+    "name": "Raffles Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3004,
+    "lon": 103.8564,
+    "lifecycle_state": "operational",
+    "type": "private_acute",
+    "cluster": "Raffles Medical Group"
+  },
+  {
+    "id": "wiki-sg-hospital:mount-alvernia-hospital",
+    "name": "Mount Alvernia Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3422,
+    "lon": 103.8379,
+    "lifecycle_state": "operational",
+    "type": "private_acute",
+    "cluster": "Not-for-Profit"
+  },
+  {
+    "id": "wiki-sg-hospital:farrer-park-hospital",
+    "name": "Farrer Park Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3126,
+    "lon": 103.8540,
+    "lifecycle_state": "operational",
+    "type": "private_acute"
+  },
+  {
+    "id": "wiki-sg-hospital:thomson-medical-centre",
+    "name": "Thomson Medical Centre",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3218,
+    "lon": 103.8381,
+    "lifecycle_state": "operational",
+    "type": "private_acute",
+    "cluster": "Thomson Medical Group"
+  },
+  {
+    "id": "wiki-sg-hospital:crawfurd-hospital",
+    "name": "Crawfurd Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3250,
+    "lon": 103.8134,
+    "lifecycle_state": "operational",
+    "type": "private_acute"
+  },
+  {
+    "id": "wiki-sg-hospital:institute-of-mental-health",
+    "name": "Institute of Mental Health",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3791,
+    "lon": 103.8754,
+    "lifecycle_state": "operational",
+    "type": "public_psychiatric",
+    "cluster": "NHG"
+  },
+  {
+    "id": "wiki-sg-hospital:outram-community-hospital",
+    "name": "Outram Community Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.2776,
+    "lon": 103.8354,
+    "lifecycle_state": "operational",
+    "type": "public_community",
+    "cluster": "SingHealth"
+  },
+  {
+    "id": "wiki-sg-hospital:sengkang-community-hospital",
+    "name": "Sengkang Community Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3961,
+    "lon": 103.8918,
+    "lifecycle_state": "operational",
+    "type": "public_community",
+    "cluster": "SingHealth"
+  },
+  {
+    "id": "wiki-sg-hospital:yishun-community-hospital",
+    "name": "Yishun Community Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.4243,
+    "lon": 103.8388,
+    "lifecycle_state": "operational",
+    "type": "public_community",
+    "cluster": "NHG"
+  },
+  {
+    "id": "wiki-sg-hospital:jurong-community-hospital",
+    "name": "Jurong Community Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3327,
+    "lon": 103.7466,
+    "lifecycle_state": "operational",
+    "type": "public_community",
+    "cluster": "NUHS"
+  },
+  {
+    "id": "wiki-sg-hospital:ang-mo-kio-thye-hua-kwan-hospital",
+    "name": "Ang Mo Kio - Thye Hua Kwan Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3758,
+    "lon": 103.8488,
+    "lifecycle_state": "operational",
+    "type": "community",
+    "cluster": "Not-for-Profit"
+  },
+  {
+    "id": "wiki-sg-hospital:ren-ci-community-hospital",
+    "name": "Ren Ci Community Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3220,
+    "lon": 103.8449,
+    "lifecycle_state": "operational",
+    "type": "community",
+    "cluster": "Not-for-Profit"
+  },
+  {
+    "id": "wiki-sg-hospital:st-andrew-s-community-hospital",
+    "name": "St. Andrew's Community Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3432,
+    "lon": 103.9530,
+    "lifecycle_state": "operational",
+    "type": "community",
+    "cluster": "Not-for-Profit"
+  },
+  {
+    "id": "wiki-sg-hospital:st-luke-s-hospital",
+    "name": "St Luke's Hospital",
+    "source_page": "https://en.wikipedia.org/wiki/List_of_hospitals_in_Singapore",
+    "lat": 1.3469,
+    "lon": 103.7541,
+    "lifecycle_state": "operational",
+    "type": "community",
+    "cluster": "Not-for-Profit"
+  }
+]

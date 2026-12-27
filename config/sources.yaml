@@ -1,0 +1,81 @@
+# sources.yaml — Government transaction data source configurations
+#
+# Each top-level key is a source identifier used for government transaction ingestion.
+# Fields map to the Source ORM model.
+#
+#   name                — human-readable source name
+#   type                — source category (government)
+#   compliance_mode     — data access method (api)
+#   collection_strategy — technical fetch strategy (http)
+#   base_url            — root URL for the source
+#   rate_limit_rpm      — max requests per minute
+#   expected_min_yield  — minimum expected records per run
+#   source_identifier   — deterministic source identifier used for attribution
+#   dataset_id          — upstream dataset identifier for dataset-backed sources
+#   dataset_family      — source-specific family (e.g. rental vs resale)
+#   extraction_method   — concrete extraction method (e.g. datastore_search)
+#   refresh_cadence     — source refresh cadence (e.g. monthly)
+#   license             — optional source license metadata (name, url)
+#   required_columns    — required schema columns for contract validation
+
+ura:
+  name: URA
+  type: government
+  compliance_mode: api
+  collection_strategy: http
+  base_url: https://eservice.ura.gov.sg/uraDataService
+  rate_limit_rpm: 120
+  expected_min_yield: 0
+
+hdb_rental:
+  name: HDB Rental
+  type: government
+  compliance_mode: api
+  collection_strategy: http
+  base_url: https://data.gov.sg
+  rate_limit_rpm: 24
+  expected_min_yield: 0
+  source_identifier: hdb-public-housing:d_c9f57187485a850908655db0e8cfe651
+  dataset_id: d_c9f57187485a850908655db0e8cfe651
+  dataset_family: rental
+  extraction_method: datastore_search
+  refresh_cadence: monthly
+  license:
+    name: Singapore Open Data Licence
+    url: https://data.gov.sg/open-data-licence
+  required_columns:
+    - rent_approval_date
+    - town
+    - block
+    - street_name
+    - flat_type
+    - monthly_rent
+
+hdb_resale:
+  name: HDB Resale
+  type: government
+  compliance_mode: api
+  collection_strategy: http
+  base_url: https://data.gov.sg
+  rate_limit_rpm: 24
+  expected_min_yield: 0
+  source_identifier: hdb-public-housing:d_8b84c4ee58e3cfc0ece0d773c8ca6abc
+  dataset_id: d_8b84c4ee58e3cfc0ece0d773c8ca6abc
+  dataset_family: resale
+  extraction_method: datastore_search
+  refresh_cadence: monthly
+  license:
+    name: Singapore Open Data Licence
+    url: https://data.gov.sg/open-data-licence
+  required_columns:
+    - month
+    - town
+    - flat_type
+    - block
+    - street_name
+    - storey_range
+    - floor_area_sqm
+    - flat_model
+    - lease_commence_date
+    - remaining_lease
+    - resale_price

@@ -1,0 +1,1507 @@
+[
+  {
+    "stn_code": "NS1",
+    "station_name": "Jurong East",
+    "lat": 1.3331,
+    "lon": 103.742,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW24",
+    "station_name": "Jurong East",
+    "lat": 1.3331,
+    "lon": 103.742,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS2",
+    "station_name": "Bukit Batok",
+    "lat": 1.349,
+    "lon": 103.7496,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS3",
+    "station_name": "Bukit Gombak",
+    "lat": 1.3588,
+    "lon": 103.7517,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS4",
+    "station_name": "Choa Chu Kang",
+    "lat": 1.3853,
+    "lon": 103.7444,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "BP1",
+    "station_name": "Choa Chu Kang",
+    "lat": 1.3853,
+    "lon": 103.7444,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS5",
+    "station_name": "Yew Tee",
+    "lat": 1.3972,
+    "lon": 103.7474,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS7",
+    "station_name": "Kranji",
+    "lat": 1.4252,
+    "lon": 103.7619,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS8",
+    "station_name": "Marsiling",
+    "lat": 1.4326,
+    "lon": 103.7743,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS9",
+    "station_name": "Woodlands",
+    "lat": 1.437,
+    "lon": 103.7864,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE2",
+    "station_name": "Woodlands",
+    "lat": 1.437,
+    "lon": 103.7864,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS10",
+    "station_name": "Admiralty",
+    "lat": 1.4408,
+    "lon": 103.8008,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS11",
+    "station_name": "Sembawang",
+    "lat": 1.449,
+    "lon": 103.8199,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS12",
+    "station_name": "Canberra",
+    "lat": 1.4432,
+    "lon": 103.8298,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS13",
+    "station_name": "Yishun",
+    "lat": 1.4294,
+    "lon": 103.8354,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS14",
+    "station_name": "Khatib",
+    "lat": 1.4176,
+    "lon": 103.8329,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS15",
+    "station_name": "Yio Chu Kang",
+    "lat": 1.3816,
+    "lon": 103.8449,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS16",
+    "station_name": "Ang Mo Kio",
+    "lat": 1.37,
+    "lon": 103.8496,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS17",
+    "station_name": "Bishan",
+    "lat": 1.351,
+    "lon": 103.8485,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC15",
+    "station_name": "Bishan",
+    "lat": 1.351,
+    "lon": 103.8485,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS18",
+    "station_name": "Braddell",
+    "lat": 1.3404,
+    "lon": 103.8468,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS19",
+    "station_name": "Toa Payoh",
+    "lat": 1.3326,
+    "lon": 103.8471,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS20",
+    "station_name": "Novena",
+    "lat": 1.3204,
+    "lon": 103.8436,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS21",
+    "station_name": "Newton",
+    "lat": 1.3125,
+    "lon": 103.8385,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT11",
+    "station_name": "Newton",
+    "lat": 1.3125,
+    "lon": 103.8385,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS22",
+    "station_name": "Orchard",
+    "lat": 1.3045,
+    "lon": 103.832,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE14",
+    "station_name": "Orchard",
+    "lat": 1.3045,
+    "lon": 103.832,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS23",
+    "station_name": "Somerset",
+    "lat": 1.3006,
+    "lon": 103.8387,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS24",
+    "station_name": "Dhoby Ghaut",
+    "lat": 1.2993,
+    "lon": 103.8458,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE6",
+    "station_name": "Dhoby Ghaut",
+    "lat": 1.2993,
+    "lon": 103.8458,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC1",
+    "station_name": "Dhoby Ghaut",
+    "lat": 1.2993,
+    "lon": 103.8458,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS25",
+    "station_name": "City Hall",
+    "lat": 1.2931,
+    "lon": 103.852,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW13",
+    "station_name": "City Hall",
+    "lat": 1.2931,
+    "lon": 103.852,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS26",
+    "station_name": "Raffles Place",
+    "lat": 1.2838,
+    "lon": 103.8515,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW14",
+    "station_name": "Raffles Place",
+    "lat": 1.2838,
+    "lon": 103.8515,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS27",
+    "station_name": "Marina Bay",
+    "lat": 1.2765,
+    "lon": 103.8545,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CE2",
+    "station_name": "Marina Bay",
+    "lat": 1.2765,
+    "lon": 103.8545,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE20",
+    "station_name": "Marina Bay",
+    "lat": 1.2765,
+    "lon": 103.8545,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NS28",
+    "station_name": "Marina South Pier",
+    "lat": 1.2708,
+    "lon": 103.8633,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW1",
+    "station_name": "Pasir Ris",
+    "lat": 1.3731,
+    "lon": 103.9494,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW2",
+    "station_name": "Tampines",
+    "lat": 1.3527,
+    "lon": 103.9452,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT32",
+    "station_name": "Tampines",
+    "lat": 1.3527,
+    "lon": 103.9452,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW3",
+    "station_name": "Simei",
+    "lat": 1.343,
+    "lon": 103.953,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW4",
+    "station_name": "Tanah Merah",
+    "lat": 1.3273,
+    "lon": 103.9462,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW5",
+    "station_name": "Bedok",
+    "lat": 1.324,
+    "lon": 103.9299,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW6",
+    "station_name": "Kembangan",
+    "lat": 1.3209,
+    "lon": 103.9128,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW7",
+    "station_name": "Eunos",
+    "lat": 1.3196,
+    "lon": 103.903,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW8",
+    "station_name": "Paya Lebar",
+    "lat": 1.3179,
+    "lon": 103.8924,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC9",
+    "station_name": "Paya Lebar",
+    "lat": 1.3179,
+    "lon": 103.8924,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW9",
+    "station_name": "Aljunied",
+    "lat": 1.3161,
+    "lon": 103.8829,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW10",
+    "station_name": "Kallang",
+    "lat": 1.3111,
+    "lon": 103.8716,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW11",
+    "station_name": "Lavender",
+    "lat": 1.3073,
+    "lon": 103.8633,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW12",
+    "station_name": "Bugis",
+    "lat": 1.3009,
+    "lon": 103.8563,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT14",
+    "station_name": "Bugis",
+    "lat": 1.3009,
+    "lon": 103.8563,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW15",
+    "station_name": "Tanjong Pagar",
+    "lat": 1.2763,
+    "lon": 103.8456,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW16",
+    "station_name": "Outram Park",
+    "lat": 1.2801,
+    "lon": 103.8395,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE3",
+    "station_name": "Outram Park",
+    "lat": 1.2801,
+    "lon": 103.8395,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE17",
+    "station_name": "Outram Park",
+    "lat": 1.2801,
+    "lon": 103.8395,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW17",
+    "station_name": "Tiong Bahru",
+    "lat": 1.2863,
+    "lon": 103.8274,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW18",
+    "station_name": "Redhill",
+    "lat": 1.2896,
+    "lon": 103.8172,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW19",
+    "station_name": "Queenstown",
+    "lat": 1.2943,
+    "lon": 103.8061,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW20",
+    "station_name": "Commonwealth",
+    "lat": 1.3023,
+    "lon": 103.798,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW21",
+    "station_name": "Buona Vista",
+    "lat": 1.3072,
+    "lon": 103.79,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC22",
+    "station_name": "Buona Vista",
+    "lat": 1.3072,
+    "lon": 103.79,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW22",
+    "station_name": "Dover",
+    "lat": 1.3113,
+    "lon": 103.7788,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW23",
+    "station_name": "Clementi",
+    "lat": 1.3152,
+    "lon": 103.7654,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW25",
+    "station_name": "Chinese Garden",
+    "lat": 1.3425,
+    "lon": 103.7325,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW26",
+    "station_name": "Lakeside",
+    "lat": 1.3441,
+    "lon": 103.7209,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW27",
+    "station_name": "Boon Lay",
+    "lat": 1.3387,
+    "lon": 103.7057,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW28",
+    "station_name": "Pioneer",
+    "lat": 1.3376,
+    "lon": 103.6971,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW29",
+    "station_name": "Joo Koon",
+    "lat": 1.3277,
+    "lon": 103.6783,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW30",
+    "station_name": "Gul Circle",
+    "lat": 1.319,
+    "lon": 103.6606,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW31",
+    "station_name": "Tuas Crescent",
+    "lat": 1.3217,
+    "lon": 103.6489,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW32",
+    "station_name": "Tuas West Road",
+    "lat": 1.331,
+    "lon": 103.6396,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "EW33",
+    "station_name": "Tuas Link",
+    "lat": 1.3404,
+    "lon": 103.6372,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CG1",
+    "station_name": "Expo",
+    "lat": 1.3353,
+    "lon": 103.9615,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT35",
+    "station_name": "Expo",
+    "lat": 1.3353,
+    "lon": 103.9615,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CG2",
+    "station_name": "Changi Airport",
+    "lat": 1.3572,
+    "lon": 103.9886,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE1",
+    "station_name": "HarbourFront",
+    "lat": 1.2651,
+    "lon": 103.8196,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC29",
+    "station_name": "HarbourFront",
+    "lat": 1.2651,
+    "lon": 103.8196,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE4",
+    "station_name": "Chinatown",
+    "lat": 1.2845,
+    "lon": 103.8444,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT19",
+    "station_name": "Chinatown",
+    "lat": 1.2845,
+    "lon": 103.8444,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE5",
+    "station_name": "Clarke Quay",
+    "lat": 1.2885,
+    "lon": 103.8467,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE7",
+    "station_name": "Little India",
+    "lat": 1.3066,
+    "lon": 103.8495,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT12",
+    "station_name": "Little India",
+    "lat": 1.3066,
+    "lon": 103.8495,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE8",
+    "station_name": "Farrer Park",
+    "lat": 1.3124,
+    "lon": 103.8543,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE9",
+    "station_name": "Boon Keng",
+    "lat": 1.3197,
+    "lon": 103.8617,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE10",
+    "station_name": "Potong Pasir",
+    "lat": 1.3315,
+    "lon": 103.8688,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE11",
+    "station_name": "Woodleigh",
+    "lat": 1.3394,
+    "lon": 103.8712,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE12",
+    "station_name": "Serangoon",
+    "lat": 1.3499,
+    "lon": 103.8731,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC13",
+    "station_name": "Serangoon",
+    "lat": 1.3499,
+    "lon": 103.8731,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE13",
+    "station_name": "Kovan",
+    "lat": 1.3596,
+    "lon": 103.8854,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE14",
+    "station_name": "Hougang",
+    "lat": 1.3713,
+    "lon": 103.8921,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE15",
+    "station_name": "Buangkok",
+    "lat": 1.3832,
+    "lon": 103.8929,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE16",
+    "station_name": "Sengkang",
+    "lat": 1.3915,
+    "lon": 103.8953,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "STC",
+    "station_name": "Sengkang",
+    "lat": 1.3915,
+    "lon": 103.8953,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "NE17",
+    "station_name": "Punggol",
+    "lat": 1.4054,
+    "lon": 103.9024,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PTC",
+    "station_name": "Punggol",
+    "lat": 1.4054,
+    "lon": 103.9024,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC2",
+    "station_name": "Bras Basah",
+    "lat": 1.2966,
+    "lon": 103.8509,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC3",
+    "station_name": "Esplanade",
+    "lat": 1.2936,
+    "lon": 103.8554,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC4",
+    "station_name": "Promenade",
+    "lat": 1.2935,
+    "lon": 103.861,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT15",
+    "station_name": "Promenade",
+    "lat": 1.2935,
+    "lon": 103.861,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC5",
+    "station_name": "Nicoll Highway",
+    "lat": 1.2995,
+    "lon": 103.8634,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC6",
+    "station_name": "Stadium",
+    "lat": 1.3029,
+    "lon": 103.875,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC7",
+    "station_name": "Mountbatten",
+    "lat": 1.3066,
+    "lon": 103.8825,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC8",
+    "station_name": "Dakota",
+    "lat": 1.3084,
+    "lon": 103.8888,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC10",
+    "station_name": "MacPherson",
+    "lat": 1.3263,
+    "lon": 103.8899,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT26",
+    "station_name": "MacPherson",
+    "lat": 1.3263,
+    "lon": 103.8899,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC11",
+    "station_name": "Tai Seng",
+    "lat": 1.3356,
+    "lon": 103.8877,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC12",
+    "station_name": "Bartley",
+    "lat": 1.3424,
+    "lon": 103.8798,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC14",
+    "station_name": "Lorong Chuan",
+    "lat": 1.3517,
+    "lon": 103.8642,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC16",
+    "station_name": "Marymount",
+    "lat": 1.3488,
+    "lon": 103.8394,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC17",
+    "station_name": "Caldecott",
+    "lat": 1.3374,
+    "lon": 103.8392,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE9",
+    "station_name": "Caldecott",
+    "lat": 1.3374,
+    "lon": 103.8392,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC19",
+    "station_name": "Botanic Gardens",
+    "lat": 1.3225,
+    "lon": 103.8154,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT9",
+    "station_name": "Botanic Gardens",
+    "lat": 1.3225,
+    "lon": 103.8154,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC20",
+    "station_name": "Farrer Road",
+    "lat": 1.3175,
+    "lon": 103.8077,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC21",
+    "station_name": "Holland Village",
+    "lat": 1.3118,
+    "lon": 103.7958,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC23",
+    "station_name": "one-north",
+    "lat": 1.2993,
+    "lon": 103.7873,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC24",
+    "station_name": "Kent Ridge",
+    "lat": 1.294,
+    "lon": 103.7848,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC25",
+    "station_name": "Haw Par Villa",
+    "lat": 1.2826,
+    "lon": 103.7824,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC26",
+    "station_name": "Pasir Panjang",
+    "lat": 1.2762,
+    "lon": 103.7919,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC27",
+    "station_name": "Labrador Park",
+    "lat": 1.2724,
+    "lon": 103.8023,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CC28",
+    "station_name": "Telok Blangah",
+    "lat": 1.2706,
+    "lon": 103.8096,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "CE1",
+    "station_name": "Bayfront",
+    "lat": 1.2821,
+    "lon": 103.8592,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT16",
+    "station_name": "Bayfront",
+    "lat": 1.2821,
+    "lon": 103.8592,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT1",
+    "station_name": "Bukit Panjang",
+    "lat": 1.3788,
+    "lon": 103.7764,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "BP6",
+    "station_name": "Bukit Panjang",
+    "lat": 1.3788,
+    "lon": 103.7764,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT2",
+    "station_name": "Cashew",
+    "lat": 1.37,
+    "lon": 103.7739,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT3",
+    "station_name": "Hillview",
+    "lat": 1.3626,
+    "lon": 103.7675,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT4",
+    "station_name": "Hume",
+    "lat": 1.3526,
+    "lon": 103.7629,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT5",
+    "station_name": "Beauty World",
+    "lat": 1.3408,
+    "lon": 103.7752,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT6",
+    "station_name": "King Albert Park",
+    "lat": 1.3347,
+    "lon": 103.7842,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT7",
+    "station_name": "Sixth Avenue",
+    "lat": 1.33,
+    "lon": 103.7956,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT8",
+    "station_name": "Tan Kah Kee",
+    "lat": 1.3256,
+    "lon": 103.8075,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT10",
+    "station_name": "Stevens",
+    "lat": 1.32,
+    "lon": 103.8263,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE11",
+    "station_name": "Stevens",
+    "lat": 1.32,
+    "lon": 103.8263,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT13",
+    "station_name": "Rochor",
+    "lat": 1.304,
+    "lon": 103.8525,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT17",
+    "station_name": "Downtown",
+    "lat": 1.2796,
+    "lon": 103.8523,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT18",
+    "station_name": "Telok Ayer",
+    "lat": 1.2815,
+    "lon": 103.8476,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT20",
+    "station_name": "Fort Canning",
+    "lat": 1.2921,
+    "lon": 103.8447,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT21",
+    "station_name": "Bencoolen",
+    "lat": 1.298,
+    "lon": 103.8497,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT22",
+    "station_name": "Jalan Besar",
+    "lat": 1.3055,
+    "lon": 103.8559,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT23",
+    "station_name": "Bendemeer",
+    "lat": 1.3136,
+    "lon": 103.8618,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT24",
+    "station_name": "Geylang Bahru",
+    "lat": 1.3218,
+    "lon": 103.8715,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT25",
+    "station_name": "Mattar",
+    "lat": 1.3262,
+    "lon": 103.883,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT27",
+    "station_name": "Ubi",
+    "lat": 1.3296,
+    "lon": 103.8976,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT28",
+    "station_name": "Kaki Bukit",
+    "lat": 1.3348,
+    "lon": 103.9083,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT29",
+    "station_name": "Bedok North",
+    "lat": 1.334,
+    "lon": 103.919,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT30",
+    "station_name": "Bedok Reservoir",
+    "lat": 1.3361,
+    "lon": 103.9321,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT31",
+    "station_name": "Tampines West",
+    "lat": 1.3456,
+    "lon": 103.938,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT33",
+    "station_name": "Tampines East",
+    "lat": 1.3561,
+    "lon": 103.9539,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "DT34",
+    "station_name": "Upper Changi",
+    "lat": 1.3415,
+    "lon": 103.9616,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE1",
+    "station_name": "Woodlands North",
+    "lat": 1.4487,
+    "lon": 103.786,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE3",
+    "station_name": "Woodlands South",
+    "lat": 1.4266,
+    "lon": 103.799,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE4",
+    "station_name": "Springleaf",
+    "lat": 1.4033,
+    "lon": 103.8192,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE5",
+    "station_name": "Lentor",
+    "lat": 1.3916,
+    "lon": 103.8366,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE6",
+    "station_name": "Mayflower",
+    "lat": 1.3786,
+    "lon": 103.8389,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE7",
+    "station_name": "Bright Hill",
+    "lat": 1.3625,
+    "lon": 103.8399,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE8",
+    "station_name": "Upper Thomson",
+    "lat": 1.3548,
+    "lon": 103.8328,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE10",
+    "station_name": "Mount Pleasant",
+    "lat": 1.3282,
+    "lon": 103.8295,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE12",
+    "station_name": "Napier",
+    "lat": 1.3066,
+    "lon": 103.8177,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE13",
+    "station_name": "Tanglin",
+    "lat": 1.3059,
+    "lon": 103.8236,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE15",
+    "station_name": "Great World",
+    "lat": 1.2952,
+    "lon": 103.828,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE16",
+    "station_name": "Havelock",
+    "lat": 1.2893,
+    "lon": 103.8323,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE18",
+    "station_name": "Maxwell",
+    "lat": 1.2794,
+    "lon": 103.8446,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE19",
+    "station_name": "Shenton Way",
+    "lat": 1.2793,
+    "lon": 103.8497,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE22",
+    "station_name": "Gardens by the Bay",
+    "lat": 1.2816,
+    "lon": 103.8638,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE23",
+    "station_name": "Tanjong Rhu",
+    "lat": 1.297364,
+    "lon": 103.873443,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE24",
+    "station_name": "Katong Park",
+    "lat": 1.3028,
+    "lon": 103.8828,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE25",
+    "station_name": "Tanjong Katong",
+    "lat": 1.3057,
+    "lon": 103.8918,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE26",
+    "station_name": "Marine Parade",
+    "lat": 1.3022,
+    "lon": 103.901,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE27",
+    "station_name": "Marine Terrace",
+    "lat": 1.3056,
+    "lon": 103.9082,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE28",
+    "station_name": "Siglap",
+    "lat": 1.3145,
+    "lon": 103.9261,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE29",
+    "station_name": "Bayshore",
+    "lat": 1.3194,
+    "lon": 103.9382,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE30",
+    "station_name": "Bedok South",
+    "lat": 1.3283,
+    "lon": 103.9479,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "TE31",
+    "station_name": "Sungei Bedok",
+    "lat": 1.336,
+    "lon": 103.9596,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "BP2",
+    "station_name": "South View",
+    "lat": 1.3814,
+    "lon": 103.7457,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "BP3",
+    "station_name": "Keat Hong",
+    "lat": 1.3789,
+    "lon": 103.7471,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "BP4",
+    "station_name": "Teck Whye",
+    "lat": 1.3773,
+    "lon": 103.7549,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "BP5",
+    "station_name": "Phoenix",
+    "lat": 1.3785,
+    "lon": 103.7674,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "BP7",
+    "station_name": "Petir",
+    "lat": 1.38,
+    "lon": 103.7689,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "BP8",
+    "station_name": "Pending",
+    "lat": 1.3797,
+    "lon": 103.7613,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "BP9",
+    "station_name": "Bangkit",
+    "lat": 1.3813,
+    "lon": 103.7761,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "BP10",
+    "station_name": "Fajar",
+    "lat": 1.384,
+    "lon": 103.7744,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "BP11",
+    "station_name": "Segar",
+    "lat": 1.3852,
+    "lon": 103.7722,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "BP12",
+    "station_name": "Jelapang",
+    "lat": 1.3847,
+    "lon": 103.7636,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "BP13",
+    "station_name": "Senja",
+    "lat": 1.3823,
+    "lon": 103.7558,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "SE1",
+    "station_name": "Compassvale",
+    "lat": 1.3963,
+    "lon": 103.9026,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "SE2",
+    "station_name": "Rumbia",
+    "lat": 1.3955,
+    "lon": 103.9107,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "SE3",
+    "station_name": "Bakau",
+    "lat": 1.3946,
+    "lon": 103.9162,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "SE4",
+    "station_name": "Kangkar",
+    "lat": 1.3929,
+    "lon": 103.9212,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "SE5",
+    "station_name": "Ranggung",
+    "lat": 1.3904,
+    "lon": 103.9162,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "SW1",
+    "station_name": "Cheng Lim",
+    "lat": 1.3973,
+    "lon": 103.8912,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "SW2",
+    "station_name": "Farmway",
+    "lat": 1.3998,
+    "lon": 103.8879,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "SW3",
+    "station_name": "Kupang",
+    "lat": 1.4025,
+    "lon": 103.8889,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "SW4",
+    "station_name": "Thanggam",
+    "lat": 1.4021,
+    "lon": 103.8957,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "SW5",
+    "station_name": "Fernvale",
+    "lat": 1.3991,
+    "lon": 103.8968,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "SW6",
+    "station_name": "Layar",
+    "lat": 1.3965,
+    "lon": 103.8988,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "SW7",
+    "station_name": "Tongkang",
+    "lat": 1.3935,
+    "lon": 103.897,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "SW8",
+    "station_name": "Renjong",
+    "lat": 1.3926,
+    "lon": 103.8953,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PE1",
+    "station_name": "Cove",
+    "lat": 1.4032,
+    "lon": 103.9095,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PE2",
+    "station_name": "Meridian",
+    "lat": 1.4009,
+    "lon": 103.9155,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PE3",
+    "station_name": "Coral Edge",
+    "lat": 1.4,
+    "lon": 103.9228,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PE4",
+    "station_name": "Riviera",
+    "lat": 1.4027,
+    "lon": 103.9252,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PE5",
+    "station_name": "Kadaloor",
+    "lat": 1.4062,
+    "lon": 103.923,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PE6",
+    "station_name": "Oasis",
+    "lat": 1.4089,
+    "lon": 103.9168,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PE7",
+    "station_name": "Damai",
+    "lat": 1.4077,
+    "lon": 103.9098,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PW1",
+    "station_name": "Sam Kee",
+    "lat": 1.4117,
+    "lon": 103.902,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PW2",
+    "station_name": "Teck Lee",
+    "lat": 1.4158,
+    "lon": 103.8978,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PW3",
+    "station_name": "Punggol Point",
+    "lat": 1.4197,
+    "lon": 103.9051,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PW4",
+    "station_name": "Samudera",
+    "lat": 1.4173,
+    "lon": 103.9109,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PW5",
+    "station_name": "Nibong",
+    "lat": 1.4147,
+    "lon": 103.9145,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PW6",
+    "station_name": "Sumang",
+    "lat": 1.4121,
+    "lon": 103.9143,
+    "lifecycle_state": "operational"
+  },
+  {
+    "stn_code": "PW7",
+    "station_name": "Soo Teck",
+    "lat": 1.4085,
+    "lon": 103.9082,
+    "lifecycle_state": "operational"
+  }
+]

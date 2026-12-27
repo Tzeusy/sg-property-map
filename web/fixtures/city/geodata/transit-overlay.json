@@ -1,0 +1,13 @@
+{
+"as_of": "2026-07-21",
+"stations": [
+{"name": "Sample South", "station_code": "SL1", "lat": 1.3325, "lon": 103.85, "is_interchange": false, "status": "operational", "lines": [{"line_code": "SL", "line_name": "Sample Line", "color_hex": "#d42e12"}]},
+{"name": "Sample Central", "station_code": "SL2", "lat": 1.342, "lon": 103.853, "is_interchange": true, "status": "operational", "lines": [{"line_code": "SL", "line_name": "Sample Line", "color_hex": "#d42e12"}, {"line_code": "TL", "line_name": "Test Line", "color_hex": "#005ec4"}]},
+{"name": "Sample North", "station_code": "SL3", "lat": 1.353, "lon": 103.85, "is_interchange": false, "status": "operational", "lines": [{"line_code": "SL", "line_name": "Sample Line", "color_hex": "#d42e12"}]},
+{"name": "Test East", "station_code": "TL2", "lat": 1.343, "lon": 103.863, "is_interchange": false, "status": "operational", "lines": [{"line_code": "TL", "line_name": "Test Line", "color_hex": "#005ec4"}]}
+],
+"lines": [
+{"line_code": "SL", "name": "Sample Line", "color_hex": "#d42e12", "status": "operational", "segments": [{"path": null, "start_lat": 1.3325, "start_lon": 103.85, "end_lat": 1.342, "end_lon": 103.853}, {"path": null, "start_lat": 1.342, "start_lon": 103.853, "end_lat": 1.353, "end_lon": 103.85}]},
+{"line_code": "TL", "name": "Test Line", "color_hex": "#005ec4", "status": "operational", "segments": [{"path": null, "start_lat": 1.342, "start_lon": 103.853, "end_lat": 1.343, "end_lon": 103.863}]}
+]
+}

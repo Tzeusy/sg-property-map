@@ -1,0 +1,10 @@
+[
+  {
+    "school_name": "Sample Primary School",
+    "address": "1 Example Street",
+    "postal_code": "123456",
+    "lat": 1.3001,
+    "lon": 103.8001,
+    "lifecycle_state": "operational"
+  }
+]

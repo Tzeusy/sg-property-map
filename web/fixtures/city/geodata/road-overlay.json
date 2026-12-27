@@ -1,0 +1,11 @@
+{
+"lines": [
+{"id": 1, "name": "SAMPLE EXPRESSWAY", "road_class": "expressway", "road_code": "SAMPLE EXPRESSWAY", "color_hex": "#e11d48"},
+{"id": 2, "name": "SAMPLE ROAD", "road_class": "major_road", "road_code": "SAMPLE ROAD", "color_hex": "#6b7280"}
+],
+"segments": [
+{"road_line_id": 1, "path": [[103.845, 1.33], [103.845, 1.356]]},
+{"road_line_id": 1, "path": [[103.845, 1.356], [103.85, 1.36]]},
+{"road_line_id": 2, "path": [[103.846, 1.34], [103.864, 1.341]]}
+]
+}

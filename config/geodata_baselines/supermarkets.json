@@ -1,0 +1,18 @@
+[
+  {
+    "store_id": "S001",
+    "store_name": "FairPrice Finest - Marina Bay Link Mall",
+    "operator": "NTUC FairPrice",
+    "lat": 1.2794,
+    "lon": 103.8546,
+    "lifecycle_state": "operational"
+  },
+  {
+    "store_id": "S002",
+    "store_name": "CS Fresh - Raffles City",
+    "operator": "Cold Storage",
+    "lat": 1.2932,
+    "lon": 103.8522,
+    "lifecycle_state": "operational"
+  }
+]

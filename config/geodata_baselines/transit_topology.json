@@ -1,0 +1,6091 @@
+{
+  "lines": [
+    {
+      "line_code": "NSL",
+      "line_name": "North South Line",
+      "line_color": "#D42E12",
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "line_name": "East West Line",
+      "line_color": "#009645",
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CGL",
+      "line_name": "Changi Airport Branch",
+      "line_color": "#009645",
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CEL",
+      "line_name": "Circle Line Extension",
+      "line_color": "#FA9E0D",
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "line_name": "North East Line",
+      "line_color": "#9900AA",
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "line_name": "Circle Line",
+      "line_color": "#FA9E0D",
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "line_name": "Downtown Line",
+      "line_color": "#005EC4",
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "line_name": "Thomson-East Coast Line",
+      "line_color": "#9D5B25",
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "BPL",
+      "line_name": "Bukit Panjang LRT",
+      "line_color": "#7C8792",
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "line_name": "Sengkang LRT",
+      "line_color": "#7C8792",
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "line_name": "Punggol LRT",
+      "line_color": "#7C8792",
+      "lifecycle_state": "operational"
+    }
+  ],
+  "stations": [
+    {
+      "station_code": "NS1",
+      "station_name": "Jurong East",
+      "lat": 1.3331,
+      "lon": 103.742,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS2",
+      "station_name": "Bukit Batok",
+      "lat": 1.349,
+      "lon": 103.7496,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS3",
+      "station_name": "Bukit Gombak",
+      "lat": 1.3588,
+      "lon": 103.7517,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS4",
+      "station_name": "Choa Chu Kang",
+      "lat": 1.3853,
+      "lon": 103.7444,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS5",
+      "station_name": "Yew Tee",
+      "lat": 1.3972,
+      "lon": 103.7474,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS6",
+      "station_name": "Marsiling",
+      "lat": 1.4126,
+      "lon": 103.774,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS7",
+      "station_name": "Kranji",
+      "lat": 1.4252,
+      "lon": 103.7619,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS8",
+      "station_name": "Marsiling",
+      "lat": 1.4326,
+      "lon": 103.7743,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS9",
+      "station_name": "Woodlands",
+      "lat": 1.437,
+      "lon": 103.7864,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS10",
+      "station_name": "Admiralty",
+      "lat": 1.4408,
+      "lon": 103.8008,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS11",
+      "station_name": "Sembawang",
+      "lat": 1.449,
+      "lon": 103.8199,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS12",
+      "station_name": "Canberra",
+      "lat": 1.4432,
+      "lon": 103.8298,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS13",
+      "station_name": "Yishun",
+      "lat": 1.4294,
+      "lon": 103.8354,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS14",
+      "station_name": "Khatib",
+      "lat": 1.4176,
+      "lon": 103.8329,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS15",
+      "station_name": "Yio Chu Kang",
+      "lat": 1.3816,
+      "lon": 103.8449,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS16",
+      "station_name": "Ang Mo Kio",
+      "lat": 1.37,
+      "lon": 103.8496,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS17",
+      "station_name": "Bishan",
+      "lat": 1.351,
+      "lon": 103.8485,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS18",
+      "station_name": "Braddell",
+      "lat": 1.3404,
+      "lon": 103.8468,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS19",
+      "station_name": "Toa Payoh",
+      "lat": 1.3326,
+      "lon": 103.8471,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS20",
+      "station_name": "Novena",
+      "lat": 1.3204,
+      "lon": 103.8436,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS21",
+      "station_name": "Newton",
+      "lat": 1.3125,
+      "lon": 103.8385,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS22",
+      "station_name": "Orchard",
+      "lat": 1.3045,
+      "lon": 103.832,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS23",
+      "station_name": "Somerset",
+      "lat": 1.3006,
+      "lon": 103.8387,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS24",
+      "station_name": "Dhoby Ghaut",
+      "lat": 1.2993,
+      "lon": 103.8458,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS25",
+      "station_name": "City Hall",
+      "lat": 1.2931,
+      "lon": 103.852,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS26",
+      "station_name": "Raffles Place",
+      "lat": 1.2838,
+      "lon": 103.8515,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS27",
+      "station_name": "Marina Bay",
+      "lat": 1.2765,
+      "lon": 103.8545,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS28",
+      "station_name": "Marina South Pier",
+      "lat": 1.2708,
+      "lon": 103.8633,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW1",
+      "station_name": "Pasir Ris",
+      "lat": 1.3731,
+      "lon": 103.9494,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW2",
+      "station_name": "Tampines",
+      "lat": 1.3527,
+      "lon": 103.9452,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW3",
+      "station_name": "Simei",
+      "lat": 1.343,
+      "lon": 103.953,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW4",
+      "station_name": "Tanah Merah",
+      "lat": 1.3273,
+      "lon": 103.9462,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW5",
+      "station_name": "Bedok",
+      "lat": 1.324,
+      "lon": 103.9299,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW6",
+      "station_name": "Kembangan",
+      "lat": 1.3209,
+      "lon": 103.9128,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW7",
+      "station_name": "Eunos",
+      "lat": 1.3196,
+      "lon": 103.903,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW8",
+      "station_name": "Paya Lebar",
+      "lat": 1.3179,
+      "lon": 103.8924,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW9",
+      "station_name": "Aljunied",
+      "lat": 1.3161,
+      "lon": 103.8829,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW10",
+      "station_name": "Kallang",
+      "lat": 1.3111,
+      "lon": 103.8716,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW11",
+      "station_name": "Lavender",
+      "lat": 1.3073,
+      "lon": 103.8633,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW12",
+      "station_name": "Bugis",
+      "lat": 1.3009,
+      "lon": 103.8563,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW13",
+      "station_name": "City Hall",
+      "lat": 1.2931,
+      "lon": 103.852,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW14",
+      "station_name": "Raffles Place",
+      "lat": 1.2838,
+      "lon": 103.8515,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW15",
+      "station_name": "Tanjong Pagar",
+      "lat": 1.2763,
+      "lon": 103.8456,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW16",
+      "station_name": "Outram Park",
+      "lat": 1.2801,
+      "lon": 103.8395,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW17",
+      "station_name": "Tiong Bahru",
+      "lat": 1.2863,
+      "lon": 103.8274,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW18",
+      "station_name": "Redhill",
+      "lat": 1.2896,
+      "lon": 103.8172,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW19",
+      "station_name": "Queenstown",
+      "lat": 1.2943,
+      "lon": 103.8061,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW20",
+      "station_name": "Commonwealth",
+      "lat": 1.3023,
+      "lon": 103.798,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW21",
+      "station_name": "Buona Vista",
+      "lat": 1.3072,
+      "lon": 103.79,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW22",
+      "station_name": "Dover",
+      "lat": 1.3113,
+      "lon": 103.7788,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW23",
+      "station_name": "Clementi",
+      "lat": 1.3152,
+      "lon": 103.7654,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW24",
+      "station_name": "Jurong East",
+      "lat": 1.3331,
+      "lon": 103.742,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW25",
+      "station_name": "Chinese Garden",
+      "lat": 1.3425,
+      "lon": 103.7325,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW26",
+      "station_name": "Lakeside",
+      "lat": 1.3441,
+      "lon": 103.7209,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW27",
+      "station_name": "Boon Lay",
+      "lat": 1.3387,
+      "lon": 103.7057,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW28",
+      "station_name": "Pioneer",
+      "lat": 1.3376,
+      "lon": 103.6971,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW29",
+      "station_name": "Joo Koon",
+      "lat": 1.3277,
+      "lon": 103.6783,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW30",
+      "station_name": "Gul Circle",
+      "lat": 1.319,
+      "lon": 103.6606,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW31",
+      "station_name": "Tuas Crescent",
+      "lat": 1.3217,
+      "lon": 103.6489,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW32",
+      "station_name": "Tuas West Road",
+      "lat": 1.331,
+      "lon": 103.6396,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW33",
+      "station_name": "Tuas Link",
+      "lat": 1.3404,
+      "lon": 103.6372,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CG1",
+      "station_name": "Expo",
+      "lat": 1.3353,
+      "lon": 103.9615,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CG2",
+      "station_name": "Changi Airport",
+      "lat": 1.3572,
+      "lon": 103.9886,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CE1",
+      "station_name": "Bayfront",
+      "lat": 1.2821,
+      "lon": 103.8592,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CE2",
+      "station_name": "Marina Bay",
+      "lat": 1.2765,
+      "lon": 103.8545,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE1",
+      "station_name": "HarbourFront",
+      "lat": 1.2651,
+      "lon": 103.8196,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE3",
+      "station_name": "Outram Park",
+      "lat": 1.2801,
+      "lon": 103.8395,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE4",
+      "station_name": "Chinatown",
+      "lat": 1.2845,
+      "lon": 103.8444,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE5",
+      "station_name": "Clarke Quay",
+      "lat": 1.2885,
+      "lon": 103.8467,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE6",
+      "station_name": "Dhoby Ghaut",
+      "lat": 1.2993,
+      "lon": 103.8458,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE7",
+      "station_name": "Little India",
+      "lat": 1.3066,
+      "lon": 103.8495,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE8",
+      "station_name": "Farrer Park",
+      "lat": 1.3124,
+      "lon": 103.8543,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE9",
+      "station_name": "Boon Keng",
+      "lat": 1.3197,
+      "lon": 103.8617,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE10",
+      "station_name": "Potong Pasir",
+      "lat": 1.3315,
+      "lon": 103.8688,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE11",
+      "station_name": "Woodleigh",
+      "lat": 1.3394,
+      "lon": 103.8712,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE12",
+      "station_name": "Serangoon",
+      "lat": 1.3499,
+      "lon": 103.8731,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE13",
+      "station_name": "Kovan",
+      "lat": 1.3596,
+      "lon": 103.8854,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE14",
+      "station_name": "Hougang",
+      "lat": 1.3713,
+      "lon": 103.8921,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE15",
+      "station_name": "Buangkok",
+      "lat": 1.3832,
+      "lon": 103.8929,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE16",
+      "station_name": "Sengkang",
+      "lat": 1.3915,
+      "lon": 103.8953,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE17",
+      "station_name": "Punggol",
+      "lat": 1.4054,
+      "lon": 103.9024,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC1",
+      "station_name": "Dhoby Ghaut",
+      "lat": 1.2993,
+      "lon": 103.8458,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC2",
+      "station_name": "Bras Basah",
+      "lat": 1.2966,
+      "lon": 103.8509,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC3",
+      "station_name": "Esplanade",
+      "lat": 1.2936,
+      "lon": 103.8554,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC4",
+      "station_name": "Promenade",
+      "lat": 1.2935,
+      "lon": 103.861,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC5",
+      "station_name": "Nicoll Highway",
+      "lat": 1.2995,
+      "lon": 103.8634,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC6",
+      "station_name": "Stadium",
+      "lat": 1.3029,
+      "lon": 103.875,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC7",
+      "station_name": "Mountbatten",
+      "lat": 1.3066,
+      "lon": 103.8825,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC8",
+      "station_name": "Dakota",
+      "lat": 1.3084,
+      "lon": 103.8888,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC9",
+      "station_name": "Paya Lebar",
+      "lat": 1.3179,
+      "lon": 103.8924,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC10",
+      "station_name": "MacPherson",
+      "lat": 1.3263,
+      "lon": 103.8899,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC11",
+      "station_name": "Tai Seng",
+      "lat": 1.3356,
+      "lon": 103.8877,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC12",
+      "station_name": "Bartley",
+      "lat": 1.3424,
+      "lon": 103.8798,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC13",
+      "station_name": "Serangoon",
+      "lat": 1.3499,
+      "lon": 103.8731,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC14",
+      "station_name": "Lorong Chuan",
+      "lat": 1.3517,
+      "lon": 103.8642,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC15",
+      "station_name": "Bishan",
+      "lat": 1.351,
+      "lon": 103.8485,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC16",
+      "station_name": "Marymount",
+      "lat": 1.3488,
+      "lon": 103.8394,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC17",
+      "station_name": "Caldecott",
+      "lat": 1.3374,
+      "lon": 103.8392,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC19",
+      "station_name": "Botanic Gardens",
+      "lat": 1.3225,
+      "lon": 103.8154,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC20",
+      "station_name": "Farrer Road",
+      "lat": 1.3175,
+      "lon": 103.8077,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC21",
+      "station_name": "Holland Village",
+      "lat": 1.3118,
+      "lon": 103.7958,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC22",
+      "station_name": "Buona Vista",
+      "lat": 1.3072,
+      "lon": 103.79,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC23",
+      "station_name": "one-north",
+      "lat": 1.2993,
+      "lon": 103.7873,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC24",
+      "station_name": "Kent Ridge",
+      "lat": 1.294,
+      "lon": 103.7848,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC25",
+      "station_name": "Haw Par Villa",
+      "lat": 1.2826,
+      "lon": 103.7824,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC26",
+      "station_name": "Pasir Panjang",
+      "lat": 1.2762,
+      "lon": 103.7919,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC27",
+      "station_name": "Labrador Park",
+      "lat": 1.2724,
+      "lon": 103.8023,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC28",
+      "station_name": "Telok Blangah",
+      "lat": 1.2706,
+      "lon": 103.8096,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC29",
+      "station_name": "HarbourFront",
+      "lat": 1.2651,
+      "lon": 103.8196,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT1",
+      "station_name": "Bukit Panjang",
+      "lat": 1.3788,
+      "lon": 103.7764,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT2",
+      "station_name": "Cashew",
+      "lat": 1.37,
+      "lon": 103.7739,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT3",
+      "station_name": "Hillview",
+      "lat": 1.3626,
+      "lon": 103.7675,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT4",
+      "station_name": "Hume",
+      "lat": 1.3526,
+      "lon": 103.7629,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT5",
+      "station_name": "Beauty World",
+      "lat": 1.3408,
+      "lon": 103.7752,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT6",
+      "station_name": "King Albert Park",
+      "lat": 1.3347,
+      "lon": 103.7842,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT7",
+      "station_name": "Sixth Avenue",
+      "lat": 1.33,
+      "lon": 103.7956,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT8",
+      "station_name": "Tan Kah Kee",
+      "lat": 1.3256,
+      "lon": 103.8075,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT9",
+      "station_name": "Botanic Gardens",
+      "lat": 1.3225,
+      "lon": 103.8154,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT10",
+      "station_name": "Stevens",
+      "lat": 1.32,
+      "lon": 103.8263,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT11",
+      "station_name": "Newton",
+      "lat": 1.3125,
+      "lon": 103.8385,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT12",
+      "station_name": "Little India",
+      "lat": 1.3066,
+      "lon": 103.8495,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT13",
+      "station_name": "Rochor",
+      "lat": 1.304,
+      "lon": 103.8525,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT14",
+      "station_name": "Bugis",
+      "lat": 1.3009,
+      "lon": 103.8563,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT15",
+      "station_name": "Promenade",
+      "lat": 1.2935,
+      "lon": 103.861,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT16",
+      "station_name": "Bayfront",
+      "lat": 1.2821,
+      "lon": 103.8592,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT17",
+      "station_name": "Downtown",
+      "lat": 1.2796,
+      "lon": 103.8523,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT18",
+      "station_name": "Telok Ayer",
+      "lat": 1.2815,
+      "lon": 103.8476,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT19",
+      "station_name": "Chinatown",
+      "lat": 1.2845,
+      "lon": 103.8444,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT20",
+      "station_name": "Fort Canning",
+      "lat": 1.2921,
+      "lon": 103.8447,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT21",
+      "station_name": "Bencoolen",
+      "lat": 1.298,
+      "lon": 103.8497,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT22",
+      "station_name": "Jalan Besar",
+      "lat": 1.3055,
+      "lon": 103.8559,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT23",
+      "station_name": "Bendemeer",
+      "lat": 1.3136,
+      "lon": 103.8618,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT24",
+      "station_name": "Geylang Bahru",
+      "lat": 1.3218,
+      "lon": 103.8715,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT25",
+      "station_name": "Mattar",
+      "lat": 1.3262,
+      "lon": 103.883,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT26",
+      "station_name": "MacPherson",
+      "lat": 1.3263,
+      "lon": 103.8899,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT27",
+      "station_name": "Ubi",
+      "lat": 1.3296,
+      "lon": 103.8976,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT28",
+      "station_name": "Kaki Bukit",
+      "lat": 1.3348,
+      "lon": 103.9083,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT29",
+      "station_name": "Bedok North",
+      "lat": 1.334,
+      "lon": 103.919,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT30",
+      "station_name": "Bedok Reservoir",
+      "lat": 1.3361,
+      "lon": 103.9321,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT31",
+      "station_name": "Tampines West",
+      "lat": 1.3456,
+      "lon": 103.938,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT32",
+      "station_name": "Tampines",
+      "lat": 1.3527,
+      "lon": 103.9452,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT33",
+      "station_name": "Tampines East",
+      "lat": 1.3561,
+      "lon": 103.9539,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT34",
+      "station_name": "Upper Changi",
+      "lat": 1.3415,
+      "lon": 103.9616,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT35",
+      "station_name": "Expo",
+      "lat": 1.3353,
+      "lon": 103.9615,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE1",
+      "station_name": "Woodlands North",
+      "lat": 1.4487,
+      "lon": 103.786,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE2",
+      "station_name": "Woodlands",
+      "lat": 1.437,
+      "lon": 103.7864,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE3",
+      "station_name": "Woodlands South",
+      "lat": 1.4266,
+      "lon": 103.799,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE4",
+      "station_name": "Springleaf",
+      "lat": 1.4033,
+      "lon": 103.8192,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE5",
+      "station_name": "Lentor",
+      "lat": 1.3916,
+      "lon": 103.8366,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE6",
+      "station_name": "Mayflower",
+      "lat": 1.3786,
+      "lon": 103.8389,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE7",
+      "station_name": "Bright Hill",
+      "lat": 1.3625,
+      "lon": 103.8399,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE8",
+      "station_name": "Upper Thomson",
+      "lat": 1.3548,
+      "lon": 103.8328,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE9",
+      "station_name": "Caldecott",
+      "lat": 1.3374,
+      "lon": 103.8392,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE10",
+      "station_name": "Mount Pleasant",
+      "lat": 1.3282,
+      "lon": 103.8295,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE11",
+      "station_name": "Stevens",
+      "lat": 1.32,
+      "lon": 103.8263,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE12",
+      "station_name": "Napier",
+      "lat": 1.3066,
+      "lon": 103.8177,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE13",
+      "station_name": "Tanglin",
+      "lat": 1.3059,
+      "lon": 103.8236,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE14",
+      "station_name": "Orchard",
+      "lat": 1.3045,
+      "lon": 103.832,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE15",
+      "station_name": "Great World",
+      "lat": 1.2952,
+      "lon": 103.828,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE16",
+      "station_name": "Havelock",
+      "lat": 1.2893,
+      "lon": 103.8323,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE17",
+      "station_name": "Outram Park",
+      "lat": 1.2801,
+      "lon": 103.8395,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE18",
+      "station_name": "Maxwell",
+      "lat": 1.2794,
+      "lon": 103.8446,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE19",
+      "station_name": "Shenton Way",
+      "lat": 1.2793,
+      "lon": 103.8497,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE20",
+      "station_name": "Marina Bay",
+      "lat": 1.2765,
+      "lon": 103.8545,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE22",
+      "station_name": "Gardens by the Bay",
+      "lat": 1.2816,
+      "lon": 103.8638,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE23",
+      "station_name": "Tanjong Rhu",
+      "lat": 1.297364,
+      "lon": 103.873443,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE24",
+      "station_name": "Katong Park",
+      "lat": 1.3028,
+      "lon": 103.8828,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE25",
+      "station_name": "Tanjong Katong",
+      "lat": 1.3057,
+      "lon": 103.8918,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE26",
+      "station_name": "Marine Parade",
+      "lat": 1.3022,
+      "lon": 103.901,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE27",
+      "station_name": "Marine Terrace",
+      "lat": 1.3056,
+      "lon": 103.9082,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE28",
+      "station_name": "Siglap",
+      "lat": 1.3145,
+      "lon": 103.9261,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE29",
+      "station_name": "Bayshore",
+      "lat": 1.3194,
+      "lon": 103.9382,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE30",
+      "station_name": "Bedok South",
+      "lat": 1.3283,
+      "lon": 103.9479,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE31",
+      "station_name": "Sungei Bedok",
+      "lat": 1.336,
+      "lon": 103.9596,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP1",
+      "station_name": "Choa Chu Kang",
+      "lat": 1.3853,
+      "lon": 103.7444,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP2",
+      "station_name": "South View",
+      "lat": 1.3814,
+      "lon": 103.7457,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP3",
+      "station_name": "Keat Hong",
+      "lat": 1.3789,
+      "lon": 103.7471,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP4",
+      "station_name": "Teck Whye",
+      "lat": 1.3773,
+      "lon": 103.7549,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP5",
+      "station_name": "Phoenix",
+      "lat": 1.3785,
+      "lon": 103.7674,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP6",
+      "station_name": "Bukit Panjang",
+      "lat": 1.3788,
+      "lon": 103.7764,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP7",
+      "station_name": "Petir",
+      "lat": 1.38,
+      "lon": 103.7689,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP8",
+      "station_name": "Pending",
+      "lat": 1.3797,
+      "lon": 103.7613,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP9",
+      "station_name": "Bangkit",
+      "lat": 1.3813,
+      "lon": 103.7761,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP10",
+      "station_name": "Fajar",
+      "lat": 1.384,
+      "lon": 103.7744,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP11",
+      "station_name": "Segar",
+      "lat": 1.3852,
+      "lon": 103.7722,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP12",
+      "station_name": "Jelapang",
+      "lat": 1.3847,
+      "lon": 103.7636,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP13",
+      "station_name": "Senja",
+      "lat": 1.3823,
+      "lon": 103.7558,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "STC",
+      "station_name": "Sengkang",
+      "lat": 1.3915,
+      "lon": 103.8953,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SE1",
+      "station_name": "Compassvale",
+      "lat": 1.3963,
+      "lon": 103.9026,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SE2",
+      "station_name": "Rumbia",
+      "lat": 1.3955,
+      "lon": 103.9107,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SE3",
+      "station_name": "Bakau",
+      "lat": 1.3946,
+      "lon": 103.9162,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SE4",
+      "station_name": "Kangkar",
+      "lat": 1.3929,
+      "lon": 103.9212,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SE5",
+      "station_name": "Ranggung",
+      "lat": 1.3904,
+      "lon": 103.9162,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW1",
+      "station_name": "Cheng Lim",
+      "lat": 1.3973,
+      "lon": 103.8912,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW2",
+      "station_name": "Farmway",
+      "lat": 1.3998,
+      "lon": 103.8879,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW3",
+      "station_name": "Kupang",
+      "lat": 1.4025,
+      "lon": 103.8889,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW4",
+      "station_name": "Thanggam",
+      "lat": 1.4021,
+      "lon": 103.8957,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW5",
+      "station_name": "Fernvale",
+      "lat": 1.3991,
+      "lon": 103.8968,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW6",
+      "station_name": "Layar",
+      "lat": 1.3965,
+      "lon": 103.8988,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW7",
+      "station_name": "Tongkang",
+      "lat": 1.3935,
+      "lon": 103.897,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW8",
+      "station_name": "Renjong",
+      "lat": 1.3926,
+      "lon": 103.8953,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PTC",
+      "station_name": "Punggol",
+      "lat": 1.4054,
+      "lon": 103.9024,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PE1",
+      "station_name": "Cove",
+      "lat": 1.4032,
+      "lon": 103.9095,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PE2",
+      "station_name": "Meridian",
+      "lat": 1.4009,
+      "lon": 103.9155,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PE3",
+      "station_name": "Coral Edge",
+      "lat": 1.4,
+      "lon": 103.9228,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PE4",
+      "station_name": "Riviera",
+      "lat": 1.4027,
+      "lon": 103.9252,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PE5",
+      "station_name": "Kadaloor",
+      "lat": 1.4062,
+      "lon": 103.923,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PE6",
+      "station_name": "Oasis",
+      "lat": 1.4089,
+      "lon": 103.9168,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PE7",
+      "station_name": "Damai",
+      "lat": 1.4077,
+      "lon": 103.9098,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PW1",
+      "station_name": "Sam Kee",
+      "lat": 1.4117,
+      "lon": 103.902,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PW2",
+      "station_name": "Teck Lee",
+      "lat": 1.4158,
+      "lon": 103.8978,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PW3",
+      "station_name": "Punggol Point",
+      "lat": 1.4197,
+      "lon": 103.9051,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PW4",
+      "station_name": "Samudera",
+      "lat": 1.4173,
+      "lon": 103.9109,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PW5",
+      "station_name": "Nibong",
+      "lat": 1.4147,
+      "lon": 103.9145,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PW6",
+      "station_name": "Sumang",
+      "lat": 1.4121,
+      "lon": 103.9143,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PW7",
+      "station_name": "Soo Teck",
+      "lat": 1.4085,
+      "lon": 103.9082,
+      "lifecycle_state": "operational"
+    }
+  ],
+  "segments": [
+    {
+      "line_code": "NSL",
+      "sequence": 1,
+      "path": [
+        [
+          103.742,
+          1.3331
+        ],
+        [
+          103.7496,
+          1.349
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 2,
+      "path": [
+        [
+          103.7496,
+          1.349
+        ],
+        [
+          103.7517,
+          1.3588
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 3,
+      "path": [
+        [
+          103.7517,
+          1.3588
+        ],
+        [
+          103.7444,
+          1.3853
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 4,
+      "path": [
+        [
+          103.7444,
+          1.3853
+        ],
+        [
+          103.7474,
+          1.3972
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 5,
+      "path": [
+        [
+          103.7474,
+          1.3972
+        ],
+        [
+          103.774,
+          1.4126
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 7,
+      "path": [
+        [
+          103.7619,
+          1.4252
+        ],
+        [
+          103.7743,
+          1.4326
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 8,
+      "path": [
+        [
+          103.7743,
+          1.4326
+        ],
+        [
+          103.7864,
+          1.437
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 9,
+      "path": [
+        [
+          103.7864,
+          1.437
+        ],
+        [
+          103.8008,
+          1.4408
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 10,
+      "path": [
+        [
+          103.8008,
+          1.4408
+        ],
+        [
+          103.8199,
+          1.449
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 11,
+      "path": [
+        [
+          103.8199,
+          1.449
+        ],
+        [
+          103.8298,
+          1.4432
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 12,
+      "path": [
+        [
+          103.8298,
+          1.4432
+        ],
+        [
+          103.8354,
+          1.4294
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 13,
+      "path": [
+        [
+          103.8354,
+          1.4294
+        ],
+        [
+          103.8329,
+          1.4176
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 14,
+      "path": [
+        [
+          103.8329,
+          1.4176
+        ],
+        [
+          103.8449,
+          1.3816
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 15,
+      "path": [
+        [
+          103.8449,
+          1.3816
+        ],
+        [
+          103.8496,
+          1.37
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 16,
+      "path": [
+        [
+          103.8496,
+          1.37
+        ],
+        [
+          103.8485,
+          1.351
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 17,
+      "path": [
+        [
+          103.8485,
+          1.351
+        ],
+        [
+          103.8468,
+          1.3404
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 18,
+      "path": [
+        [
+          103.8468,
+          1.3404
+        ],
+        [
+          103.8471,
+          1.3326
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 19,
+      "path": [
+        [
+          103.8471,
+          1.3326
+        ],
+        [
+          103.8436,
+          1.3204
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 20,
+      "path": [
+        [
+          103.8436,
+          1.3204
+        ],
+        [
+          103.8385,
+          1.3125
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 21,
+      "path": [
+        [
+          103.8385,
+          1.3125
+        ],
+        [
+          103.832,
+          1.3045
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 22,
+      "path": [
+        [
+          103.832,
+          1.3045
+        ],
+        [
+          103.8387,
+          1.3006
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 23,
+      "path": [
+        [
+          103.8387,
+          1.3006
+        ],
+        [
+          103.8458,
+          1.2993
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 24,
+      "path": [
+        [
+          103.8458,
+          1.2993
+        ],
+        [
+          103.852,
+          1.2931
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 25,
+      "path": [
+        [
+          103.852,
+          1.2931
+        ],
+        [
+          103.8515,
+          1.2838
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 26,
+      "path": [
+        [
+          103.8515,
+          1.2838
+        ],
+        [
+          103.8545,
+          1.2765
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 27,
+      "path": [
+        [
+          103.8545,
+          1.2765
+        ],
+        [
+          103.8633,
+          1.2708
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 1,
+      "path": [
+        [
+          103.9494,
+          1.3731
+        ],
+        [
+          103.9452,
+          1.3527
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 2,
+      "path": [
+        [
+          103.9452,
+          1.3527
+        ],
+        [
+          103.953,
+          1.343
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 3,
+      "path": [
+        [
+          103.953,
+          1.343
+        ],
+        [
+          103.9462,
+          1.3273
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 4,
+      "path": [
+        [
+          103.9462,
+          1.3273
+        ],
+        [
+          103.9299,
+          1.324
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 5,
+      "path": [
+        [
+          103.9299,
+          1.324
+        ],
+        [
+          103.9128,
+          1.3209
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 6,
+      "path": [
+        [
+          103.9128,
+          1.3209
+        ],
+        [
+          103.903,
+          1.3196
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 7,
+      "path": [
+        [
+          103.903,
+          1.3196
+        ],
+        [
+          103.8924,
+          1.3179
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 8,
+      "path": [
+        [
+          103.8924,
+          1.3179
+        ],
+        [
+          103.8829,
+          1.3161
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 9,
+      "path": [
+        [
+          103.8829,
+          1.3161
+        ],
+        [
+          103.8716,
+          1.3111
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 10,
+      "path": [
+        [
+          103.8716,
+          1.3111
+        ],
+        [
+          103.8633,
+          1.3073
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 11,
+      "path": [
+        [
+          103.8633,
+          1.3073
+        ],
+        [
+          103.8563,
+          1.3009
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 12,
+      "path": [
+        [
+          103.8563,
+          1.3009
+        ],
+        [
+          103.852,
+          1.2931
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 13,
+      "path": [
+        [
+          103.852,
+          1.2931
+        ],
+        [
+          103.8515,
+          1.2838
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 14,
+      "path": [
+        [
+          103.8515,
+          1.2838
+        ],
+        [
+          103.8456,
+          1.2763
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 15,
+      "path": [
+        [
+          103.8456,
+          1.2763
+        ],
+        [
+          103.8395,
+          1.2801
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 16,
+      "path": [
+        [
+          103.8395,
+          1.2801
+        ],
+        [
+          103.8274,
+          1.2863
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 17,
+      "path": [
+        [
+          103.8274,
+          1.2863
+        ],
+        [
+          103.8172,
+          1.2896
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 18,
+      "path": [
+        [
+          103.8172,
+          1.2896
+        ],
+        [
+          103.8061,
+          1.2943
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 19,
+      "path": [
+        [
+          103.8061,
+          1.2943
+        ],
+        [
+          103.798,
+          1.3023
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 20,
+      "path": [
+        [
+          103.798,
+          1.3023
+        ],
+        [
+          103.79,
+          1.3072
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 21,
+      "path": [
+        [
+          103.79,
+          1.3072
+        ],
+        [
+          103.7788,
+          1.3113
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 22,
+      "path": [
+        [
+          103.7788,
+          1.3113
+        ],
+        [
+          103.7654,
+          1.3152
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 23,
+      "path": [
+        [
+          103.7654,
+          1.3152
+        ],
+        [
+          103.742,
+          1.3331
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 24,
+      "path": [
+        [
+          103.742,
+          1.3331
+        ],
+        [
+          103.7325,
+          1.3425
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 25,
+      "path": [
+        [
+          103.7325,
+          1.3425
+        ],
+        [
+          103.7209,
+          1.3441
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 26,
+      "path": [
+        [
+          103.7209,
+          1.3441
+        ],
+        [
+          103.7057,
+          1.3387
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 27,
+      "path": [
+        [
+          103.7057,
+          1.3387
+        ],
+        [
+          103.6971,
+          1.3376
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 28,
+      "path": [
+        [
+          103.6971,
+          1.3376
+        ],
+        [
+          103.6783,
+          1.3277
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 29,
+      "path": [
+        [
+          103.6783,
+          1.3277
+        ],
+        [
+          103.6606,
+          1.319
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 30,
+      "path": [
+        [
+          103.6606,
+          1.319
+        ],
+        [
+          103.6489,
+          1.3217
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 31,
+      "path": [
+        [
+          103.6489,
+          1.3217
+        ],
+        [
+          103.6396,
+          1.331
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "EWL",
+      "sequence": 32,
+      "path": [
+        [
+          103.6396,
+          1.331
+        ],
+        [
+          103.6372,
+          1.3404
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CGL",
+      "sequence": 1,
+      "path": [
+        [
+          103.9462,
+          1.3273
+        ],
+        [
+          103.9615,
+          1.3353
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CGL",
+      "sequence": 2,
+      "path": [
+        [
+          103.9615,
+          1.3353
+        ],
+        [
+          103.9886,
+          1.3572
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CEL",
+      "sequence": 1,
+      "path": [
+        [
+          103.861,
+          1.2935
+        ],
+        [
+          103.8592,
+          1.2821
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CEL",
+      "sequence": 2,
+      "path": [
+        [
+          103.8592,
+          1.2821
+        ],
+        [
+          103.8545,
+          1.2765
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 1,
+      "path": [
+        [
+          103.8196,
+          1.2651
+        ],
+        [
+          103.8395,
+          1.2801
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 2,
+      "path": [
+        [
+          103.8395,
+          1.2801
+        ],
+        [
+          103.8444,
+          1.2845
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 3,
+      "path": [
+        [
+          103.8444,
+          1.2845
+        ],
+        [
+          103.8467,
+          1.2885
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 4,
+      "path": [
+        [
+          103.8467,
+          1.2885
+        ],
+        [
+          103.8458,
+          1.2993
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 5,
+      "path": [
+        [
+          103.8458,
+          1.2993
+        ],
+        [
+          103.8495,
+          1.3066
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 6,
+      "path": [
+        [
+          103.8495,
+          1.3066
+        ],
+        [
+          103.8543,
+          1.3124
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 7,
+      "path": [
+        [
+          103.8543,
+          1.3124
+        ],
+        [
+          103.8617,
+          1.3197
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 8,
+      "path": [
+        [
+          103.8617,
+          1.3197
+        ],
+        [
+          103.8688,
+          1.3315
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 9,
+      "path": [
+        [
+          103.8688,
+          1.3315
+        ],
+        [
+          103.8712,
+          1.3394
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 10,
+      "path": [
+        [
+          103.8712,
+          1.3394
+        ],
+        [
+          103.8731,
+          1.3499
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 11,
+      "path": [
+        [
+          103.8731,
+          1.3499
+        ],
+        [
+          103.8854,
+          1.3596
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 12,
+      "path": [
+        [
+          103.8854,
+          1.3596
+        ],
+        [
+          103.8921,
+          1.3713
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 13,
+      "path": [
+        [
+          103.8921,
+          1.3713
+        ],
+        [
+          103.8929,
+          1.3832
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 14,
+      "path": [
+        [
+          103.8929,
+          1.3832
+        ],
+        [
+          103.8953,
+          1.3915
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NEL",
+      "sequence": 15,
+      "path": [
+        [
+          103.8953,
+          1.3915
+        ],
+        [
+          103.9024,
+          1.4054
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 1,
+      "path": [
+        [
+          103.8458,
+          1.2993
+        ],
+        [
+          103.8509,
+          1.2966
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 2,
+      "path": [
+        [
+          103.8509,
+          1.2966
+        ],
+        [
+          103.8554,
+          1.2936
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 3,
+      "path": [
+        [
+          103.8554,
+          1.2936
+        ],
+        [
+          103.861,
+          1.2935
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 4,
+      "path": [
+        [
+          103.861,
+          1.2935
+        ],
+        [
+          103.8634,
+          1.2995
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 5,
+      "path": [
+        [
+          103.8634,
+          1.2995
+        ],
+        [
+          103.875,
+          1.3029
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 6,
+      "path": [
+        [
+          103.875,
+          1.3029
+        ],
+        [
+          103.8825,
+          1.3066
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 7,
+      "path": [
+        [
+          103.8825,
+          1.3066
+        ],
+        [
+          103.8888,
+          1.3084
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 8,
+      "path": [
+        [
+          103.8888,
+          1.3084
+        ],
+        [
+          103.8924,
+          1.3179
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 9,
+      "path": [
+        [
+          103.8924,
+          1.3179
+        ],
+        [
+          103.8899,
+          1.3263
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 10,
+      "path": [
+        [
+          103.8899,
+          1.3263
+        ],
+        [
+          103.8877,
+          1.3356
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 11,
+      "path": [
+        [
+          103.8877,
+          1.3356
+        ],
+        [
+          103.8798,
+          1.3424
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 12,
+      "path": [
+        [
+          103.8798,
+          1.3424
+        ],
+        [
+          103.8731,
+          1.3499
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 13,
+      "path": [
+        [
+          103.8731,
+          1.3499
+        ],
+        [
+          103.8642,
+          1.3517
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 14,
+      "path": [
+        [
+          103.8642,
+          1.3517
+        ],
+        [
+          103.8485,
+          1.351
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 15,
+      "path": [
+        [
+          103.8485,
+          1.351
+        ],
+        [
+          103.8394,
+          1.3488
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 16,
+      "path": [
+        [
+          103.8394,
+          1.3488
+        ],
+        [
+          103.8392,
+          1.3374
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 17,
+      "path": [
+        [
+          103.8392,
+          1.3374
+        ],
+        [
+          103.8154,
+          1.3225
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 18,
+      "path": [
+        [
+          103.8154,
+          1.3225
+        ],
+        [
+          103.8077,
+          1.3175
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 19,
+      "path": [
+        [
+          103.8077,
+          1.3175
+        ],
+        [
+          103.7958,
+          1.3118
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 20,
+      "path": [
+        [
+          103.7958,
+          1.3118
+        ],
+        [
+          103.79,
+          1.3072
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 21,
+      "path": [
+        [
+          103.79,
+          1.3072
+        ],
+        [
+          103.7873,
+          1.2993
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 22,
+      "path": [
+        [
+          103.7873,
+          1.2993
+        ],
+        [
+          103.7848,
+          1.294
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 23,
+      "path": [
+        [
+          103.7848,
+          1.294
+        ],
+        [
+          103.7824,
+          1.2826
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 24,
+      "path": [
+        [
+          103.7824,
+          1.2826
+        ],
+        [
+          103.7919,
+          1.2762
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 25,
+      "path": [
+        [
+          103.7919,
+          1.2762
+        ],
+        [
+          103.8023,
+          1.2724
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 26,
+      "path": [
+        [
+          103.8023,
+          1.2724
+        ],
+        [
+          103.8096,
+          1.2706
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 27,
+      "path": [
+        [
+          103.8096,
+          1.2706
+        ],
+        [
+          103.8196,
+          1.2651
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "CCL",
+      "sequence": 28,
+      "path": [
+        [
+          103.8196,
+          1.2651
+        ],
+        [
+          103.8458,
+          1.2993
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 1,
+      "path": [
+        [
+          103.7764,
+          1.3788
+        ],
+        [
+          103.7739,
+          1.37
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 2,
+      "path": [
+        [
+          103.7739,
+          1.37
+        ],
+        [
+          103.7675,
+          1.3626
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 3,
+      "path": [
+        [
+          103.7675,
+          1.3626
+        ],
+        [
+          103.7629,
+          1.3526
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 4,
+      "path": [
+        [
+          103.7629,
+          1.3526
+        ],
+        [
+          103.7752,
+          1.3408
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 5,
+      "path": [
+        [
+          103.7752,
+          1.3408
+        ],
+        [
+          103.7842,
+          1.3347
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 6,
+      "path": [
+        [
+          103.7842,
+          1.3347
+        ],
+        [
+          103.7956,
+          1.33
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 7,
+      "path": [
+        [
+          103.7956,
+          1.33
+        ],
+        [
+          103.8075,
+          1.3256
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 8,
+      "path": [
+        [
+          103.8075,
+          1.3256
+        ],
+        [
+          103.8154,
+          1.3225
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 9,
+      "path": [
+        [
+          103.8154,
+          1.3225
+        ],
+        [
+          103.8263,
+          1.32
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 10,
+      "path": [
+        [
+          103.8263,
+          1.32
+        ],
+        [
+          103.8385,
+          1.3125
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 11,
+      "path": [
+        [
+          103.8385,
+          1.3125
+        ],
+        [
+          103.8495,
+          1.3066
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 12,
+      "path": [
+        [
+          103.8495,
+          1.3066
+        ],
+        [
+          103.8525,
+          1.304
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 13,
+      "path": [
+        [
+          103.8525,
+          1.304
+        ],
+        [
+          103.8563,
+          1.3009
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 14,
+      "path": [
+        [
+          103.8563,
+          1.3009
+        ],
+        [
+          103.861,
+          1.2935
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 15,
+      "path": [
+        [
+          103.861,
+          1.2935
+        ],
+        [
+          103.8592,
+          1.2821
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 16,
+      "path": [
+        [
+          103.8592,
+          1.2821
+        ],
+        [
+          103.8523,
+          1.2796
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 17,
+      "path": [
+        [
+          103.8523,
+          1.2796
+        ],
+        [
+          103.8476,
+          1.2815
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 18,
+      "path": [
+        [
+          103.8476,
+          1.2815
+        ],
+        [
+          103.8444,
+          1.2845
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 19,
+      "path": [
+        [
+          103.8444,
+          1.2845
+        ],
+        [
+          103.8447,
+          1.2921
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 20,
+      "path": [
+        [
+          103.8447,
+          1.2921
+        ],
+        [
+          103.8497,
+          1.298
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 21,
+      "path": [
+        [
+          103.8497,
+          1.298
+        ],
+        [
+          103.8559,
+          1.3055
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 22,
+      "path": [
+        [
+          103.8559,
+          1.3055
+        ],
+        [
+          103.8618,
+          1.3136
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 23,
+      "path": [
+        [
+          103.8618,
+          1.3136
+        ],
+        [
+          103.8715,
+          1.3218
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 24,
+      "path": [
+        [
+          103.8715,
+          1.3218
+        ],
+        [
+          103.883,
+          1.3262
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 25,
+      "path": [
+        [
+          103.883,
+          1.3262
+        ],
+        [
+          103.8899,
+          1.3263
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 26,
+      "path": [
+        [
+          103.8899,
+          1.3263
+        ],
+        [
+          103.8976,
+          1.3296
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 27,
+      "path": [
+        [
+          103.8976,
+          1.3296
+        ],
+        [
+          103.9083,
+          1.3348
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 28,
+      "path": [
+        [
+          103.9083,
+          1.3348
+        ],
+        [
+          103.919,
+          1.334
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 29,
+      "path": [
+        [
+          103.919,
+          1.334
+        ],
+        [
+          103.9321,
+          1.3361
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 30,
+      "path": [
+        [
+          103.9321,
+          1.3361
+        ],
+        [
+          103.938,
+          1.3456
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 31,
+      "path": [
+        [
+          103.938,
+          1.3456
+        ],
+        [
+          103.9452,
+          1.3527
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 32,
+      "path": [
+        [
+          103.9452,
+          1.3527
+        ],
+        [
+          103.9539,
+          1.3561
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 33,
+      "path": [
+        [
+          103.9539,
+          1.3561
+        ],
+        [
+          103.9616,
+          1.3415
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "DTL",
+      "sequence": 34,
+      "path": [
+        [
+          103.9616,
+          1.3415
+        ],
+        [
+          103.9615,
+          1.3353
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 1,
+      "path": [
+        [
+          103.786,
+          1.4487
+        ],
+        [
+          103.7864,
+          1.437
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 2,
+      "path": [
+        [
+          103.7864,
+          1.437
+        ],
+        [
+          103.799,
+          1.4266
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 3,
+      "path": [
+        [
+          103.799,
+          1.4266
+        ],
+        [
+          103.8192,
+          1.4033
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 4,
+      "path": [
+        [
+          103.8192,
+          1.4033
+        ],
+        [
+          103.8366,
+          1.3916
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 5,
+      "path": [
+        [
+          103.8366,
+          1.3916
+        ],
+        [
+          103.8389,
+          1.3786
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 6,
+      "path": [
+        [
+          103.8389,
+          1.3786
+        ],
+        [
+          103.8399,
+          1.3625
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 7,
+      "path": [
+        [
+          103.8399,
+          1.3625
+        ],
+        [
+          103.8328,
+          1.3548
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 8,
+      "path": [
+        [
+          103.8328,
+          1.3548
+        ],
+        [
+          103.8392,
+          1.3374
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 9,
+      "path": [
+        [
+          103.8392,
+          1.3374
+        ],
+        [
+          103.8295,
+          1.3282
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 10,
+      "path": [
+        [
+          103.8295,
+          1.3282
+        ],
+        [
+          103.8263,
+          1.32
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 11,
+      "path": [
+        [
+          103.8263,
+          1.32
+        ],
+        [
+          103.8177,
+          1.3066
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 12,
+      "path": [
+        [
+          103.8177,
+          1.3066
+        ],
+        [
+          103.8236,
+          1.3059
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 13,
+      "path": [
+        [
+          103.8236,
+          1.3059
+        ],
+        [
+          103.832,
+          1.3045
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 14,
+      "path": [
+        [
+          103.832,
+          1.3045
+        ],
+        [
+          103.828,
+          1.2952
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 15,
+      "path": [
+        [
+          103.828,
+          1.2952
+        ],
+        [
+          103.8323,
+          1.2893
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 16,
+      "path": [
+        [
+          103.8323,
+          1.2893
+        ],
+        [
+          103.8395,
+          1.2801
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 17,
+      "path": [
+        [
+          103.8395,
+          1.2801
+        ],
+        [
+          103.8446,
+          1.2794
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 18,
+      "path": [
+        [
+          103.8446,
+          1.2794
+        ],
+        [
+          103.8497,
+          1.2793
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 19,
+      "path": [
+        [
+          103.8497,
+          1.2793
+        ],
+        [
+          103.8545,
+          1.2765
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 20,
+      "path": [
+        [
+          103.8545,
+          1.2765
+        ],
+        [
+          103.8638,
+          1.2816
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 21,
+      "path": [
+        [
+          103.8638,
+          1.2816
+        ],
+        [
+          103.873443,
+          1.297364
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 22,
+      "path": [
+        [
+          103.873443,
+          1.297364
+        ],
+        [
+          103.8828,
+          1.3028
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 23,
+      "path": [
+        [
+          103.8828,
+          1.3028
+        ],
+        [
+          103.8918,
+          1.3057
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 24,
+      "path": [
+        [
+          103.8918,
+          1.3057
+        ],
+        [
+          103.901,
+          1.3022
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 25,
+      "path": [
+        [
+          103.901,
+          1.3022
+        ],
+        [
+          103.9082,
+          1.3056
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 26,
+      "path": [
+        [
+          103.9082,
+          1.3056
+        ],
+        [
+          103.9261,
+          1.3145
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 27,
+      "path": [
+        [
+          103.9261,
+          1.3145
+        ],
+        [
+          103.9382,
+          1.3194
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 28,
+      "path": [
+        [
+          103.9382,
+          1.3194
+        ],
+        [
+          103.9479,
+          1.3283
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "TEL",
+      "sequence": 29,
+      "path": [
+        [
+          103.9479,
+          1.3283
+        ],
+        [
+          103.9596,
+          1.336
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "BPL",
+      "sequence": 1,
+      "path": [
+        [
+          103.7444,
+          1.3853
+        ],
+        [
+          103.7457,
+          1.3814
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "BPL",
+      "sequence": 2,
+      "path": [
+        [
+          103.7457,
+          1.3814
+        ],
+        [
+          103.7471,
+          1.3789
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "BPL",
+      "sequence": 3,
+      "path": [
+        [
+          103.7471,
+          1.3789
+        ],
+        [
+          103.7549,
+          1.3773
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "BPL",
+      "sequence": 4,
+      "path": [
+        [
+          103.7549,
+          1.3773
+        ],
+        [
+          103.7674,
+          1.3785
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "BPL",
+      "sequence": 5,
+      "path": [
+        [
+          103.7674,
+          1.3785
+        ],
+        [
+          103.7764,
+          1.3788
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "BPL",
+      "sequence": 6,
+      "path": [
+        [
+          103.7764,
+          1.3788
+        ],
+        [
+          103.7689,
+          1.38
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "BPL",
+      "sequence": 7,
+      "path": [
+        [
+          103.7689,
+          1.38
+        ],
+        [
+          103.7613,
+          1.3797
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "BPL",
+      "sequence": 8,
+      "path": [
+        [
+          103.7613,
+          1.3797
+        ],
+        [
+          103.7761,
+          1.3813
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "BPL",
+      "sequence": 9,
+      "path": [
+        [
+          103.7761,
+          1.3813
+        ],
+        [
+          103.7744,
+          1.384
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "BPL",
+      "sequence": 10,
+      "path": [
+        [
+          103.7744,
+          1.384
+        ],
+        [
+          103.7722,
+          1.3852
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "BPL",
+      "sequence": 11,
+      "path": [
+        [
+          103.7722,
+          1.3852
+        ],
+        [
+          103.7636,
+          1.3847
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "BPL",
+      "sequence": 12,
+      "path": [
+        [
+          103.7636,
+          1.3847
+        ],
+        [
+          103.7558,
+          1.3823
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "BPL",
+      "sequence": 13,
+      "path": [
+        [
+          103.7558,
+          1.3823
+        ],
+        [
+          103.7444,
+          1.3853
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 1,
+      "path": [
+        [
+          103.8953,
+          1.3915
+        ],
+        [
+          103.9026,
+          1.3963
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 2,
+      "path": [
+        [
+          103.9026,
+          1.3963
+        ],
+        [
+          103.9107,
+          1.3955
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 3,
+      "path": [
+        [
+          103.9107,
+          1.3955
+        ],
+        [
+          103.9162,
+          1.3946
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 4,
+      "path": [
+        [
+          103.9162,
+          1.3946
+        ],
+        [
+          103.9212,
+          1.3929
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 5,
+      "path": [
+        [
+          103.9212,
+          1.3929
+        ],
+        [
+          103.9162,
+          1.3904
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 6,
+      "path": [
+        [
+          103.9162,
+          1.3904
+        ],
+        [
+          103.9026,
+          1.3963
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 7,
+      "path": [
+        [
+          103.8953,
+          1.3915
+        ],
+        [
+          103.8912,
+          1.3973
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 8,
+      "path": [
+        [
+          103.8912,
+          1.3973
+        ],
+        [
+          103.8879,
+          1.3998
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 9,
+      "path": [
+        [
+          103.8879,
+          1.3998
+        ],
+        [
+          103.8889,
+          1.4025
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 10,
+      "path": [
+        [
+          103.8889,
+          1.4025
+        ],
+        [
+          103.8957,
+          1.4021
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 11,
+      "path": [
+        [
+          103.8957,
+          1.4021
+        ],
+        [
+          103.8968,
+          1.3991
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 12,
+      "path": [
+        [
+          103.8968,
+          1.3991
+        ],
+        [
+          103.8988,
+          1.3965
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 13,
+      "path": [
+        [
+          103.8988,
+          1.3965
+        ],
+        [
+          103.897,
+          1.3935
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 14,
+      "path": [
+        [
+          103.897,
+          1.3935
+        ],
+        [
+          103.8953,
+          1.3926
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "SKL",
+      "sequence": 15,
+      "path": [
+        [
+          103.8953,
+          1.3926
+        ],
+        [
+          103.8953,
+          1.3915
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 1,
+      "path": [
+        [
+          103.9024,
+          1.4054
+        ],
+        [
+          103.9095,
+          1.4032
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 2,
+      "path": [
+        [
+          103.9095,
+          1.4032
+        ],
+        [
+          103.9155,
+          1.4009
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 3,
+      "path": [
+        [
+          103.9155,
+          1.4009
+        ],
+        [
+          103.9228,
+          1.4
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 4,
+      "path": [
+        [
+          103.9228,
+          1.4
+        ],
+        [
+          103.9252,
+          1.4027
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 5,
+      "path": [
+        [
+          103.9252,
+          1.4027
+        ],
+        [
+          103.923,
+          1.4062
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 6,
+      "path": [
+        [
+          103.923,
+          1.4062
+        ],
+        [
+          103.9168,
+          1.4089
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 7,
+      "path": [
+        [
+          103.9168,
+          1.4089
+        ],
+        [
+          103.9098,
+          1.4077
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 8,
+      "path": [
+        [
+          103.9098,
+          1.4077
+        ],
+        [
+          103.9095,
+          1.4032
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 9,
+      "path": [
+        [
+          103.9024,
+          1.4054
+        ],
+        [
+          103.902,
+          1.4117
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 10,
+      "path": [
+        [
+          103.902,
+          1.4117
+        ],
+        [
+          103.8978,
+          1.4158
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 11,
+      "path": [
+        [
+          103.8978,
+          1.4158
+        ],
+        [
+          103.9051,
+          1.4197
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 12,
+      "path": [
+        [
+          103.9051,
+          1.4197
+        ],
+        [
+          103.9109,
+          1.4173
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 13,
+      "path": [
+        [
+          103.9109,
+          1.4173
+        ],
+        [
+          103.9145,
+          1.4147
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 14,
+      "path": [
+        [
+          103.9145,
+          1.4147
+        ],
+        [
+          103.9143,
+          1.4121
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 15,
+      "path": [
+        [
+          103.9143,
+          1.4121
+        ],
+        [
+          103.9082,
+          1.4085
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "PGL",
+      "sequence": 16,
+      "path": [
+        [
+          103.9082,
+          1.4085
+        ],
+        [
+          103.9024,
+          1.4054
+        ]
+      ],
+      "lifecycle_state": "operational"
+    },
+    {
+      "line_code": "NSL",
+      "sequence": 6,
+      "path": [
+        [
+          103.774,
+          1.4126
+        ],
+        [
+          103.7619,
+          1.4252
+        ]
+      ],
+      "lifecycle_state": "operational"
+    }
+  ],
+  "station_lines": [
+    {
+      "station_code": "NS1",
+      "line_code": "NSL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS2",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS3",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS4",
+      "line_code": "NSL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS5",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS7",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS8",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS9",
+      "line_code": "NSL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS10",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS11",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS12",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS13",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS14",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS15",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS16",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS17",
+      "line_code": "NSL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS18",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS19",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS20",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS21",
+      "line_code": "NSL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS22",
+      "line_code": "NSL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS23",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS24",
+      "line_code": "NSL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS25",
+      "line_code": "NSL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS26",
+      "line_code": "NSL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS27",
+      "line_code": "NSL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS28",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW1",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW2",
+      "line_code": "EWL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW3",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW4",
+      "line_code": "CGL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW4",
+      "line_code": "EWL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW5",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW6",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW7",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW8",
+      "line_code": "EWL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW9",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW10",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW11",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW12",
+      "line_code": "EWL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW13",
+      "line_code": "EWL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW14",
+      "line_code": "EWL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW15",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW16",
+      "line_code": "EWL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW17",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW18",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW19",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW20",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW21",
+      "line_code": "EWL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW22",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW23",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW24",
+      "line_code": "EWL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW25",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW26",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW27",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW28",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW29",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW30",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW31",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW32",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "EW33",
+      "line_code": "EWL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CG1",
+      "line_code": "CGL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CG2",
+      "line_code": "CGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CE1",
+      "line_code": "CEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CE2",
+      "line_code": "CEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE1",
+      "line_code": "NEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE3",
+      "line_code": "NEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE4",
+      "line_code": "NEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE5",
+      "line_code": "NEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE6",
+      "line_code": "NEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE7",
+      "line_code": "NEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE8",
+      "line_code": "NEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE9",
+      "line_code": "NEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE10",
+      "line_code": "NEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE11",
+      "line_code": "NEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE12",
+      "line_code": "NEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE13",
+      "line_code": "NEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE14",
+      "line_code": "NEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE15",
+      "line_code": "NEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE16",
+      "line_code": "NEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NE17",
+      "line_code": "NEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC1",
+      "line_code": "CCL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC2",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC3",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC4",
+      "line_code": "CCL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC4",
+      "line_code": "CEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC5",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC6",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC7",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC8",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC9",
+      "line_code": "CCL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC10",
+      "line_code": "CCL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC11",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC12",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC13",
+      "line_code": "CCL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC14",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC15",
+      "line_code": "CCL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC16",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC17",
+      "line_code": "CCL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC19",
+      "line_code": "CCL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC20",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC21",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC22",
+      "line_code": "CCL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC23",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC24",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC25",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC26",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC27",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC28",
+      "line_code": "CCL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "CC29",
+      "line_code": "CCL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT1",
+      "line_code": "DTL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT2",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT3",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT4",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT5",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT6",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT7",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT8",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT9",
+      "line_code": "DTL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT10",
+      "line_code": "DTL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT11",
+      "line_code": "DTL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT12",
+      "line_code": "DTL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT13",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT14",
+      "line_code": "DTL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT15",
+      "line_code": "DTL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT16",
+      "line_code": "DTL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT17",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT18",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT19",
+      "line_code": "DTL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT20",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT21",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT22",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT23",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT24",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT25",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT26",
+      "line_code": "DTL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT27",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT28",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT29",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT30",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT31",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT32",
+      "line_code": "DTL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT33",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT34",
+      "line_code": "DTL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "DT35",
+      "line_code": "DTL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE1",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE2",
+      "line_code": "TEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE3",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE4",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE5",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE6",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE7",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE8",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE9",
+      "line_code": "TEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE10",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE11",
+      "line_code": "TEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE12",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE13",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE14",
+      "line_code": "TEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE15",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE16",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE17",
+      "line_code": "TEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE18",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE19",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE20",
+      "line_code": "TEL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE22",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE23",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE24",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE25",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE26",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE27",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE28",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE29",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE30",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "TE31",
+      "line_code": "TEL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP1",
+      "line_code": "BPL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP2",
+      "line_code": "BPL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP3",
+      "line_code": "BPL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP4",
+      "line_code": "BPL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP5",
+      "line_code": "BPL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP6",
+      "line_code": "BPL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP7",
+      "line_code": "BPL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP8",
+      "line_code": "BPL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP9",
+      "line_code": "BPL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP10",
+      "line_code": "BPL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP11",
+      "line_code": "BPL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP12",
+      "line_code": "BPL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "BP13",
+      "line_code": "BPL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "STC",
+      "line_code": "SKL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SE1",
+      "line_code": "SKL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SE2",
+      "line_code": "SKL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SE3",
+      "line_code": "SKL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SE4",
+      "line_code": "SKL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SE5",
+      "line_code": "SKL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW1",
+      "line_code": "SKL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW2",
+      "line_code": "SKL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW3",
+      "line_code": "SKL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW4",
+      "line_code": "SKL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW5",
+      "line_code": "SKL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW6",
+      "line_code": "SKL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW7",
+      "line_code": "SKL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "SW8",
+      "line_code": "SKL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PTC",
+      "line_code": "PGL",
+      "is_interchange": true,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PE1",
+      "line_code": "PGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PE2",
+      "line_code": "PGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PE3",
+      "line_code": "PGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PE4",
+      "line_code": "PGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PE5",
+      "line_code": "PGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PE6",
+      "line_code": "PGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PE7",
+      "line_code": "PGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PW1",
+      "line_code": "PGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PW2",
+      "line_code": "PGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PW3",
+      "line_code": "PGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PW4",
+      "line_code": "PGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PW5",
+      "line_code": "PGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PW6",
+      "line_code": "PGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "PW7",
+      "line_code": "PGL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    },
+    {
+      "station_code": "NS6",
+      "line_code": "NSL",
+      "is_interchange": false,
+      "lifecycle_state": "operational"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+schema: spec-driven
+
+context: |
+  Tech stack:
+    Offline pipeline: Python 3.12, Pydantic, SQLAlchemy async + asyncpg + Alembic, pyproj, pyshp, shapely, pmtiles, mapbox-vector-tile
+    Static map (web/): React 19, TypeScript, Vite, MapLibre GL, PMTiles, Vitest, Playwright
+    Database: PostgreSQL (PostGIS + pgvector + pg_trgm) via Docker Compose as the durable offline analytical system of record
+    Package manager: uv (Python), npm (web/)
+    Linting & type checking: ruff, ty, eslint, tsc
+    Local CI & landing: tools/, justfile (agentic-ci hermetic gate, landing, cold watcher, staging, packaging)
+    Publication: Static GitHub Pages bundle on gh-pages (Tzeusy/sg-property-map) assembled via scripts/build_map_site.sh and scripts/publish_static_public_to_repo.sh
+  Product and audience:
+    - [Observed] The repository builds a pure static-map Singapore housing-price and preference
+      research product: Sale/Rent transaction evidence, place quality, browser-local priority
+      match, canonical-property comparison, dataset catalog, and explainable provenance.
+    - [Observed] The published map is anonymous and read-only, loads all data, basemap, fonts,
+      and symbols from its own origin with zero credentials or live backend API calls, and keeps
+      priorities, saved places, comparison context, and shareable state browser-local.
+  Architecture:
+    - [Observed] PostgreSQL stores durable official URA/HDB transactions, canonical properties,
+      geodata, accessibility signals, provenance, and export metadata.
+    - [Observed] Offline stages are strictly separated: collectors/geodata -> PostgreSQL ->
+      application/ + public_export/ -> DB-free home_products/ -> web/ static bundle -> explicit
+      operator publish to GitHub Pages.
+  Authority:
+    - [Observed] about/heart-and-soul/ defines product purpose and constitutional rules;
+      accepted RFCs under about/legends-and-lore/ (0001-0003, 0005) define topology, collection,
+      publication, and module-boundary contracts; openspec/specs/ plus active openspec/changes/
+      define observable behavior.
+  Conventions:
+    - Use uv for Python dependency management and npm under web/ for frontend dependencies
+    - Use Pydantic for boundary schemas and validation; use SQLAlchemy + Alembic for PostgreSQL models
+    - Keep web/src/core/ pure TypeScript and src/main/home_products/ strictly database-free
+    - Treat active OpenSpec deltas as superseding conflicting main-spec details
+    - Preserve source safety, analytical provenance, operator credential boundaries, and the
+      rule that secret values never enter prompts, logs, fixtures, static bundles, or documentation
+    - Prefer cleanup over same-repository compatibility paths; preserve compatibility only
+      for verified external consumers or cross-repository migration
+
+rules:
+  proposal:
+    - Include Why, What Changes, Capabilities, and Impact sections
+    - Always include a Modified Capabilities section (even if "None — greenfield")
+  design:
+    - Number all decisions sequentially
+    - Include Rationale and Alternative Considered for each decision
+    - Include Risks / Trade-offs and Open Questions sections
+  tasks:
+    - Group tasks by functional area with numbered sections
+    - Each task should be completable in one implementation session
+    - Include test tasks for every functional area

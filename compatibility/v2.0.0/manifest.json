@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "baseline_version": "2.0.0",
+  "immutable": true,
+  "description": "Committed immutable v2.0.0 synthetic home-products semantic compatibility baseline.",
+  "product_versions": {
+    "home_index": 1,
+    "home_signals": 1,
+    "home_trends": 1,
+    "home_transactions": 1,
+    "home_flat_types": 1,
+    "home_footprints": 2,
+    "transit": 1,
+    "catalog": 1
+  },
+  "files": {
+    "catalog.json": {
+      "bytes": 757,
+      "sha256": "b4526caaca0ada257d3fc483e638d34e243df55ac87afa8aeef6eaaaed1d0189"
+    },
+    "index.json": {
+      "bytes": 1308,
+      "sha256": "507606744d677045995a983ffa137729767360e17c1cf95c113878041f2f9d2a"
+    },
+    "shards/D01.json": {
+      "bytes": 726,
+      "sha256": "6bd9a7d88ae30b33f31689f39f35e32c548b00a9aa3e61bc4697da5609cf5fb0"
+    }
+  }
+}

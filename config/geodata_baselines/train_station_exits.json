@@ -1,0 +1,3572 @@
+[
+  {
+    "stn_name": "MACPHERSON MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.326679,
+    "lon": 103.889793
+  },
+  {
+    "stn_name": "MACPHERSON MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.325855,
+    "lon": 103.890666
+  },
+  {
+    "stn_name": "MACPHERSON MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.325482,
+    "lon": 103.890263
+  },
+  {
+    "stn_name": "TONGKANG LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.389379,
+    "lon": 103.886084
+  },
+  {
+    "stn_name": "TONGKANG LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.38918,
+    "lon": 103.885962
+  },
+  {
+    "stn_name": "RENJONG LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.386698,
+    "lon": 103.890409
+  },
+  {
+    "stn_name": "RENJONG LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.386814,
+    "lon": 103.890438
+  },
+  {
+    "stn_name": "RANGGUNG LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.384176,
+    "lon": 103.897322
+  },
+  {
+    "stn_name": "RANGGUNG LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.384105,
+    "lon": 103.897224
+  },
+  {
+    "stn_name": "KANGKAR LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.384075,
+    "lon": 103.902148
+  },
+  {
+    "stn_name": "KANGKAR LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.383765,
+    "lon": 103.902276
+  },
+  {
+    "stn_name": "BAKAU LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.388185,
+    "lon": 103.905446
+  },
+  {
+    "stn_name": "BAKAU LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.387841,
+    "lon": 103.905482
+  },
+  {
+    "stn_name": "RUMBIA LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.39134,
+    "lon": 103.906019
+  },
+  {
+    "stn_name": "RUMBIA LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.391414,
+    "lon": 103.906106
+  },
+  {
+    "stn_name": "ONE-NORTH MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.299027,
+    "lon": 103.786907
+  },
+  {
+    "stn_name": "KENT RIDGE MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.292428,
+    "lon": 103.78481
+  },
+  {
+    "stn_name": "KENT RIDGE MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.294316,
+    "lon": 103.784466
+  },
+  {
+    "stn_name": "HAW PAR VILLA MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.283055,
+    "lon": 103.782006
+  },
+  {
+    "stn_name": "PASIR PANJANG MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.276003,
+    "lon": 103.79203
+  },
+  {
+    "stn_name": "LABRADOR PARK MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.272107,
+    "lon": 103.802356
+  },
+  {
+    "stn_name": "TELOK BLANGAH MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.270721,
+    "lon": 103.809884
+  },
+  {
+    "stn_name": "TAN KAH KEE MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.325333,
+    "lon": 103.807799
+  },
+  {
+    "stn_name": "CASHEW MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.369833,
+    "lon": 103.764234
+  },
+  {
+    "stn_name": "SIXTH AVENUE MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.33078,
+    "lon": 103.796566
+  },
+  {
+    "stn_name": "KING ALBERT PARK MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.335537,
+    "lon": 103.78303
+  },
+  {
+    "stn_name": "HILLVIEW MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.362084,
+    "lon": 103.767108
+  },
+  {
+    "stn_name": "BUKIT PANJANG MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.379008,
+    "lon": 103.761923
+  },
+  {
+    "stn_name": "ROCHOR MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.303404,
+    "lon": 103.852375
+  },
+  {
+    "stn_name": "DOWNTOWN MRT STATION",
+    "exit_code": "Exit F",
+    "lat": 1.279796,
+    "lon": 103.852428
+  },
+  {
+    "stn_name": "TELOK AYER MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.281887,
+    "lon": 103.848507
+  },
+  {
+    "stn_name": "PIONEER MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.337345,
+    "lon": 103.697155
+  },
+  {
+    "stn_name": "PIONEER MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.337832,
+    "lon": 103.697129
+  },
+  {
+    "stn_name": "TANJONG PAGAR MRT STATION",
+    "exit_code": "Exit I",
+    "lat": 1.276448,
+    "lon": 103.845656
+  },
+  {
+    "stn_name": "BUONA VISTA MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.306298,
+    "lon": 103.79093
+  },
+  {
+    "stn_name": "COMPASSVALE LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.394328,
+    "lon": 103.900616
+  },
+  {
+    "stn_name": "COMPASSVALE LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.394534,
+    "lon": 103.900707
+  },
+  {
+    "stn_name": "PUNGGOL POINT LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.416664,
+    "lon": 103.906693
+  },
+  {
+    "stn_name": "PUNGGOL POINT LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.416915,
+    "lon": 103.906818
+  },
+  {
+    "stn_name": "NIBONG LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.411773,
+    "lon": 103.900074
+  },
+  {
+    "stn_name": "NIBONG LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.41191,
+    "lon": 103.900532
+  },
+  {
+    "stn_name": "SUMANG LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.408368,
+    "lon": 103.898336
+  },
+  {
+    "stn_name": "SUMANG LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.408488,
+    "lon": 103.898757
+  },
+  {
+    "stn_name": "SOO TECK LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.405015,
+    "lon": 103.89703
+  },
+  {
+    "stn_name": "SOO TECK LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.405245,
+    "lon": 103.897409
+  },
+  {
+    "stn_name": "DAMAI LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.405285,
+    "lon": 103.908792
+  },
+  {
+    "stn_name": "OASIS LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.402507,
+    "lon": 103.912646
+  },
+  {
+    "stn_name": "KADALOOR LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.399809,
+    "lon": 103.916387
+  },
+  {
+    "stn_name": "MERIDIAN LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.396681,
+    "lon": 103.908966
+  },
+  {
+    "stn_name": "MERIDIAN LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.397122,
+    "lon": 103.908869
+  },
+  {
+    "stn_name": "COVE LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.399124,
+    "lon": 103.905929
+  },
+  {
+    "stn_name": "SOUTH VIEW LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.380318,
+    "lon": 103.745101
+  },
+  {
+    "stn_name": "HOLLAND VILLAGE MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.311069,
+    "lon": 103.795769
+  },
+  {
+    "stn_name": "ONE-NORTH MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.300359,
+    "lon": 103.787928
+  },
+  {
+    "stn_name": "OUTRAM PARK MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.280993,
+    "lon": 103.839789
+  },
+  {
+    "stn_name": "DOVER MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.311415,
+    "lon": 103.778305
+  },
+  {
+    "stn_name": "DOVER MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.311693,
+    "lon": 103.778465
+  },
+  {
+    "stn_name": "BOON LAY MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.33863,
+    "lon": 103.70565
+  },
+  {
+    "stn_name": "BOON LAY MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.338514,
+    "lon": 103.705353
+  },
+  {
+    "stn_name": "BOON LAY MRT STATION",
+    "exit_code": "Exit F",
+    "lat": 1.338273,
+    "lon": 103.705795
+  },
+  {
+    "stn_name": "BUKIT BATOK MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.34939,
+    "lon": 103.749937
+  },
+  {
+    "stn_name": "JOO KOON MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.327502,
+    "lon": 103.678521
+  },
+  {
+    "stn_name": "JOO KOON MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.327956,
+    "lon": 103.678644
+  },
+  {
+    "stn_name": "CHOA CHU KANG MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.385705,
+    "lon": 103.744224
+  },
+  {
+    "stn_name": "KRANJI MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.425125,
+    "lon": 103.762497
+  },
+  {
+    "stn_name": "MARSILING MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.432751,
+    "lon": 103.774411
+  },
+  {
+    "stn_name": "MARSILING MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.432751,
+    "lon": 103.773997
+  },
+  {
+    "stn_name": "HARBOURFRONT MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.264972,
+    "lon": 103.82158
+  },
+  {
+    "stn_name": "HARBOURFRONT MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.265979,
+    "lon": 103.821399
+  },
+  {
+    "stn_name": "HARBOURFRONT MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.266013,
+    "lon": 103.820468
+  },
+  {
+    "stn_name": "CHINATOWN MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.283713,
+    "lon": 103.843798
+  },
+  {
+    "stn_name": "CLARKE QUAY MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.287806,
+    "lon": 103.845903
+  },
+  {
+    "stn_name": "CLARKE QUAY MRT STATION",
+    "exit_code": "Exit G",
+    "lat": 1.289199,
+    "lon": 103.846594
+  },
+  {
+    "stn_name": "LITTLE INDIA MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.305605,
+    "lon": 103.84936
+  },
+  {
+    "stn_name": "LITTLE INDIA MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.306352,
+    "lon": 103.849705
+  },
+  {
+    "stn_name": "LITTLE INDIA MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.307426,
+    "lon": 103.850322
+  },
+  {
+    "stn_name": "FARRER PARK MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.312454,
+    "lon": 103.852975
+  },
+  {
+    "stn_name": "FARRER PARK MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.311911,
+    "lon": 103.853267
+  },
+  {
+    "stn_name": "FARRER PARK MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.312327,
+    "lon": 103.854773
+  },
+  {
+    "stn_name": "FARRER PARK MRT STATION",
+    "exit_code": "Exit G",
+    "lat": 1.312259,
+    "lon": 103.855501
+  },
+  {
+    "stn_name": "FARRER PARK MRT STATION",
+    "exit_code": "Exit I",
+    "lat": 1.311766,
+    "lon": 103.855807
+  },
+  {
+    "stn_name": "FARRER PARK MRT STATION",
+    "exit_code": "Exit H",
+    "lat": 1.311884,
+    "lon": 103.856099
+  },
+  {
+    "stn_name": "BOON KENG MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.317915,
+    "lon": 103.860707
+  },
+  {
+    "stn_name": "POTONG PASIR MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.332801,
+    "lon": 103.868966
+  },
+  {
+    "stn_name": "NICOLL HIGHWAY MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.299661,
+    "lon": 103.864152
+  },
+  {
+    "stn_name": "BOTANIC GARDENS MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.322535,
+    "lon": 103.814977
+  },
+  {
+    "stn_name": "FARRER ROAD MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.317494,
+    "lon": 103.807965
+  },
+  {
+    "stn_name": "FARRER ROAD MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.317552,
+    "lon": 103.807389
+  },
+  {
+    "stn_name": "HOLLAND VILLAGE MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.310711,
+    "lon": 103.795754
+  },
+  {
+    "stn_name": "HOLLAND VILLAGE MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.31122,
+    "lon": 103.796139
+  },
+  {
+    "stn_name": "BAYFRONT MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.282835,
+    "lon": 103.859597
+  },
+  {
+    "stn_name": "BAYFRONT MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.282705,
+    "lon": 103.859759
+  },
+  {
+    "stn_name": "BEAUTY WORLD MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.341582,
+    "lon": 103.775451
+  },
+  {
+    "stn_name": "BISHAN MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.351053,
+    "lon": 103.850201
+  },
+  {
+    "stn_name": "BISHAN MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.35058,
+    "lon": 103.848305
+  },
+  {
+    "stn_name": "BOON KENG MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.320107,
+    "lon": 103.861502
+  },
+  {
+    "stn_name": "SENGKANG MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.392371,
+    "lon": 103.895705
+  },
+  {
+    "stn_name": "SENGKANG MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.391796,
+    "lon": 103.895637
+  },
+  {
+    "stn_name": "SENGKANG MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.391829,
+    "lon": 103.895406
+  },
+  {
+    "stn_name": "SENGKANG MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.390882,
+    "lon": 103.895209
+  },
+  {
+    "stn_name": "PUNGGOL MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.40534,
+    "lon": 103.902306
+  },
+  {
+    "stn_name": "PUNGGOL LRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.404438,
+    "lon": 103.901799
+  },
+  {
+    "stn_name": "PUNGGOL MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.405186,
+    "lon": 103.902598
+  },
+  {
+    "stn_name": "PUNGGOL LRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.404301,
+    "lon": 103.902116
+  },
+  {
+    "stn_name": "BUANGKOK MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.38341,
+    "lon": 103.892884
+  },
+  {
+    "stn_name": "BUANGKOK MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.38265,
+    "lon": 103.893463
+  },
+  {
+    "stn_name": "YISHUN MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.429117,
+    "lon": 103.835091
+  },
+  {
+    "stn_name": "TAI SENG MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.334621,
+    "lon": 103.888214
+  },
+  {
+    "stn_name": "BARTLEY MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.343501,
+    "lon": 103.878909
+  },
+  {
+    "stn_name": "BARTLEY MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.342249,
+    "lon": 103.880256
+  },
+  {
+    "stn_name": "SERANGOON MRT STATION",
+    "exit_code": "Exit H",
+    "lat": 1.349728,
+    "lon": 103.873546
+  },
+  {
+    "stn_name": "SERANGOON MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.349482,
+    "lon": 103.873957
+  },
+  {
+    "stn_name": "SERANGOON MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.349902,
+    "lon": 103.874322
+  },
+  {
+    "stn_name": "SERANGOON MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.350595,
+    "lon": 103.873694
+  },
+  {
+    "stn_name": "SERANGOON MRT STATION",
+    "exit_code": "Exit F",
+    "lat": 1.350948,
+    "lon": 103.871449
+  },
+  {
+    "stn_name": "LORONG CHUAN MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.351739,
+    "lon": 103.862918
+  },
+  {
+    "stn_name": "LORONG CHUAN MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.351439,
+    "lon": 103.864934
+  },
+  {
+    "stn_name": "MARYMOUNT MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.347866,
+    "lon": 103.840059
+  },
+  {
+    "stn_name": "MARYMOUNT MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.34898,
+    "lon": 103.839088
+  },
+  {
+    "stn_name": "DHOBY GHAUT MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.299649,
+    "lon": 103.844748
+  },
+  {
+    "stn_name": "CALDECOTT MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.337105,
+    "lon": 103.839407
+  },
+  {
+    "stn_name": "EXPO MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.335322,
+    "lon": 103.961943
+  },
+  {
+    "stn_name": "EXPO MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.335253,
+    "lon": 103.962075
+  },
+  {
+    "stn_name": "ADMIRALTY MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.440152,
+    "lon": 103.800533
+  },
+  {
+    "stn_name": "ADMIRALTY MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.440533,
+    "lon": 103.801365
+  },
+  {
+    "stn_name": "ANG MO KIO MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.369441,
+    "lon": 103.849343
+  },
+  {
+    "stn_name": "BAYFRONT MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.280967,
+    "lon": 103.858732
+  },
+  {
+    "stn_name": "BAYFRONT MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.281105,
+    "lon": 103.858441
+  },
+  {
+    "stn_name": "BAYFRONT MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.282834,
+    "lon": 103.859494
+  },
+  {
+    "stn_name": "TAMPINES MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.353539,
+    "lon": 103.94509
+  },
+  {
+    "stn_name": "HOUGANG MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.372142,
+    "lon": 103.891975
+  },
+  {
+    "stn_name": "HOUGANG MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.370209,
+    "lon": 103.892446
+  },
+  {
+    "stn_name": "KOVAN MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.360206,
+    "lon": 103.884722
+  },
+  {
+    "stn_name": "KOVAN MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.360028,
+    "lon": 103.885451
+  },
+  {
+    "stn_name": "KOVAN MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.359708,
+    "lon": 103.884307
+  },
+  {
+    "stn_name": "EUNOS MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.319517,
+    "lon": 103.902894
+  },
+  {
+    "stn_name": "EUNOS MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.319563,
+    "lon": 103.902582
+  },
+  {
+    "stn_name": "KEMBANGAN MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.321152,
+    "lon": 103.912899
+  },
+  {
+    "stn_name": "KEMBANGAN MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.320924,
+    "lon": 103.912941
+  },
+  {
+    "stn_name": "BEDOK MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.323569,
+    "lon": 103.929157
+  },
+  {
+    "stn_name": "BEDOK MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.324268,
+    "lon": 103.929673
+  },
+  {
+    "stn_name": "ANG MO KIO MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.369685,
+    "lon": 103.849596
+  },
+  {
+    "stn_name": "ANG MO KIO MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.369465,
+    "lon": 103.849939
+  },
+  {
+    "stn_name": "BISHAN MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.351064,
+    "lon": 103.848312
+  },
+  {
+    "stn_name": "BISHAN MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.351035,
+    "lon": 103.848433
+  },
+  {
+    "stn_name": "BISHAN MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.350585,
+    "lon": 103.848209
+  },
+  {
+    "stn_name": "BRADDELL MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.340672,
+    "lon": 103.847441
+  },
+  {
+    "stn_name": "BRADDELL MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.340744,
+    "lon": 103.846406
+  },
+  {
+    "stn_name": "BRADDELL MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.341069,
+    "lon": 103.84643
+  },
+  {
+    "stn_name": "TOA PAYOH MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.332316,
+    "lon": 103.847578
+  },
+  {
+    "stn_name": "TOA PAYOH MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.332994,
+    "lon": 103.84732
+  },
+  {
+    "stn_name": "NOVENA MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.319896,
+    "lon": 103.84334
+  },
+  {
+    "stn_name": "NOVENA MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.321095,
+    "lon": 103.844389
+  },
+  {
+    "stn_name": "TOA PAYOH MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.333279,
+    "lon": 103.846517
+  },
+  {
+    "stn_name": "WOODLEIGH MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.339867,
+    "lon": 103.871054
+  },
+  {
+    "stn_name": "WOODLEIGH MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.338511,
+    "lon": 103.870941
+  },
+  {
+    "stn_name": "WOODLEIGH MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.338583,
+    "lon": 103.870508
+  },
+  {
+    "stn_name": "BOON KENG MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.319235,
+    "lon": 103.861904
+  },
+  {
+    "stn_name": "POTONG PASIR MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.331067,
+    "lon": 103.868704
+  },
+  {
+    "stn_name": "POTONG PASIR MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.331148,
+    "lon": 103.869333
+  },
+  {
+    "stn_name": "SOMERSET MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.300028,
+    "lon": 103.838399
+  },
+  {
+    "stn_name": "ONE-NORTH MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.299715,
+    "lon": 103.787565
+  },
+  {
+    "stn_name": "BRAS BASAH MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.296046,
+    "lon": 103.850474
+  },
+  {
+    "stn_name": "BRAS BASAH MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.296859,
+    "lon": 103.851327
+  },
+  {
+    "stn_name": "BRAS BASAH MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.297014,
+    "lon": 103.85025
+  },
+  {
+    "stn_name": "BRAS BASAH MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.297551,
+    "lon": 103.850158
+  },
+  {
+    "stn_name": "BRAS BASAH MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.297535,
+    "lon": 103.850423
+  },
+  {
+    "stn_name": "ESPLANADE MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.293371,
+    "lon": 103.856306
+  },
+  {
+    "stn_name": "BUKIT BATOK MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.34952,
+    "lon": 103.749767
+  },
+  {
+    "stn_name": "CHINATOWN MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.285406,
+    "lon": 103.843476
+  },
+  {
+    "stn_name": "BUKIT BATOK MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.348405,
+    "lon": 103.749118
+  },
+  {
+    "stn_name": "BUKIT BATOK MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.349561,
+    "lon": 103.749974
+  },
+  {
+    "stn_name": "BUKIT GOMBAK MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.359065,
+    "lon": 103.751727
+  },
+  {
+    "stn_name": "BUKIT GOMBAK MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.35907,
+    "lon": 103.752076
+  },
+  {
+    "stn_name": "BUKIT GOMBAK MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.359298,
+    "lon": 103.751951
+  },
+  {
+    "stn_name": "BOON LAY MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.338421,
+    "lon": 103.706146
+  },
+  {
+    "stn_name": "BOON LAY MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.338738,
+    "lon": 103.705955
+  },
+  {
+    "stn_name": "BOON LAY MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.33828,
+    "lon": 103.705409
+  },
+  {
+    "stn_name": "LAKESIDE MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.344304,
+    "lon": 103.721713
+  },
+  {
+    "stn_name": "LAKESIDE MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.344081,
+    "lon": 103.721075
+  },
+  {
+    "stn_name": "KRANJI MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.425126,
+    "lon": 103.761755
+  },
+  {
+    "stn_name": "BUKIT PANJANG LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.37802,
+    "lon": 103.763064
+  },
+  {
+    "stn_name": "BUKIT PANJANG LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.377863,
+    "lon": 103.763179
+  },
+  {
+    "stn_name": "SAMUDERA LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.415865,
+    "lon": 103.901912
+  },
+  {
+    "stn_name": "SAMUDERA LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.415906,
+    "lon": 103.902362
+  },
+  {
+    "stn_name": "TECK LEE LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.412876,
+    "lon": 103.906782
+  },
+  {
+    "stn_name": "TECK LEE LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.412929,
+    "lon": 103.906511
+  },
+  {
+    "stn_name": "SAM KEE LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.409703,
+    "lon": 103.905039
+  },
+  {
+    "stn_name": "SAM KEE LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.409828,
+    "lon": 103.904792
+  },
+  {
+    "stn_name": "DAMAI LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.405046,
+    "lon": 103.908614
+  },
+  {
+    "stn_name": "OASIS LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.402104,
+    "lon": 103.912755
+  },
+  {
+    "stn_name": "KADALOOR LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.399411,
+    "lon": 103.916517
+  },
+  {
+    "stn_name": "RIVIERA LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.394559,
+    "lon": 103.915935
+  },
+  {
+    "stn_name": "RIVIERA LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.394326,
+    "lon": 103.916263
+  },
+  {
+    "stn_name": "CORAL EDGE LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.393971,
+    "lon": 103.912709
+  },
+  {
+    "stn_name": "CORAL EDGE LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.393685,
+    "lon": 103.912652
+  },
+  {
+    "stn_name": "COVE LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.399303,
+    "lon": 103.906176
+  },
+  {
+    "stn_name": "HARBOURFRONT MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.265085,
+    "lon": 103.82251
+  },
+  {
+    "stn_name": "FERNVALE LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.392158,
+    "lon": 103.876262
+  },
+  {
+    "stn_name": "BUKIT PANJANG LRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.377928,
+    "lon": 103.762723
+  },
+  {
+    "stn_name": "BUKIT PANJANG LRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.378024,
+    "lon": 103.763252
+  },
+  {
+    "stn_name": "TANAH MERAH MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.327061,
+    "lon": 103.945723
+  },
+  {
+    "stn_name": "TANAH MERAH MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.326858,
+    "lon": 103.945795
+  },
+  {
+    "stn_name": "CLEMENTI MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.315374,
+    "lon": 103.764982
+  },
+  {
+    "stn_name": "CLEMENTI MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.315469,
+    "lon": 103.765186
+  },
+  {
+    "stn_name": "BUONA VISTA MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.307309,
+    "lon": 103.790449
+  },
+  {
+    "stn_name": "BUONA VISTA MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.307197,
+    "lon": 103.790657
+  },
+  {
+    "stn_name": "BUONA VISTA MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.306913,
+    "lon": 103.790599
+  },
+  {
+    "stn_name": "QUEENSTOWN MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.29433,
+    "lon": 103.806311
+  },
+  {
+    "stn_name": "CHENG LIM LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.396373,
+    "lon": 103.893685
+  },
+  {
+    "stn_name": "CHENG LIM LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.396187,
+    "lon": 103.89392
+  },
+  {
+    "stn_name": "THANGGAM LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.397198,
+    "lon": 103.875566
+  },
+  {
+    "stn_name": "THANGGAM LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.397192,
+    "lon": 103.875687
+  },
+  {
+    "stn_name": "KUPANG LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.398284,
+    "lon": 103.881139
+  },
+  {
+    "stn_name": "KUPANG LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.398159,
+    "lon": 103.881138
+  },
+  {
+    "stn_name": "FARMWAY LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.3972,
+    "lon": 103.889407
+  },
+  {
+    "stn_name": "FARMWAY LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.397133,
+    "lon": 103.889115
+  },
+  {
+    "stn_name": "LAYAR LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.392026,
+    "lon": 103.88016
+  },
+  {
+    "stn_name": "LAYAR LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.392145,
+    "lon": 103.880143
+  },
+  {
+    "stn_name": "KRANJI MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.424853,
+    "lon": 103.761941
+  },
+  {
+    "stn_name": "KRANJI MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.424739,
+    "lon": 103.762019
+  },
+  {
+    "stn_name": "MARSILING MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.43247,
+    "lon": 103.77382
+  },
+  {
+    "stn_name": "MARSILING MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.432802,
+    "lon": 103.77421
+  },
+  {
+    "stn_name": "PAYA LEBAR MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.318216,
+    "lon": 103.892788
+  },
+  {
+    "stn_name": "PAYA LEBAR MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.318347,
+    "lon": 103.892217
+  },
+  {
+    "stn_name": "YIO CHU KANG MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.381954,
+    "lon": 103.844646
+  },
+  {
+    "stn_name": "YIO CHU KANG MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.381644,
+    "lon": 103.844834
+  },
+  {
+    "stn_name": "YIO CHU KANG MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.381548,
+    "lon": 103.844947
+  },
+  {
+    "stn_name": "ADMIRALTY MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.440596,
+    "lon": 103.800542
+  },
+  {
+    "stn_name": "ADMIRALTY MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.440346,
+    "lon": 103.80099
+  },
+  {
+    "stn_name": "SEMBAWANG MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.448837,
+    "lon": 103.82011
+  },
+  {
+    "stn_name": "SEMBAWANG MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.448768,
+    "lon": 103.81979
+  },
+  {
+    "stn_name": "YISHUN MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.429397,
+    "lon": 103.834784
+  },
+  {
+    "stn_name": "YISHUN MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.429107,
+    "lon": 103.834863
+  },
+  {
+    "stn_name": "KHATIB MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.417545,
+    "lon": 103.832887
+  },
+  {
+    "stn_name": "KHATIB MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.417058,
+    "lon": 103.832922
+  },
+  {
+    "stn_name": "KHATIB MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.417143,
+    "lon": 103.832707
+  },
+  {
+    "stn_name": "SEMBAWANG MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.448927,
+    "lon": 103.820402
+  },
+  {
+    "stn_name": "PASIR RIS MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.372886,
+    "lon": 103.949137
+  },
+  {
+    "stn_name": "PASIR RIS MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.372842,
+    "lon": 103.949333
+  },
+  {
+    "stn_name": "TAMPINES MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.353764,
+    "lon": 103.944766
+  },
+  {
+    "stn_name": "TAMPINES MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.353398,
+    "lon": 103.944904
+  },
+  {
+    "stn_name": "CHOA CHU KANG MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.385736,
+    "lon": 103.744518
+  },
+  {
+    "stn_name": "CHOA CHU KANG MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.385431,
+    "lon": 103.744557
+  },
+  {
+    "stn_name": "ORCHARD MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.304161,
+    "lon": 103.832771
+  },
+  {
+    "stn_name": "ORCHARD MRT STATION",
+    "exit_code": "Exit 7",
+    "lat": 1.303168,
+    "lon": 103.832172
+  },
+  {
+    "stn_name": "SOMERSET MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.300767,
+    "lon": 103.838459
+  },
+  {
+    "stn_name": "DHOBY GHAUT MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.298445,
+    "lon": 103.846788
+  },
+  {
+    "stn_name": "DHOBY GHAUT MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.299056,
+    "lon": 103.84523
+  },
+  {
+    "stn_name": "DHOBY GHAUT MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.299748,
+    "lon": 103.845372
+  },
+  {
+    "stn_name": "DHOBY GHAUT MRT STATION",
+    "exit_code": "Exit F",
+    "lat": 1.299635,
+    "lon": 103.845842
+  },
+  {
+    "stn_name": "BUGIS MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.300007,
+    "lon": 103.855686
+  },
+  {
+    "stn_name": "CITY HALL MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.293227,
+    "lon": 103.85302
+  },
+  {
+    "stn_name": "CITY HALL MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.2931,
+    "lon": 103.85196
+  },
+  {
+    "stn_name": "BUGIS MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.300782,
+    "lon": 103.856337
+  },
+  {
+    "stn_name": "BUGIS MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.301204,
+    "lon": 103.855924
+  },
+  {
+    "stn_name": "OUTRAM PARK MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.281602,
+    "lon": 103.838658
+  },
+  {
+    "stn_name": "OUTRAM PARK MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.281675,
+    "lon": 103.838935
+  },
+  {
+    "stn_name": "TANJONG PAGAR MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.276672,
+    "lon": 103.846545
+  },
+  {
+    "stn_name": "TANJONG PAGAR MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.276409,
+    "lon": 103.844834
+  },
+  {
+    "stn_name": "TANJONG PAGAR MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.276089,
+    "lon": 103.846534
+  },
+  {
+    "stn_name": "TANJONG PAGAR MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.276065,
+    "lon": 103.846909
+  },
+  {
+    "stn_name": "RAFFLES PLACE MRT STATION",
+    "exit_code": "Exit H",
+    "lat": 1.285258,
+    "lon": 103.851622
+  },
+  {
+    "stn_name": "RAFFLES PLACE MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.283212,
+    "lon": 103.851523
+  },
+  {
+    "stn_name": "RAFFLES PLACE MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.284607,
+    "lon": 103.85148
+  },
+  {
+    "stn_name": "RAFFLES PLACE MRT STATION",
+    "exit_code": "Exit G",
+    "lat": 1.285017,
+    "lon": 103.851478
+  },
+  {
+    "stn_name": "RAFFLES PLACE MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.284125,
+    "lon": 103.851438
+  },
+  {
+    "stn_name": "RAFFLES PLACE MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.283641,
+    "lon": 103.851353
+  },
+  {
+    "stn_name": "DHOBY GHAUT MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.299931,
+    "lon": 103.84503
+  },
+  {
+    "stn_name": "OUTRAM PARK MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.280213,
+    "lon": 103.840387
+  },
+  {
+    "stn_name": "OUTRAM PARK MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.278947,
+    "lon": 103.839549
+  },
+  {
+    "stn_name": "OUTRAM PARK MRT STATION",
+    "exit_code": "Exit 6",
+    "lat": 1.279051,
+    "lon": 103.838537
+  },
+  {
+    "stn_name": "CLARKE QUAY MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.289384,
+    "lon": 103.846666
+  },
+  {
+    "stn_name": "CLARKE QUAY MRT STATION",
+    "exit_code": "Exit F",
+    "lat": 1.289406,
+    "lon": 103.84713
+  },
+  {
+    "stn_name": "CLARKE QUAY MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.286899,
+    "lon": 103.846065
+  },
+  {
+    "stn_name": "CLARKE QUAY MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.289,
+    "lon": 103.847033
+  },
+  {
+    "stn_name": "CHINATOWN MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.284675,
+    "lon": 103.842813
+  },
+  {
+    "stn_name": "CHOA CHU KANG LRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.38498,
+    "lon": 103.744595
+  },
+  {
+    "stn_name": "CHINATOWN MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.285044,
+    "lon": 103.844428
+  },
+  {
+    "stn_name": "QUEENSTOWN MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.294247,
+    "lon": 103.806183
+  },
+  {
+    "stn_name": "REDHILL MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.289371,
+    "lon": 103.816994
+  },
+  {
+    "stn_name": "REDHILL MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.289486,
+    "lon": 103.817249
+  },
+  {
+    "stn_name": "COMMONWEALTH MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.302753,
+    "lon": 103.798058
+  },
+  {
+    "stn_name": "COMMONWEALTH MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.302648,
+    "lon": 103.797958
+  },
+  {
+    "stn_name": "TIONG BAHRU MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.285759,
+    "lon": 103.826991
+  },
+  {
+    "stn_name": "TIONG BAHRU MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.286362,
+    "lon": 103.827496
+  },
+  {
+    "stn_name": "HARBOURFRONT MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.26526,
+    "lon": 103.822532
+  },
+  {
+    "stn_name": "HARBOURFRONT MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.265155,
+    "lon": 103.820509
+  },
+  {
+    "stn_name": "ORCHARD MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.30456,
+    "lon": 103.83204
+  },
+  {
+    "stn_name": "ORCHARD MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.304892,
+    "lon": 103.832524
+  },
+  {
+    "stn_name": "NEWTON MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.312598,
+    "lon": 103.837881
+  },
+  {
+    "stn_name": "NEWTON MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.312075,
+    "lon": 103.838219
+  },
+  {
+    "stn_name": "ORCHARD MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.304354,
+    "lon": 103.83262
+  },
+  {
+    "stn_name": "LAVENDER MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.307169,
+    "lon": 103.863043
+  },
+  {
+    "stn_name": "LAVENDER MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.307619,
+    "lon": 103.86265
+  },
+  {
+    "stn_name": "KALLANG MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.311782,
+    "lon": 103.871587
+  },
+  {
+    "stn_name": "KALLANG MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.31154,
+    "lon": 103.871731
+  },
+  {
+    "stn_name": "ALJUNIED MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.316488,
+    "lon": 103.882473
+  },
+  {
+    "stn_name": "ALJUNIED MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.316238,
+    "lon": 103.882497
+  },
+  {
+    "stn_name": "LITTLE INDIA MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.306564,
+    "lon": 103.848985
+  },
+  {
+    "stn_name": "FARRER PARK MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.313544,
+    "lon": 103.854764
+  },
+  {
+    "stn_name": "FARRER PARK MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.311884,
+    "lon": 103.852651
+  },
+  {
+    "stn_name": "FARRER PARK MRT STATION",
+    "exit_code": "Exit F",
+    "lat": 1.311422,
+    "lon": 103.853199
+  },
+  {
+    "stn_name": "PROMENADE MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.291712,
+    "lon": 103.860674
+  },
+  {
+    "stn_name": "TOA PAYOH MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.332376,
+    "lon": 103.847724
+  },
+  {
+    "stn_name": "LAKESIDE MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.343983,
+    "lon": 103.720449
+  },
+  {
+    "stn_name": "CHINESE GARDEN MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.341566,
+    "lon": 103.733393
+  },
+  {
+    "stn_name": "CHINESE GARDEN MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.341982,
+    "lon": 103.732742
+  },
+  {
+    "stn_name": "CHINESE GARDEN MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.342439,
+    "lon": 103.73222
+  },
+  {
+    "stn_name": "JURONG EAST MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.332749,
+    "lon": 103.742762
+  },
+  {
+    "stn_name": "JURONG EAST MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.33399,
+    "lon": 103.74176
+  },
+  {
+    "stn_name": "JURONG EAST MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.332526,
+    "lon": 103.74264
+  },
+  {
+    "stn_name": "YEW TEE MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.398068,
+    "lon": 103.74733
+  },
+  {
+    "stn_name": "YEW TEE MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.397655,
+    "lon": 103.747195
+  },
+  {
+    "stn_name": "YEW TEE MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.397001,
+    "lon": 103.747432
+  },
+  {
+    "stn_name": "YEW TEE MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.397273,
+    "lon": 103.747111
+  },
+  {
+    "stn_name": "BUKIT GOMBAK MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.358695,
+    "lon": 103.752093
+  },
+  {
+    "stn_name": "KEAT HONG LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.378465,
+    "lon": 103.749227
+  },
+  {
+    "stn_name": "TECK WHYE LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.376564,
+    "lon": 103.753826
+  },
+  {
+    "stn_name": "PHOENIX LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.378614,
+    "lon": 103.758252
+  },
+  {
+    "stn_name": "BUKIT PANJANG MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.380745,
+    "lon": 103.759598
+  },
+  {
+    "stn_name": "PETIR LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.377603,
+    "lon": 103.766793
+  },
+  {
+    "stn_name": "PENDING LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.376297,
+    "lon": 103.771328
+  },
+  {
+    "stn_name": "BANGKIT LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.379853,
+    "lon": 103.772591
+  },
+  {
+    "stn_name": "FAJAR LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.384465,
+    "lon": 103.770676
+  },
+  {
+    "stn_name": "SEGAR LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.387812,
+    "lon": 103.76941
+  },
+  {
+    "stn_name": "JELAPANG LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.386833,
+    "lon": 103.764677
+  },
+  {
+    "stn_name": "TAMPINES MRT STATION",
+    "exit_code": "Exit F",
+    "lat": 1.354194,
+    "lon": 103.942654
+  },
+  {
+    "stn_name": "GEYLANG BAHRU MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.321562,
+    "lon": 103.871556
+  },
+  {
+    "stn_name": "TAMPINES EAST MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.356461,
+    "lon": 103.95454
+  },
+  {
+    "stn_name": "KAKI BUKIT MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.334922,
+    "lon": 103.909146
+  },
+  {
+    "stn_name": "BEDOK RESERVOIR MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.336555,
+    "lon": 103.933487
+  },
+  {
+    "stn_name": "BENCOOLEN MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.297699,
+    "lon": 103.849272
+  },
+  {
+    "stn_name": "BENCOOLEN MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.299195,
+    "lon": 103.850843
+  },
+  {
+    "stn_name": "KAKI BUKIT MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.335311,
+    "lon": 103.909405
+  },
+  {
+    "stn_name": "TAMPINES WEST MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.344999,
+    "lon": 103.938949
+  },
+  {
+    "stn_name": "JALAN BESAR MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.30489,
+    "lon": 103.855296
+  },
+  {
+    "stn_name": "BENDEMEER MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.313853,
+    "lon": 103.863074
+  },
+  {
+    "stn_name": "BEDOK NORTH MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.334423,
+    "lon": 103.917811
+  },
+  {
+    "stn_name": "UPPER CHANGI MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.34084,
+    "lon": 103.961043
+  },
+  {
+    "stn_name": "GEYLANG BAHRU MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.321109,
+    "lon": 103.871794
+  },
+  {
+    "stn_name": "TAMPINES MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.354871,
+    "lon": 103.943678
+  },
+  {
+    "stn_name": "TAMPINES MRT STATION",
+    "exit_code": "Exit G",
+    "lat": 1.354596,
+    "lon": 103.942723
+  },
+  {
+    "stn_name": "BEDOK RESERVOIR MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.336348,
+    "lon": 103.932887
+  },
+  {
+    "stn_name": "SENJA LRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.382875,
+    "lon": 103.762326
+  },
+  {
+    "stn_name": "YISHUN MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.429636,
+    "lon": 103.834866
+  },
+  {
+    "stn_name": "YISHUN MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.429666,
+    "lon": 103.835644
+  },
+  {
+    "stn_name": "SERANGOON MRT STATION",
+    "exit_code": "Exit G",
+    "lat": 1.35079,
+    "lon": 103.872867
+  },
+  {
+    "stn_name": "SERANGOON MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.349834,
+    "lon": 103.873641
+  },
+  {
+    "stn_name": "SERANGOON MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.35082,
+    "lon": 103.872902
+  },
+  {
+    "stn_name": "TAI SENG MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.335914,
+    "lon": 103.887627
+  },
+  {
+    "stn_name": "EUNOS MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.31953,
+    "lon": 103.903215
+  },
+  {
+    "stn_name": "SEMBAWANG MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.449157,
+    "lon": 103.819759
+  },
+  {
+    "stn_name": "HOUGANG MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.371946,
+    "lon": 103.892972
+  },
+  {
+    "stn_name": "CHANGI AIRPORT MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.356341,
+    "lon": 103.989277
+  },
+  {
+    "stn_name": "CHANGI AIRPORT MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.35722,
+    "lon": 103.987305
+  },
+  {
+    "stn_name": "ESPLANADE MRT STATION",
+    "exit_code": "Exit G",
+    "lat": 1.293586,
+    "lon": 103.85492
+  },
+  {
+    "stn_name": "ESPLANADE MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.292904,
+    "lon": 103.855855
+  },
+  {
+    "stn_name": "ESPLANADE MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.292927,
+    "lon": 103.856176
+  },
+  {
+    "stn_name": "RAFFLES PLACE MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.283631,
+    "lon": 103.851563
+  },
+  {
+    "stn_name": "RAFFLES PLACE MRT STATION",
+    "exit_code": "Exit J",
+    "lat": 1.282626,
+    "lon": 103.851296
+  },
+  {
+    "stn_name": "RAFFLES PLACE MRT STATION",
+    "exit_code": "Exit F",
+    "lat": 1.282539,
+    "lon": 103.850961
+  },
+  {
+    "stn_name": "RAFFLES PLACE MRT STATION",
+    "exit_code": "Exit I",
+    "lat": 1.282382,
+    "lon": 103.851433
+  },
+  {
+    "stn_name": "TANJONG PAGAR MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.276259,
+    "lon": 103.847096
+  },
+  {
+    "stn_name": "BENCOOLEN MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.298199,
+    "lon": 103.84956
+  },
+  {
+    "stn_name": "TAMPINES EAST MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.355553,
+    "lon": 103.955705
+  },
+  {
+    "stn_name": "MATTAR MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.327251,
+    "lon": 103.882732
+  },
+  {
+    "stn_name": "TAMPINES MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.355853,
+    "lon": 103.942659
+  },
+  {
+    "stn_name": "UPPER CHANGI MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.341861,
+    "lon": 103.961328
+  },
+  {
+    "stn_name": "TAMPINES EAST MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.355588,
+    "lon": 103.95517
+  },
+  {
+    "stn_name": "JALAN BESAR MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.305467,
+    "lon": 103.855245
+  },
+  {
+    "stn_name": "BEDOK NORTH MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.335126,
+    "lon": 103.91805
+  },
+  {
+    "stn_name": "UPPER CHANGI MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.342007,
+    "lon": 103.960961
+  },
+  {
+    "stn_name": "BEDOK NORTH MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.334166,
+    "lon": 103.919063
+  },
+  {
+    "stn_name": "BENDEMEER MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.313481,
+    "lon": 103.863219
+  },
+  {
+    "stn_name": "TAMPINES WEST MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.345631,
+    "lon": 103.938197
+  },
+  {
+    "stn_name": "UBI MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.329831,
+    "lon": 103.898586
+  },
+  {
+    "stn_name": "FORT CANNING MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.29283,
+    "lon": 103.844425
+  },
+  {
+    "stn_name": "BEDOK NORTH MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.334372,
+    "lon": 103.919134
+  },
+  {
+    "stn_name": "MATTAR MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.326464,
+    "lon": 103.883748
+  },
+  {
+    "stn_name": "FORT CANNING MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.292406,
+    "lon": 103.84417
+  },
+  {
+    "stn_name": "UBI MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.329951,
+    "lon": 103.899877
+  },
+  {
+    "stn_name": "UPPER CHANGI MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.341993,
+    "lon": 103.961617
+  },
+  {
+    "stn_name": "UPPER CHANGI MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.341038,
+    "lon": 103.961476
+  },
+  {
+    "stn_name": "TAMPINES EAST MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.35697,
+    "lon": 103.955717
+  },
+  {
+    "stn_name": "TANJONG PAGAR MRT STATION",
+    "exit_code": "Exit F",
+    "lat": 1.277379,
+    "lon": 103.846928
+  },
+  {
+    "stn_name": "TANJONG PAGAR MRT STATION",
+    "exit_code": "Exit G",
+    "lat": 1.277785,
+    "lon": 103.846953
+  },
+  {
+    "stn_name": "TANJONG PAGAR MRT STATION",
+    "exit_code": "Exit H",
+    "lat": 1.275451,
+    "lon": 103.846445
+  },
+  {
+    "stn_name": "ESPLANADE MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.293129,
+    "lon": 103.855568
+  },
+  {
+    "stn_name": "ESPLANADE MRT STATION",
+    "exit_code": "Exit F",
+    "lat": 1.29382,
+    "lon": 103.855105
+  },
+  {
+    "stn_name": "ESPLANADE MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.292624,
+    "lon": 103.855834
+  },
+  {
+    "stn_name": "PROMENADE MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.293862,
+    "lon": 103.860137
+  },
+  {
+    "stn_name": "NICOLL HIGHWAY MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.30017,
+    "lon": 103.863506
+  },
+  {
+    "stn_name": "STADIUM MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.30337,
+    "lon": 103.876226
+  },
+  {
+    "stn_name": "STADIUM MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.302511,
+    "lon": 103.8744
+  },
+  {
+    "stn_name": "MOUNTBATTEN MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.306046,
+    "lon": 103.883248
+  },
+  {
+    "stn_name": "MOUNTBATTEN MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.306753,
+    "lon": 103.882598
+  },
+  {
+    "stn_name": "DAKOTA MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.308814,
+    "lon": 103.889307
+  },
+  {
+    "stn_name": "DAKOTA MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.308097,
+    "lon": 103.887979
+  },
+  {
+    "stn_name": "PAYA LEBAR MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.318149,
+    "lon": 103.891721
+  },
+  {
+    "stn_name": "PAYA LEBAR MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.316588,
+    "lon": 103.892078
+  },
+  {
+    "stn_name": "PROMENADE MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.294103,
+    "lon": 103.860236
+  },
+  {
+    "stn_name": "KHATIB MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.417869,
+    "lon": 103.833231
+  },
+  {
+    "stn_name": "SIMEI MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.342662,
+    "lon": 103.953819
+  },
+  {
+    "stn_name": "BEDOK MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.324075,
+    "lon": 103.929404
+  },
+  {
+    "stn_name": "BUGIS MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.299079,
+    "lon": 103.856891
+  },
+  {
+    "stn_name": "CITY HALL MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.293042,
+    "lon": 103.85298
+  },
+  {
+    "stn_name": "QUEENSTOWN MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.295446,
+    "lon": 103.805585
+  },
+  {
+    "stn_name": "QUEENSTOWN MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.295383,
+    "lon": 103.805492
+  },
+  {
+    "stn_name": "COMMONWEALTH MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.302077,
+    "lon": 103.798779
+  },
+  {
+    "stn_name": "COMMONWEALTH MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.302013,
+    "lon": 103.79872
+  },
+  {
+    "stn_name": "CLEMENTI MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.314078,
+    "lon": 103.76557
+  },
+  {
+    "stn_name": "CLEMENTI MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.314162,
+    "lon": 103.76575
+  },
+  {
+    "stn_name": "JURONG EAST MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.333581,
+    "lon": 103.742298
+  },
+  {
+    "stn_name": "ANG MO KIO MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.369882,
+    "lon": 103.849825
+  },
+  {
+    "stn_name": "SOMERSET MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.300436,
+    "lon": 103.838766
+  },
+  {
+    "stn_name": "SOMERSET MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.300241,
+    "lon": 103.839734
+  },
+  {
+    "stn_name": "MARINA SOUTH PIER MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.27053,
+    "lon": 103.86233
+  },
+  {
+    "stn_name": "MARINA SOUTH PIER MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.271438,
+    "lon": 103.86358
+  },
+  {
+    "stn_name": "CHINATOWN MRT STATION",
+    "exit_code": "Exit G",
+    "lat": 1.284736,
+    "lon": 103.844459
+  },
+  {
+    "stn_name": "CHINATOWN MRT STATION",
+    "exit_code": "Exit F",
+    "lat": 1.284275,
+    "lon": 103.845463
+  },
+  {
+    "stn_name": "BUKIT PANJANG MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.378619,
+    "lon": 103.761371
+  },
+  {
+    "stn_name": "HILLVIEW MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.362474,
+    "lon": 103.767688
+  },
+  {
+    "stn_name": "BEAUTY WORLD MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.341696,
+    "lon": 103.775984
+  },
+  {
+    "stn_name": "BEAUTY WORLD MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.339982,
+    "lon": 103.775762
+  },
+  {
+    "stn_name": "KING ALBERT PARK MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.335976,
+    "lon": 103.784562
+  },
+  {
+    "stn_name": "SIXTH AVENUE MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.331521,
+    "lon": 103.796848
+  },
+  {
+    "stn_name": "TAN KAH KEE MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.326146,
+    "lon": 103.807801
+  },
+  {
+    "stn_name": "BOTANIC GARDENS MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.322685,
+    "lon": 103.815914
+  },
+  {
+    "stn_name": "NEWTON MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.313617,
+    "lon": 103.838242
+  },
+  {
+    "stn_name": "LITTLE INDIA MRT STATION",
+    "exit_code": "Exit F",
+    "lat": 1.307684,
+    "lon": 103.848304
+  },
+  {
+    "stn_name": "ROCHOR MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.304215,
+    "lon": 103.853104
+  },
+  {
+    "stn_name": "DOWNTOWN MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.279773,
+    "lon": 103.852647
+  },
+  {
+    "stn_name": "DOWNTOWN MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.279528,
+    "lon": 103.852478
+  },
+  {
+    "stn_name": "DOWNTOWN MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.279601,
+    "lon": 103.852908
+  },
+  {
+    "stn_name": "DOWNTOWN MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.279444,
+    "lon": 103.853152
+  },
+  {
+    "stn_name": "DOWNTOWN MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.279176,
+    "lon": 103.853014
+  },
+  {
+    "stn_name": "TELOK AYER MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.282251,
+    "lon": 103.848842
+  },
+  {
+    "stn_name": "TELOK AYER MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.282497,
+    "lon": 103.848773
+  },
+  {
+    "stn_name": "ONE-NORTH MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.300075,
+    "lon": 103.787785
+  },
+  {
+    "stn_name": "KENT RIDGE MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.293985,
+    "lon": 103.78449
+  },
+  {
+    "stn_name": "KENT RIDGE MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.293219,
+    "lon": 103.784535
+  },
+  {
+    "stn_name": "LITTLE INDIA MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.306855,
+    "lon": 103.849
+  },
+  {
+    "stn_name": "BUKIT PANJANG MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.378766,
+    "lon": 103.762034
+  },
+  {
+    "stn_name": "CHOA CHU KANG MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.3854,
+    "lon": 103.74456
+  },
+  {
+    "stn_name": "CHOA CHU KANG MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.3846,
+    "lon": 103.74447
+  },
+  {
+    "stn_name": "CHOA CHU KANG MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.38573,
+    "lon": 103.74447
+  },
+  {
+    "stn_name": "CHOA CHU KANG MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.38537,
+    "lon": 103.74411
+  },
+  {
+    "stn_name": "CHOA CHU KANG LRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.385,
+    "lon": 103.74462
+  },
+  {
+    "stn_name": "GUL CIRCLE MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.319032,
+    "lon": 103.660444
+  },
+  {
+    "stn_name": "GUL CIRCLE MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.318837,
+    "lon": 103.659435
+  },
+  {
+    "stn_name": "TUAS CRESCENT MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.320764,
+    "lon": 103.648959
+  },
+  {
+    "stn_name": "TUAS CRESCENT MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.321244,
+    "lon": 103.649287
+  },
+  {
+    "stn_name": "TUAS WEST ROAD MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.329872,
+    "lon": 103.639284
+  },
+  {
+    "stn_name": "TUAS WEST ROAD MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.330182,
+    "lon": 103.639791
+  },
+  {
+    "stn_name": "TUAS LINK MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.340427,
+    "lon": 103.637246
+  },
+  {
+    "stn_name": "TUAS LINK MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.34094,
+    "lon": 103.636841
+  },
+  {
+    "stn_name": "EXPO MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.335951,
+    "lon": 103.962161
+  },
+  {
+    "stn_name": "EXPO MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.334835,
+    "lon": 103.963101
+  },
+  {
+    "stn_name": "MACPHERSON MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.326193,
+    "lon": 103.888615
+  },
+  {
+    "stn_name": "EXPO MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.334863,
+    "lon": 103.962123
+  },
+  {
+    "stn_name": "MACPHERSON MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.325145,
+    "lon": 103.888455
+  },
+  {
+    "stn_name": "EXPO MRT STATION",
+    "exit_code": "Exit G",
+    "lat": 1.335019,
+    "lon": 103.963049
+  },
+  {
+    "stn_name": "EXPO MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.335483,
+    "lon": 103.961837
+  },
+  {
+    "stn_name": "EXPO MRT STATION",
+    "exit_code": "Exit F",
+    "lat": 1.334712,
+    "lon": 103.962866
+  },
+  {
+    "stn_name": "SPRINGLEAF MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.397821,
+    "lon": 103.818391
+  },
+  {
+    "stn_name": "SPRINGLEAF MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.397684,
+    "lon": 103.818082
+  },
+  {
+    "stn_name": "WOODLANDS NORTH MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.447937,
+    "lon": 103.785429
+  },
+  {
+    "stn_name": "WOODLANDS NORTH MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.449047,
+    "lon": 103.785102
+  },
+  {
+    "stn_name": "WOODLANDS MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.435844,
+    "lon": 103.788964
+  },
+  {
+    "stn_name": "WOODLANDS MRT STATION",
+    "exit_code": "Exit 7",
+    "lat": 1.434496,
+    "lon": 103.787977
+  },
+  {
+    "stn_name": "WOODLANDS SOUTH MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.427302,
+    "lon": 103.793027
+  },
+  {
+    "stn_name": "WOODLANDS SOUTH MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.427605,
+    "lon": 103.793414
+  },
+  {
+    "stn_name": "WOODLANDS SOUTH MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.427427,
+    "lon": 103.79456
+  },
+  {
+    "stn_name": "WOODLANDS SOUTH MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.426684,
+    "lon": 103.794424
+  },
+  {
+    "stn_name": "SPRINGLEAF MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.398787,
+    "lon": 103.818003
+  },
+  {
+    "stn_name": "LENTOR MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.385891,
+    "lon": 103.835823
+  },
+  {
+    "stn_name": "LENTOR MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.38541,
+    "lon": 103.83536
+  },
+  {
+    "stn_name": "LENTOR MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.384602,
+    "lon": 103.837398
+  },
+  {
+    "stn_name": "LENTOR MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.383628,
+    "lon": 103.837339
+  },
+  {
+    "stn_name": "LENTOR MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.384162,
+    "lon": 103.83684
+  },
+  {
+    "stn_name": "MAYFLOWER MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.373532,
+    "lon": 103.837461
+  },
+  {
+    "stn_name": "MAYFLOWER MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.37372,
+    "lon": 103.837032
+  },
+  {
+    "stn_name": "MAYFLOWER MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.372704,
+    "lon": 103.836717
+  },
+  {
+    "stn_name": "MAYFLOWER MRT STATION",
+    "exit_code": "Exit 7",
+    "lat": 1.371377,
+    "lon": 103.836285
+  },
+  {
+    "stn_name": "MAYFLOWER MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.371276,
+    "lon": 103.836796
+  },
+  {
+    "stn_name": "MAYFLOWER MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.370777,
+    "lon": 103.83676
+  },
+  {
+    "stn_name": "MAYFLOWER MRT STATION",
+    "exit_code": "Exit 6",
+    "lat": 1.370896,
+    "lon": 103.836309
+  },
+  {
+    "stn_name": "BRIGHT HILL MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.364037,
+    "lon": 103.833635
+  },
+  {
+    "stn_name": "BRIGHT HILL MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.363283,
+    "lon": 103.833511
+  },
+  {
+    "stn_name": "BRIGHT HILL MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.363164,
+    "lon": 103.831954
+  },
+  {
+    "stn_name": "BRIGHT HILL MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.362184,
+    "lon": 103.832376
+  },
+  {
+    "stn_name": "UPPER THOMSON MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.355737,
+    "lon": 103.831833
+  },
+  {
+    "stn_name": "UPPER THOMSON MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.354834,
+    "lon": 103.831916
+  },
+  {
+    "stn_name": "UPPER THOMSON MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.354418,
+    "lon": 103.832635
+  },
+  {
+    "stn_name": "UPPER THOMSON MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.354145,
+    "lon": 103.833925
+  },
+  {
+    "stn_name": "UPPER THOMSON MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.353503,
+    "lon": 103.833794
+  },
+  {
+    "stn_name": "CALDECOTT MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.33826,
+    "lon": 103.840387
+  },
+  {
+    "stn_name": "CALDECOTT MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.337832,
+    "lon": 103.840465
+  },
+  {
+    "stn_name": "CALDECOTT MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.336751,
+    "lon": 103.839882
+  },
+  {
+    "stn_name": "CANBERRA MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.443511,
+    "lon": 103.829255
+  },
+  {
+    "stn_name": "CANBERRA MRT STATION",
+    "exit_code": "Exit A",
+    "lat": 1.44363,
+    "lon": 103.829528
+  },
+  {
+    "stn_name": "CANBERRA MRT STATION",
+    "exit_code": "Exit C",
+    "lat": 1.442804,
+    "lon": 103.8297
+  },
+  {
+    "stn_name": "CANBERRA MRT STATION",
+    "exit_code": "Exit B",
+    "lat": 1.442935,
+    "lon": 103.829962
+  },
+  {
+    "stn_name": "CANBERRA MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.443256,
+    "lon": 103.830116
+  },
+  {
+    "stn_name": "WOODLANDS MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.436673,
+    "lon": 103.786508
+  },
+  {
+    "stn_name": "WOODLANDS MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.437243,
+    "lon": 103.787108
+  },
+  {
+    "stn_name": "WOODLANDS MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.43754,
+    "lon": 103.788005
+  },
+  {
+    "stn_name": "WOODLANDS MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.436697,
+    "lon": 103.785736
+  },
+  {
+    "stn_name": "WOODLANDS MRT STATION",
+    "exit_code": "Exit 6",
+    "lat": 1.434815,
+    "lon": 103.789089
+  },
+  {
+    "stn_name": "WOODLANDS SOUTH MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.425843,
+    "lon": 103.794365
+  },
+  {
+    "stn_name": "OUTRAM PARK MRT STATION",
+    "exit_code": "Exit 8",
+    "lat": 1.282322,
+    "lon": 103.838117
+  },
+  {
+    "stn_name": "OUTRAM PARK MRT STATION",
+    "exit_code": "Exit 7",
+    "lat": 1.281022,
+    "lon": 103.83864
+  },
+  {
+    "stn_name": "MAXWELL MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.280192,
+    "lon": 103.842916
+  },
+  {
+    "stn_name": "MAXWELL MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.281034,
+    "lon": 103.844164
+  },
+  {
+    "stn_name": "MAXWELL MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.280919,
+    "lon": 103.844895
+  },
+  {
+    "stn_name": "SHENTON WAY MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.277462,
+    "lon": 103.851836
+  },
+  {
+    "stn_name": "SHENTON WAY MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.277144,
+    "lon": 103.851808
+  },
+  {
+    "stn_name": "SHENTON WAY MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.277656,
+    "lon": 103.851034
+  },
+  {
+    "stn_name": "SHENTON WAY MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.277003,
+    "lon": 103.850915
+  },
+  {
+    "stn_name": "SHENTON WAY MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.27763,
+    "lon": 103.850129
+  },
+  {
+    "stn_name": "SHENTON WAY MRT STATION",
+    "exit_code": "Exit 6",
+    "lat": 1.277929,
+    "lon": 103.849893
+  },
+  {
+    "stn_name": "MARINA BAY MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.277353,
+    "lon": 103.85447
+  },
+  {
+    "stn_name": "MARINA BAY MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.274693,
+    "lon": 103.85432
+  },
+  {
+    "stn_name": "MARINA BAY MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.273634,
+    "lon": 103.856489
+  },
+  {
+    "stn_name": "MARINA BAY MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.275416,
+    "lon": 103.855372
+  },
+  {
+    "stn_name": "MARINA BAY MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.276159,
+    "lon": 103.855003
+  },
+  {
+    "stn_name": "GARDENS BY THE BAY MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.278303,
+    "lon": 103.867154
+  },
+  {
+    "stn_name": "GARDENS BY THE BAY MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.278826,
+    "lon": 103.867969
+  },
+  {
+    "stn_name": "GARDENS BY THE BAY MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.280371,
+    "lon": 103.868587
+  },
+  {
+    "stn_name": "MARINA SOUTH MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.273575,
+    "lon": 103.861504
+  },
+  {
+    "stn_name": "MARINA SOUTH MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.27386,
+    "lon": 103.861777
+  },
+  {
+    "stn_name": "MARINA SOUTH MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.273135,
+    "lon": 103.862894
+  },
+  {
+    "stn_name": "MARINA SOUTH MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.275511,
+    "lon": 103.862669
+  },
+  {
+    "stn_name": "ORCHARD BOULEVARD MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.303624,
+    "lon": 103.823638
+  },
+  {
+    "stn_name": "ORCHARD BOULEVARD MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.302463,
+    "lon": 103.823896
+  },
+  {
+    "stn_name": "GREAT WORLD MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.296553,
+    "lon": 103.833406
+  },
+  {
+    "stn_name": "GREAT WORLD MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.293321,
+    "lon": 103.833905
+  },
+  {
+    "stn_name": "GREAT WORLD MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.29287,
+    "lon": 103.832627
+  },
+  {
+    "stn_name": "GREAT WORLD MRT STATION",
+    "exit_code": "Exit 6",
+    "lat": 1.293184,
+    "lon": 103.832841
+  },
+  {
+    "stn_name": "GREAT WORLD MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.29382,
+    "lon": 103.832734
+  },
+  {
+    "stn_name": "GREAT WORLD MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.29603,
+    "lon": 103.833037
+  },
+  {
+    "stn_name": "HAVELOCK MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.288844,
+    "lon": 103.83337
+  },
+  {
+    "stn_name": "NAPIER MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.306936,
+    "lon": 103.819484
+  },
+  {
+    "stn_name": "NAPIER MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.306345,
+    "lon": 103.819507
+  },
+  {
+    "stn_name": "ORCHARD MRT STATION",
+    "exit_code": "Exit 12",
+    "lat": 1.302858,
+    "lon": 103.830663
+  },
+  {
+    "stn_name": "ORCHARD MRT STATION",
+    "exit_code": "Exit 11",
+    "lat": 1.304218,
+    "lon": 103.830497
+  },
+  {
+    "stn_name": "ORCHARD MRT STATION",
+    "exit_code": "Exit 10",
+    "lat": 1.304046,
+    "lon": 103.831127
+  },
+  {
+    "stn_name": "ORCHARD MRT STATION",
+    "exit_code": "Exit 9",
+    "lat": 1.303666,
+    "lon": 103.831507
+  },
+  {
+    "stn_name": "ORCHARD MRT STATION",
+    "exit_code": "Exit 8",
+    "lat": 1.303446,
+    "lon": 103.831786
+  },
+  {
+    "stn_name": "ORCHARD MRT STATION",
+    "exit_code": "Exit 13",
+    "lat": 1.302299,
+    "lon": 103.832125
+  },
+  {
+    "stn_name": "ORCHARD MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.303945,
+    "lon": 103.832024
+  },
+  {
+    "stn_name": "ORCHARD MRT STATION",
+    "exit_code": "Exit 6",
+    "lat": 1.303648,
+    "lon": 103.832321
+  },
+  {
+    "stn_name": "STEVENS MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.320938,
+    "lon": 103.826323
+  },
+  {
+    "stn_name": "STEVENS MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.32152,
+    "lon": 103.825883
+  },
+  {
+    "stn_name": "STEVENS MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.319952,
+    "lon": 103.825728
+  },
+  {
+    "stn_name": "STEVENS MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.318829,
+    "lon": 103.826014
+  },
+  {
+    "stn_name": "STEVENS MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.31947,
+    "lon": 103.824992
+  },
+  {
+    "stn_name": "HAVELOCK MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.286677,
+    "lon": 103.83384
+  },
+  {
+    "stn_name": "HAVELOCK MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.286944,
+    "lon": 103.833495
+  },
+  {
+    "stn_name": "HAVELOCK MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.289561,
+    "lon": 103.833962
+  },
+  {
+    "stn_name": "HAVELOCK MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.290167,
+    "lon": 103.834003
+  },
+  {
+    "stn_name": "CITY HALL MRT STATION",
+    "exit_code": "Exit D",
+    "lat": 1.293455,
+    "lon": 103.851802
+  },
+  {
+    "stn_name": "PAYA LEBAR MRT STATION",
+    "exit_code": "Exit E",
+    "lat": 1.318288,
+    "lon": 103.893234
+  },
+  {
+    "stn_name": "PAYA LEBAR MRT STATION",
+    "exit_code": "Exit F",
+    "lat": 1.316738,
+    "lon": 103.892609
+  },
+  {
+    "stn_name": "KATONG PARK MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.29838,
+    "lon": 103.885069
+  },
+  {
+    "stn_name": "KATONG PARK MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.297539,
+    "lon": 103.887092
+  },
+  {
+    "stn_name": "MARINE PARADE MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.302093,
+    "lon": 103.90591
+  },
+  {
+    "stn_name": "MARINE PARADE MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.302532,
+    "lon": 103.904591
+  },
+  {
+    "stn_name": "MARINE PARADE MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.303594,
+    "lon": 103.906053
+  },
+  {
+    "stn_name": "MARINE PARADE MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.304566,
+    "lon": 103.907627
+  },
+  {
+    "stn_name": "MARINE PARADE MRT STATION",
+    "exit_code": "Exit 6",
+    "lat": 1.304299,
+    "lon": 103.907788
+  },
+  {
+    "stn_name": "MARINE PARADE MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.30558,
+    "lon": 103.909094
+  },
+  {
+    "stn_name": "MARINE TERRACE MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.306895,
+    "lon": 103.91502
+  },
+  {
+    "stn_name": "MARINE TERRACE MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.306399,
+    "lon": 103.915052
+  },
+  {
+    "stn_name": "MARINE TERRACE MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.307438,
+    "lon": 103.917089
+  },
+  {
+    "stn_name": "MARINE TERRACE MRT STATION",
+    "exit_code": "Exit 6",
+    "lat": 1.307063,
+    "lon": 103.916945
+  },
+  {
+    "stn_name": "MARINE TERRACE MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.305789,
+    "lon": 103.913253
+  },
+  {
+    "stn_name": "MARINE TERRACE MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.306579,
+    "lon": 103.913087
+  },
+  {
+    "stn_name": "TANJONG RHU MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.296459,
+    "lon": 103.873478
+  },
+  {
+    "stn_name": "TANJONG RHU MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.2982,
+    "lon": 103.873603
+  },
+  {
+    "stn_name": "TANJONG KATONG MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.299039,
+    "lon": 103.897045
+  },
+  {
+    "stn_name": "TANJONG KATONG MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.299016,
+    "lon": 103.897693
+  },
+  {
+    "stn_name": "SIGLAP MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.30885,
+    "lon": 103.928793
+  },
+  {
+    "stn_name": "SIGLAP MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.309777,
+    "lon": 103.928586
+  },
+  {
+    "stn_name": "SIGLAP MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.310589,
+    "lon": 103.931246
+  },
+  {
+    "stn_name": "SIGLAP MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.310202,
+    "lon": 103.931291
+  },
+  {
+    "stn_name": "BAYSHORE MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.311899,
+    "lon": 103.941262
+  },
+  {
+    "stn_name": "BAYSHORE MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.312184,
+    "lon": 103.940673
+  },
+  {
+    "stn_name": "BAYSHORE MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.313568,
+    "lon": 103.940721
+  },
+  {
+    "stn_name": "BAYSHORE MRT STATION",
+    "exit_code": "Exit 4",
+    "lat": 1.313526,
+    "lon": 103.942676
+  },
+  {
+    "stn_name": "BAYSHORE MRT STATION",
+    "exit_code": "Exit 5",
+    "lat": 1.312897,
+    "lon": 103.942584
+  },
+  {
+    "stn_name": "TANJONG KATONG MRT STATION",
+    "exit_code": "Exit 3",
+    "lat": 1.300229,
+    "lon": 103.897715
+  },
+  {
+    "stn_name": "HUME MRT STATION",
+    "exit_code": "Exit 1",
+    "lat": 1.355063,
+    "lon": 103.768696
+  },
+  {
+    "stn_name": "HUME MRT STATION",
+    "exit_code": "Exit 2",
+    "lat": 1.354829,
+    "lon": 103.768652
+  }
+]

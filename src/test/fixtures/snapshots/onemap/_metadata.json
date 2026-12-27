@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-02-25T07:48:00Z",
+  "url": "https://www.onemap.gov.sg/api/common/elastic/search?searchVal=1+Shenton+Way&returnGeom=Y&getAddrDetails=Y",
+  "http_status": 200,
+  "content_type": "application/json",
+  "notes": "OneMap Singapore geocoding API search for \"1 Shenton Way\". No auth token required for public searches (auth adds higher rate limits). Returns results with LATITUDE/LONGITUDE fields used by the geocoding service. Note: production usage optionally adds Bearer token from ONEMAP_EMAIL/ONEMAP_PASSWORD credentials for higher rate limits (250 req/min)."
+}

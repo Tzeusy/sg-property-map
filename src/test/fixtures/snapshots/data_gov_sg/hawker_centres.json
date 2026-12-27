@@ -1,0 +1,965 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84661927383159,
+          1.2792312094873002
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119091,
+        "LANDXADDRESSPOINT": 29433.14995771,
+        "LANDYADDRESSPOINT": 29089.97730924,
+        "ADDRESSBUILDINGNAME": "MND COMPLEX (ANNEXE B)",
+        "ADDRESSPOSTALCODE": "069111",
+        "ADDRESSSTREETNAME": "MAXWELL ROAD",
+        "DESCRIPTION": "HUP Standard Upgrading",
+        "NAME": "Amoy Street Food Centre (Telok Ayer Food Centre)",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1265968760190.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "7",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "National Development Building, Annex B, Telok Ayer Street, Singapore 069111",
+        "EST_ORIGINAL_COMPLETION_DATE": "1983",
+        "HUP_COMPLETION_DATE": "17/02/2003",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 134,
+        "INC_CRC": "1166A0D172748172",
+        "FMEL_UPD_D": "20250807100106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.80469379769634,
+          1.2974865589089906
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119092,
+        "LANDXADDRESSPOINT": 24814.31527037,
+        "LANDYADDRESSPOINT": 31095.00824627,
+        "ADDRESSBUILDINGNAME": "SKYRESIDENCE @ DAWSON",
+        "ADDRESSPOSTALCODE": "142038",
+        "ADDRESSSTREETNAME": "Margaret Drive",
+        "DESCRIPTION": "New Replacement Centre",
+        "NAME": "Margaret Drive Hawker Centre",
+        "PHOTOURL": null,
+        "ADDRESSBLOCKHOUSENUMBER": "38A",
+        "STATUS": "Existing (replacement)",
+        "AWARDED_DATE": "11/05/2015",
+        "IMPLEMENTATION_DATE": "02/12/2015",
+        "INFO_ON_CO_LOCATORS": "hawker centre/branch office",
+        "ADDRESS_MYENV": null,
+        "EST_ORIGINAL_COMPLETION_DATE": "30/3/2022",
+        "HUP_COMPLETION_DATE": null,
+        "NUMBER_OF_COOKED_FOOD_STALLS": 38,
+        "INC_CRC": "939D0746E9A0AAE2",
+        "FMEL_UPD_D": "20250807100106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90854260132319,
+          1.4145180096913892
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119093,
+        "LANDXADDRESSPOINT": 36371.36760127,
+        "LANDYADDRESSPOINT": 44035.86651297,
+        "ADDRESSBUILDINGNAME": "PUNGGOL COAST MALL",
+        "ADDRESSPOSTALCODE": "829911",
+        "ADDRESSSTREETNAME": "Punggol Way",
+        "DESCRIPTION": "New Centre",
+        "NAME": "Punggol Coast Hawker Centre",
+        "PHOTOURL": null,
+        "ADDRESSBLOCKHOUSENUMBER": "84",
+        "STATUS": "Existing (new)",
+        "AWARDED_DATE": "08/08/2019",
+        "IMPLEMENTATION_DATE": "21/08/2019",
+        "INFO_ON_CO_LOCATORS": "hawker centre/community club/bus interchange/childcare centre/JTC industrial units",
+        "ADDRESS_MYENV": null,
+        "EST_ORIGINAL_COMPLETION_DATE": "21/8/2024",
+        "HUP_COMPLETION_DATE": null,
+        "NUMBER_OF_COOKED_FOOD_STALLS": 40,
+        "INC_CRC": "6C6754A6627194EC",
+        "FMEL_UPD_D": "20250807100106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8084289682175,
+          1.2732499271477487
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119094,
+        "LANDXADDRESSPOINT": 25229.98055708,
+        "LANDYADDRESSPOINT": 28415.04195251,
+        "ADDRESSBUILDINGNAME": "TELOK BLANGAH BEACON",
+        "ADDRESSPOSTALCODE": "103078",
+        "ADDRESSSTREETNAME": "Telok Blangah Drive",
+        "DESCRIPTION": "New Replacement Centre",
+        "NAME": "Telok Blangah Hawker Centre & Market",
+        "PHOTOURL": null,
+        "ADDRESSBLOCKHOUSENUMBER": "78C",
+        "STATUS": "Under Construction",
+        "AWARDED_DATE": "29/04/2022",
+        "IMPLEMENTATION_DATE": "20/05/2022",
+        "INFO_ON_CO_LOCATORS": "hawker centre/market/flats",
+        "ADDRESS_MYENV": null,
+        "EST_ORIGINAL_COMPLETION_DATE": "2027",
+        "HUP_COMPLETION_DATE": null,
+        "NUMBER_OF_COOKED_FOOD_STALLS": 40,
+        "INC_CRC": "4D0564D8E8B5675A",
+        "FMEL_UPD_D": "20250807100106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77633041443977,
+          1.33923656638092
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119095,
+        "LANDXADDRESSPOINT": 21621.86891067,
+        "LANDYADDRESSPOINT": 35735.43508407,
+        "ADDRESSBUILDINGNAME": "BUKIT TIMAH MARKET",
+        "ADDRESSPOSTALCODE": "588215",
+        "ADDRESSSTREETNAME": "Upper Bukit Timah Road",
+        "DESCRIPTION": "New Replacement Centre",
+        "NAME": "Bukit Timah Market",
+        "PHOTOURL": null,
+        "ADDRESSBLOCKHOUSENUMBER": "51",
+        "STATUS": "Under Construction",
+        "AWARDED_DATE": "01/10/2024",
+        "IMPLEMENTATION_DATE": "15/10/2024",
+        "INFO_ON_CO_LOCATORS": "hawker centre/market/community club/indoor sports hall/senior care centre",
+        "ADDRESS_MYENV": "51, Upper Bukit Timah Road, Singapore 588215",
+        "EST_ORIGINAL_COMPLETION_DATE": "2029",
+        "HUP_COMPLETION_DATE": null,
+        "NUMBER_OF_COOKED_FOOD_STALLS": 82,
+        "INC_CRC": "AF868AA387991B66",
+        "FMEL_UPD_D": "20250807100106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.77521471399332,
+          1.3407879159379656
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119096,
+        "LANDXADDRESSPOINT": 35883.10858126,
+        "LANDYADDRESSPOINT": 21533.66534254,
+        "ADDRESSBUILDINGNAME": null,
+        "ADDRESSPOSTALCODE": "599213",
+        "ADDRESSSTREETNAME": "JALAN SEH CHUAN",
+        "DESCRIPTION": "Interim Centre",
+        "NAME": "Bukit Timah Interim Hawker Centre and Market",
+        "PHOTOURL": null,
+        "ADDRESSBLOCKHOUSENUMBER": "2A",
+        "STATUS": "Interim Centre",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": null,
+        "EST_ORIGINAL_COMPLETION_DATE": "1/10/2024",
+        "HUP_COMPLETION_DATE": null,
+        "NUMBER_OF_COOKED_FOOD_STALLS": 78,
+        "INC_CRC": "37DE6597552D28E4",
+        "FMEL_UPD_D": "20250807100106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.9377763570609,
+          1.3668484230579017
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119097,
+        "LANDXADDRESSPOINT": 39624.90661716,
+        "LANDYADDRESSPOINT": 38764.92237267,
+        "ADDRESSBUILDINGNAME": "Parktown",
+        "ADDRESSPOSTALCODE": "529385",
+        "ADDRESSSTREETNAME": "TAMPINES STREET 62",
+        "DESCRIPTION": "New Centre",
+        "NAME": "Tampines North Hawker Centre",
+        "PHOTOURL": null,
+        "ADDRESSBLOCKHOUSENUMBER": "27",
+        "STATUS": "Under Construction",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": "27/08/2024",
+        "INFO_ON_CO_LOCATORS": "hawker centre/community club/bus interchange/private residential and commercial units",
+        "ADDRESS_MYENV": null,
+        "EST_ORIGINAL_COMPLETION_DATE": "2030",
+        "HUP_COMPLETION_DATE": null,
+        "NUMBER_OF_COOKED_FOOD_STALLS": 40,
+        "INC_CRC": "6CAF40EF5E9B7FB7",
+        "FMEL_UPD_D": "20250807100106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.79803174152435,
+          1.299651001320326
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119098,
+        "LANDXADDRESSPOINT": 24072.89074837,
+        "LANDYADDRESSPOINT": 31334.3504509,
+        "ADDRESSBUILDINGNAME": "Tanglin Halt Courtyard",
+        "ADDRESSPOSTALCODE": "141017",
+        "ADDRESSSTREETNAME": "Tanglin Halt Road",
+        "DESCRIPTION": "New Replacement Centre",
+        "NAME": "Tanglin Halt Hawker Centre & Market",
+        "PHOTOURL": null,
+        "ADDRESSBLOCKHOUSENUMBER": "17A",
+        "STATUS": "Under Construction",
+        "AWARDED_DATE": "30/08/2024",
+        "IMPLEMENTATION_DATE": "20/09/2024",
+        "INFO_ON_CO_LOCATORS": "hawker centre/flats",
+        "ADDRESS_MYENV": null,
+        "EST_ORIGINAL_COMPLETION_DATE": "2029",
+        "HUP_COMPLETION_DATE": null,
+        "NUMBER_OF_COOKED_FOOD_STALLS": 0,
+        "INC_CRC": "6BC0F4F0D3A4D5C1",
+        "FMEL_UPD_D": "20250807100106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85499618356134,
+          1.323064938171913
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119099,
+        "LANDXADDRESSPOINT": 30412.5008994,
+        "LANDYADDRESSPOINT": 33923.32628219,
+        "ADDRESSBUILDINGNAME": "WHAMPOA DRIVE MAKAN PLACE",
+        "ADDRESSPOSTALCODE": "320090",
+        "ADDRESSSTREETNAME": "Whampoa Drive",
+        "DESCRIPTION": "HUP Standard Upgrading",
+        "NAME": "Whampoa Drive Blk 90 (Whampoa Drive Makan Place/Whampoa Food Centre)",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1262154207158.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "90",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 90, Whampoa Drive, Singapore 320090",
+        "EST_ORIGINAL_COMPLETION_DATE": "26/8/1976",
+        "HUP_COMPLETION_DATE": "25/10/2007",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 80,
+        "INC_CRC": "7038893DAD96F8E1",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.79141090894716,
+          1.2759179745717486
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119100,
+        "LANDXADDRESSPOINT": 23336.00796759,
+        "LANDYADDRESSPOINT": 28710.08548007,
+        "ADDRESSBUILDINGNAME": "PASIR PANJANG FOOD CENTRE",
+        "ADDRESSPOSTALCODE": "118543",
+        "ADDRESSSTREETNAME": "Pasir Panjang Road",
+        "DESCRIPTION": "HUP Standard Upgrading",
+        "NAME": "Pasir Panjang Food Centre",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1262155813373.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "121",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "121, Pasir Panjang Road, Singapore 118543",
+        "EST_ORIGINAL_COMPLETION_DATE": "1978",
+        "HUP_COMPLETION_DATE": "20/05/2002",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 45,
+        "INC_CRC": "55A1F6785365972F",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8431616772891,
+          1.276613670144106
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119101,
+        "LANDXADDRESSPOINT": 29095.45853841,
+        "LANDYADDRESSPOINT": 28786.97596554,
+        "ADDRESSBUILDINGNAME": "TANJONG PAGAR PLAZA",
+        "ADDRESSPOSTALCODE": "081006",
+        "ADDRESSSTREETNAME": "Tanjong Pagar Plaza",
+        "DESCRIPTION": "HUP Standard Upgrading",
+        "NAME": "Tanjong Pagar Plaza Blk 6 (Blk 6 Tanjong Pagar Plaza Market and Food Centre)",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/blk-6-tanjong-pagar-plaza.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "6",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 6, Tanjong Pagar Plaza, Singapore 081006",
+        "EST_ORIGINAL_COMPLETION_DATE": "18/4/1977",
+        "HUP_COMPLETION_DATE": "27/12/2013",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 52,
+        "INC_CRC": "ADDEDD133E1F968B",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.69724185257508,
+          1.3412641038830853
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119102,
+        "LANDXADDRESSPOINT": 12856.11635706,
+        "LANDYADDRESSPOINT": 35936.10730619,
+        "ADDRESSBUILDINGNAME": "JURONG WEST HAWKER CENTRE",
+        "ADDRESSPOSTALCODE": "648202",
+        "ADDRESSSTREETNAME": "Jurong West Street 61",
+        "DESCRIPTION": "New Centre",
+        "NAME": "Jurong West Hawker Centre",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/jurong-west-hawker-centre.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "50",
+        "STATUS": "Existing (new)",
+        "AWARDED_DATE": "23/09/2015",
+        "IMPLEMENTATION_DATE": "15/10/2015",
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 50, Jurong West St 61, Singapore 648202",
+        "EST_ORIGINAL_COMPLETION_DATE": "28/7/2017",
+        "HUP_COMPLETION_DATE": null,
+        "NUMBER_OF_COOKED_FOOD_STALLS": 39,
+        "INC_CRC": "8AC6AC7034FD5DC8",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88580870625425,
+          1.3082518466799975
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119103,
+        "LANDXADDRESSPOINT": 33841.66208167,
+        "LANDYADDRESSPOINT": 32285.42134951,
+        "ADDRESSBUILDINGNAME": "51 OLD AIRPORT ROAD FOOD CENTRE AND SHOPPING MALL",
+        "ADDRESSPOSTALCODE": "390051",
+        "ADDRESSSTREETNAME": "Old Airport Road",
+        "DESCRIPTION": "HUP Standard Upgrading",
+        "NAME": "Old Airport Road Blk 51 (51 Old Airport Road Food Centre and Shopping Mall)",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1262153198645.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "51",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 51, Old Airport Road, Singapore 390051",
+        "EST_ORIGINAL_COMPLETION_DATE": "17/2/1973",
+        "HUP_COMPLETION_DATE": "12/06/2007",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 168,
+        "INC_CRC": "E436B48DB84F32A2",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.81831119566189,
+          1.2873075147506794
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119104,
+        "LANDXADDRESSPOINT": 26329.80446052,
+        "LANDYADDRESSPOINT": 29969.44892915,
+        "ADDRESSBUILDINGNAME": "REDHILL FOOD CENTRE",
+        "ADDRESSPOSTALCODE": "150085",
+        "ADDRESSSTREETNAME": "Redhill Lane",
+        "DESCRIPTION": "HUP Reconfiguration",
+        "NAME": "Redhill Lane Blk 85 (Redhill Food Centre)",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1262153717849.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "85",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 85, Redhill Lane, Singapore 150085",
+        "EST_ORIGINAL_COMPLETION_DATE": "4/4/1972",
+        "HUP_COMPLETION_DATE": "17/06/2005",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 96,
+        "INC_CRC": "DB85A755C30426D2",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.81835209769348,
+          1.2878431730128634
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119105,
+        "LANDXADDRESSPOINT": 26334.35685607,
+        "LANDYADDRESSPOINT": 30028.6791963,
+        "ADDRESSBUILDINGNAME": "REDHILL MARKET",
+        "ADDRESSPOSTALCODE": "150079",
+        "ADDRESSSTREETNAME": "Redhill Lane",
+        "DESCRIPTION": "HUP Reconfiguration",
+        "NAME": "Redhill Lane Blk 79 (Redhill Market)",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1262153664347.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "79",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 79, Redhill Lane, Singapore 150079",
+        "EST_ORIGINAL_COMPLETION_DATE": "1/1/1969",
+        "HUP_COMPLETION_DATE": "28/06/2005",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 0,
+        "INC_CRC": "279C715AF7D21D96",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90516945745766,
+          1.4087476457286714
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119106,
+        "LANDXADDRESSPOINT": 35996.00401381,
+        "LANDYADDRESSPOINT": 43397.79641023,
+        "ADDRESSBUILDINGNAME": "ONE PUNGGOL",
+        "ADDRESSPOSTALCODE": "828629",
+        "ADDRESSSTREETNAME": "Punggol Drive",
+        "DESCRIPTION": "New Centre",
+        "NAME": "One Punggol Hawker Centre",
+        "PHOTOURL": null,
+        "ADDRESSBLOCKHOUSENUMBER": "1",
+        "STATUS": "Existing (new)",
+        "AWARDED_DATE": "08/08/2018",
+        "IMPLEMENTATION_DATE": "29/08/2018",
+        "INFO_ON_CO_LOCATORS": "hawker centre/Regional Library/Senior Care Centre/Branch Office/Child Development Centre/Blood Collection Centre/Kidney Dialysis Centre/Childcare Centre",
+        "ADDRESS_MYENV": null,
+        "EST_ORIGINAL_COMPLETION_DATE": "29/4/2022",
+        "HUP_COMPLETION_DATE": null,
+        "NUMBER_OF_COOKED_FOOD_STALLS": 34,
+        "INC_CRC": "618B2F8F2FDF8376",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.95547759902762,
+          1.320350159875293
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119090,
+        "LANDXADDRESSPOINT": 41595.43450447,
+        "LANDYADDRESSPOINT": 33623.13262694,
+        "ADDRESSBUILDINGNAME": "BEDOK FOOD CENTRE",
+        "ADDRESSPOSTALCODE": "469572",
+        "ADDRESSSTREETNAME": "Bedok Road",
+        "DESCRIPTION": "HUP Rebuilding",
+        "NAME": "Bedok Food Centre",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1265176030572.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "1",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "1, Bedok Road, Singapore 469572",
+        "EST_ORIGINAL_COMPLETION_DATE": "1971",
+        "HUP_COMPLETION_DATE": "06/02/2005",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 32,
+        "INC_CRC": "C103CAE4E1592F3B",
+        "FMEL_UPD_D": "20250807100106"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8227636322519,
+          1.4482633636853246
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119107,
+        "LANDXADDRESSPOINT": 26825.4015597,
+        "LANDYADDRESSPOINT": 47767.12514614,
+        "ADDRESSBUILDINGNAME": "BUKIT CANBERRA",
+        "ADDRESSPOSTALCODE": "756973",
+        "ADDRESSSTREETNAME": "Canberra Link",
+        "DESCRIPTION": "New Centre",
+        "NAME": "Bukit Canberra Hawker Centre",
+        "PHOTOURL": null,
+        "ADDRESSBLOCKHOUSENUMBER": "21",
+        "STATUS": "Existing (new)",
+        "AWARDED_DATE": "01/05/2018",
+        "IMPLEMENTATION_DATE": "17/05/2018",
+        "INFO_ON_CO_LOCATORS": "hawker centre/Town Sports and Recreational Centre/Primary Care Centre & Senior Care Centre",
+        "ADDRESS_MYENV": null,
+        "EST_ORIGINAL_COMPLETION_DATE": "27/9/2022",
+        "HUP_COMPLETION_DATE": null,
+        "NUMBER_OF_COOKED_FOOD_STALLS": 44,
+        "INC_CRC": "824B5B1579707F78",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84582428335005,
+          1.2852950787883
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119124,
+        "LANDXADDRESSPOINT": 29391.78070667,
+        "LANDYADDRESSPOINT": 29746.92264769,
+        "ADDRESSBUILDINGNAME": "HONG LIM COMPLEX",
+        "ADDRESSPOSTALCODE": "051531",
+        "ADDRESSSTREETNAME": "Upper Cross Street",
+        "DESCRIPTION": "HUP Reconfiguration",
+        "NAME": "Upper Cross Street Blk 531A (Hong Lim Food Centre and Market)",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1267878882405.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "531A",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 531A, Upper Cross Street, Singapore 051531",
+        "EST_ORIGINAL_COMPLETION_DATE": "28/1/1978",
+        "HUP_COMPLETION_DATE": "09/03/2011",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 103,
+        "INC_CRC": "31D020670D33DCF0",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.90634383419179,
+          1.3022965558595991
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119125,
+        "LANDXADDRESSPOINT": 36127.05067191,
+        "LANDYADDRESSPOINT": 31626.97247923,
+        "ADDRESSBUILDINGNAME": "MARINE PARADE PROMENADE",
+        "ADDRESSPOSTALCODE": "440084",
+        "ADDRESSSTREETNAME": "Marine Parade Central",
+        "DESCRIPTION": "Opted out of HUP",
+        "NAME": "Marine Parade Central Blk 84 (84 Marine Parade Central Market and Food Centre)",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1267875360164.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "84",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 84, Marine Parade Central, Singapore 440084",
+        "EST_ORIGINAL_COMPLETION_DATE": "23/8/1976",
+        "HUP_COMPLETION_DATE": null,
+        "NUMBER_OF_COOKED_FOOD_STALLS": 55,
+        "INC_CRC": "CAD9953C3F96445A",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.7770061037781,
+          1.4434162431254685
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119126,
+        "LANDXADDRESSPOINT": 21733.29879772,
+        "LANDYADDRESSPOINT": 47231.22967719,
+        "ADDRESSBUILDINGNAME": "MARSILING LANE MARKET & COOKED FOOD CENTRE",
+        "ADDRESSPOSTALCODE": "730020",
+        "ADDRESSSTREETNAME": "Marsiling Lane",
+        "DESCRIPTION": "HUP Standard Upgrading",
+        "NAME": "Marsiling Lane Blk 20/21",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1262152527264.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "20",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 20/21, Marsiling Lane, Singapore 730020/730021",
+        "EST_ORIGINAL_COMPLETION_DATE": "15/9/1975",
+        "HUP_COMPLETION_DATE": "02/03/2009",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 52,
+        "INC_CRC": "021B75E01E8600C5",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.85406019787618,
+          1.323428186962711
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119127,
+        "LANDXADDRESSPOINT": 30308.33469282,
+        "LANDYADDRESSPOINT": 33963.49162417,
+        "ADDRESSBUILDINGNAME": "WHAMPOA DRIVE MAKAN PLACE",
+        "ADDRESSPOSTALCODE": "320091",
+        "ADDRESSSTREETNAME": "Whampoa Drive",
+        "DESCRIPTION": "HUP Standard Upgrading",
+        "NAME": "Whampoa Drive Blk 91/92 (Whampoa Drive Makan Place/Whampoa Market)",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1262154257763.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "91",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 91/92, Whampoa Drive, Singapore 320091/320092",
+        "EST_ORIGINAL_COMPLETION_DATE": "3/1/1973",
+        "HUP_COMPLETION_DATE": "25/10/2007",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 52,
+        "INC_CRC": "2F4E1C95D78E0885",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.94112527731751,
+          1.3242008730218346
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119128,
+        "LANDXADDRESSPOINT": 39997.81032558,
+        "LANDYADDRESSPOINT": 34049.1824351,
+        "ADDRESSBUILDINGNAME": "MARKET & HAWKER CENTRE (BLK 58 NEW UPPER CHANGI ROAD)",
+        "ADDRESSPOSTALCODE": "461058",
+        "ADDRESSSTREETNAME": "New Upper Changi Road",
+        "DESCRIPTION": "HUP Standard Upgrading",
+        "NAME": "New Upper Changi Road Blk 58",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1262153263293.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "58",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 58, New Upper Changi Road, Singapore 461058",
+        "EST_ORIGINAL_COMPLETION_DATE": "27/2/1978",
+        "HUP_COMPLETION_DATE": "16/09/2008",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 48,
+        "INC_CRC": "2814DABD52507565",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.84474752510276,
+          1.4249878627577708
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119129,
+        "LANDXADDRESSPOINT": 29271.87369569,
+        "LANDYADDRESSPOINT": 45193.43761289,
+        "ADDRESSBUILDINGNAME": "YISHUN PARK HAWKER CENTRE",
+        "ADDRESSPOSTALCODE": "768867",
+        "ADDRESSSTREETNAME": "Yishun Avenue 11",
+        "DESCRIPTION": "New Centre",
+        "NAME": "Yishun Park Hawker Centre",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/yishun-hawker-centre.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "51",
+        "STATUS": "Existing (new)",
+        "AWARDED_DATE": "23/10/2015",
+        "IMPLEMENTATION_DATE": "25/11/2015",
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 51, Yishun Avenue 11, Singapore 768867",
+        "EST_ORIGINAL_COMPLETION_DATE": "3/7/2017",
+        "HUP_COMPLETION_DATE": null,
+        "NUMBER_OF_COOKED_FOOD_STALLS": 45,
+        "INC_CRC": "BDA5598A8F865DCE",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8311890232012,
+          1.2923422109888436
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119130,
+        "LANDXADDRESSPOINT": 27762.99884696,
+        "LANDYADDRESSPOINT": 30526.15484762,
+        "ADDRESSBUILDINGNAME": "ZION RIVERSIDE FOOD CENTRE",
+        "ADDRESSPOSTALCODE": "247792",
+        "ADDRESSSTREETNAME": "Zion Road",
+        "DESCRIPTION": "HUP Standard Upgrading",
+        "NAME": "Zion Riverside Food Centre",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1267879560483.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "70",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "70, Zion Road, Singapore 247792",
+        "EST_ORIGINAL_COMPLETION_DATE": "1976",
+        "HUP_COMPLETION_DATE": "05/03/2003",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 32,
+        "INC_CRC": "83E8F60A7EF7A206",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.88710266901265,
+          1.3278341461996204
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119131,
+        "LANDXADDRESSPOINT": 33985.62142484,
+        "LANDYADDRESSPOINT": 34450.73539548,
+        "ADDRESSBUILDINGNAME": "CIRCUIT ROAD MARKET AND FOOD CENTRE",
+        "ADDRESSPOSTALCODE": "370080",
+        "ADDRESSSTREETNAME": "Circuit Road",
+        "DESCRIPTION": "HUP Reconfiguration",
+        "NAME": "Circuit Road Blk 80 (80 Circuit Road Market and Food Centre)",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1262153912521.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "80",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 80, Circuit Road, Singapore 370080",
+        "EST_ORIGINAL_COMPLETION_DATE": "1/9/1967",
+        "HUP_COMPLETION_DATE": "22/02/2003",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 16,
+        "INC_CRC": "AB5C1E1A448F2835",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.8854388424852,
+          1.3235797144355712
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119132,
+        "LANDXADDRESSPOINT": 33800.46429877,
+        "LANDYADDRESSPOINT": 33980.2979524,
+        "ADDRESSBUILDINGNAME": "MARKET & HAWKER CENTRE (BLK 89 CIRCUIT ROAD)",
+        "ADDRESSPOSTALCODE": "370089",
+        "ADDRESSSTREETNAME": "Circuit Road",
+        "DESCRIPTION": "HUP Standard Upgrading",
+        "NAME": "Circuit Road Blk 89",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1262154127554.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "89",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 89, Circuit Road, Singapore 370089",
+        "EST_ORIGINAL_COMPLETION_DATE": "1/9/1967",
+        "HUP_COMPLETION_DATE": "08/04/2009",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 40,
+        "INC_CRC": "613090DEE51F36E8",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.81865152419587,
+          1.2773681323059345
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119133,
+        "LANDXADDRESSPOINT": 26367.6739154,
+        "LANDYADDRESSPOINT": 28870.40309451,
+        "ADDRESSBUILDINGNAME": "MARKET & HAWKER CENTRE (BLK 11 TELOK BLANGAH CRESCENT)",
+        "ADDRESSPOSTALCODE": "090011",
+        "ADDRESSSTREETNAME": "Telok Blangah Crescent",
+        "DESCRIPTION": "HUP Standard Upgrading",
+        "NAME": "Telok Blangah Crescent Blk 11 (11 Telok Blangah Crescent Market and Food Centre)",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1267876741836.gif",
+        "ADDRESSBLOCKHOUSENUMBER": "11",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 11, Telok Blangah Crescent, Singapore 090011",
+        "EST_ORIGINAL_COMPLETION_DATE": "19/10/1974",
+        "HUP_COMPLETION_DATE": "15/01/2010",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 56,
+        "INC_CRC": "02A637E3D6AEBF49",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.844747227493,
+          1.2803314273259558
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119134,
+        "LANDXADDRESSPOINT": 29271.91579845,
+        "LANDYADDRESSPOINT": 29198.06709401,
+        "ADDRESSBUILDINGNAME": "MAXWELL FOOD CENTRE",
+        "ADDRESSPOSTALCODE": "069184",
+        "ADDRESSSTREETNAME": "Kadayanallur Street",
+        "DESCRIPTION": "Upgraded prior to HUP",
+        "NAME": "Maxwell Food Centre (Kim Hua Market)",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1262155734465.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "1",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "1, Kadayanallur Street, Singapore 069184",
+        "EST_ORIGINAL_COMPLETION_DATE": "1935",
+        "HUP_COMPLETION_DATE": null,
+        "NUMBER_OF_COOKED_FOOD_STALLS": 103,
+        "INC_CRC": "53F6851F17ED3342",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          103.83993416821488,
+          1.2882310148481062
+        ]
+      },
+      "properties": {
+        "OBJECTID": 119135,
+        "LANDXADDRESSPOINT": 28736.25908337,
+        "LANDYADDRESSPOINT": 30071.56084768,
+        "ADDRESSBUILDINGNAME": "HAWKER CENTRE (BLK 1 JALAN KUKOH)",
+        "ADDRESSPOSTALCODE": "161001",
+        "ADDRESSSTREETNAME": "Jalan Kukoh",
+        "DESCRIPTION": "HUP Standard Upgrading",
+        "NAME": "Jalan Kukoh Blk 1 (Kukoh 21 Food Centre)",
+        "PHOTOURL": "http://www.nea.gov.sg/images/default-source/Hawker-Centres-Division/resize_1267874440744.jpg",
+        "ADDRESSBLOCKHOUSENUMBER": "1",
+        "STATUS": "Existing",
+        "AWARDED_DATE": null,
+        "IMPLEMENTATION_DATE": null,
+        "INFO_ON_CO_LOCATORS": null,
+        "ADDRESS_MYENV": "Blk 1, Jalan Kukoh, Singapore 161001",
+        "EST_ORIGINAL_COMPLETION_DATE": "21/1/1969",
+        "HUP_COMPLETION_DATE": "04/10/2010",
+        "NUMBER_OF_COOKED_FOOD_STALLS": 21,
+        "INC_CRC": "A0377018CD4143D3",
+        "FMEL_UPD_D": "20241211100036"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "groups": [
+    { "id": "transport", "label": "Public Transport and Roads" },
+    { "id": "amenities", "label": "Amenities" },
+    { "id": "education", "label": "Education" },
+    { "id": "health", "label": "Health and Safety" },
+    { "id": "recreation", "label": "Recreation" },
+    { "id": "residential", "label": "Residential" },
+    { "id": "market", "label": "Market Data" },
+    { "id": "map", "label": "Map Background" }
+  ],
+  "datasets": [
+    {
+      "id": "hdb_resale",
+      "group": "market",
+      "label": "HDB resale transactions",
+      "rows": 3,
+      "pages": []
+    },
+    {
+      "id": "ura_sale",
+      "group": "market",
+      "label": "Private residential sales",
+      "rows": 3,
+      "pages": []
+    }
+  ]
+}

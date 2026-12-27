@@ -1,0 +1,22 @@
+[
+  {
+    "external_id": "sports-facility:bishan-sports-hall|579827",
+    "name": "Bishan Sports Hall",
+    "lat": 1.3513,
+    "lon": 103.8489,
+    "sports_subtype": "badminton_court",
+    "SportsFacility": "Badminton Hall",
+    "VenueName": "Bishan Sports Hall",
+    "PostalCode": "579827"
+  },
+  {
+    "external_id": "sports-facility:jurong-east-swimming-complex|609731",
+    "name": "Jurong East Swimming Complex",
+    "lat": 1.3453,
+    "lon": 103.7292,
+    "sports_subtype": "swimming_pool",
+    "SportsFacility": "Swimming Pool",
+    "VenueName": "Jurong East Swimming Complex",
+    "PostalCode": "609731"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "name": "property-map-local-staging-smoke",
+  "source": "web/fixtures/city",
+  "buildings": "web/fixtures/city/buildings.geojson",
+  "as_of": "2026-07-21",
+  "expectations": {
+    "manifest_schema": 1,
+    "required_products": [
+      "catalog",
+      "home_flat_types",
+      "home_footprints",
+      "home_index",
+      "home_signals",
+      "home_transactions",
+      "home_trends",
+      "transit"
+    ],
+    "min_homes": 40,
+    "min_catalog_datasets": 5
+  },
+  "steps": [
+    {
+      "name": "site-index",
+      "path": "/",
+      "expect_status": 200,
+      "expect_content_contains": "<html"
+    },
+    {
+      "name": "homes-manifest",
+      "path": "/homes/manifest.json",
+      "expect_status": 200,
+      "assert": "manifest"
+    },
+    {
+      "name": "home-index",
+      "path": "/homes/{revision}/home-index.json.gz",
+      "expect_status": 200,
+      "assert": "home_index"
+    },
+    {
+      "name": "catalog",
+      "path": "/homes/{revision}/catalog.json.gz",
+      "expect_status": 200,
+      "assert": "catalog"
+    },
+    {
+      "name": "transaction-shard-0",
+      "path": "/homes/{revision}/tx/0.json.gz",
+      "expect_status": 200,
+      "assert": "tx_shard"
+    },
+    {
+      "name": "missing-artifact-404",
+      "path": "/homes/does-not-exist.json",
+      "expect_status": 404
+    },
+    {
+      "name": "traversal-blocked",
+      "path": "/homes/../../etc/passwd",
+      "expect_status_in": [403, 404]
+    }
+  ]
+}

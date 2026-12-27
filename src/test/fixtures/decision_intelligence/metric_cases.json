@@ -1,0 +1,83 @@
+{
+  "fixture_policy": {
+    "synthetic_inputs": true,
+    "contains_source_bytes": false,
+    "uses_normalized_contract_rules": true,
+    "purpose": "Pin formula and suppression boundaries without reproducing source examples or source-page bytes."
+  },
+  "market_regime": {
+    "adjacent_quarter_change": {
+      "previous_value": "100.0",
+      "current_value": "105.0",
+      "expected_percent": "5.0",
+      "expected_direction": "rising"
+    },
+    "non_adjacent_period": {
+      "previous_quarter": "2025-Q2",
+      "current_quarter": "2026-Q1",
+      "expected_state": "unavailable",
+      "reason": "non_adjacent_period"
+    }
+  },
+  "purchase_cost": {
+    "bsd_progressive": {
+      "dutiable_value": "270000.75",
+      "bands": [
+        {"lower_bound": "0", "upper_bound": "180000", "rate": "0.01"},
+        {"lower_bound": "180000", "upper_bound": "360000", "rate": "0.02"}
+      ],
+      "rounding": "floor_to_whole_dollar_then_minimum_one",
+      "expected_duty": "3600"
+    },
+    "bsd_minimum": {
+      "dutiable_value": "50.00",
+      "bands": [{"lower_bound": "0", "upper_bound": "180000", "rate": "0.01"}],
+      "rounding": "floor_to_whole_dollar_then_minimum_one",
+      "expected_duty": "1"
+    },
+    "absd_simple_profile": {
+      "dutiable_value": "1500000.00",
+      "rate": "0.20",
+      "rounding": "floor_to_whole_dollar_then_minimum_one",
+      "expected_duty": "300000"
+    },
+    "absd_not_applicable": {
+      "dutiable_value": "900000.00",
+      "matrix_entry": "not_applicable",
+      "expected_state": "not_applicable",
+      "expected_duty": "0"
+    }
+  },
+  "financing": {
+    "zero_rate": {
+      "principal": "120000.00",
+      "annual_interest_rate": "0",
+      "tenure_months": 120,
+      "expected_monthly_payment": "1000.00"
+    },
+    "invalid_down_payment": {
+      "purchase_price": "800000.00",
+      "down_payment": "900000.00",
+      "expected_state": "unavailable",
+      "reason": "down_payment_exceeds_purchase_price"
+    }
+  },
+  "commute": {
+    "two_boardings": {
+      "walk_distance_m": 800,
+      "walk_speed_m_per_min": 80,
+      "in_vehicle_distance_km": 6,
+      "mode_speed_km_per_min": 0.5,
+      "transfer_count": 1,
+      "transfer_penalty_min": 8,
+      "boarding_wait_proxy_min": [5, 4],
+      "expected_path_minutes": "39.0"
+    },
+    "missing_frequency": {
+      "topology_connected": true,
+      "boarding_wait_proxy_min": null,
+      "expected_confidence": "topology_only",
+      "expected_missing_contributor": "boarding_wait_proxy"
+    }
+  }
+}

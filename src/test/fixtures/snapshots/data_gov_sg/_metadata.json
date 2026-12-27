@@ -1,0 +1,8 @@
+{
+  "captured_at": "2026-02-25T07:46:45Z",
+  "url": "https://api-open.data.gov.sg/v1/public/api/datasets/d_4a086da0a5553be1d89383cd90d07ecd/initiate-download",
+  "http_status": 201,
+  "content_type": "application/json",
+  "dataset_id": "d_4a086da0a5553be1d89383cd90d07ecd",
+  "notes": "data.gov.sg API response: Hawker Centres GeoJSON dataset (d_4a086da0a5553be1d89383cd90d07ecd). This is the primary data.gov.sg dataset used by the geodata pipeline. Downloaded via initiate-download/poll-download flow. GeoJSON format with Point geometry and coordinate fields. Train station data in production comes from LTA DataMall; this fixture demonstrates the data.gov.sg API response format."
+}

@@ -1,0 +1,47 @@
+# amenity_sources.yaml — Active amenity source selection and scorecard linkage.
+#
+# This config is the operational mapping used by implementation tasks.
+# It must remain consistent with the referenced scorecard artifact.
+
+scorecard:
+  id: "2026-q1-sg-core-amenities"
+  path: "docs/geodata/source-research/scorecards/2026-q1-sg-core-amenities.yaml"
+
+review:
+  cadence: "quarterly"
+  owner_role: "geo-data-platform"
+  reviewer_roles:
+    - "backend-platform"
+    - "product-research"
+  unscheduled_review_triggers:
+    - "Primary source freshness SLO breached in two consecutive refresh windows."
+    - "Source licensing or usage terms change."
+    - "Coverage for Singapore target areas drops below 95%."
+    - "Official deprecation or schema-breaking change notice."
+    - "A newly discovered free source materially improves quality or reliability."
+
+paid_source_policy:
+  free_first_required: true
+  require_free_option_insufficiency_rationale: true
+
+families:
+  train_stations:
+    primary_source: "lta_datamall_train_stations"
+    fallback_source: "onemap_themes_train_stations"
+    decision_ref: "train_stations"
+  bus_stops:
+    primary_source: "lta_datamall_bus_stops"
+    fallback_source: "onemap_themes_bus_stops"
+    decision_ref: "bus_stops"
+  hawker_centres:
+    primary_source: "data_gov_sg_hawker_centres"
+    fallback_source: "onemap_themes_hawker_centres"
+    decision_ref: "hawker_centres"
+  shopping_malls:
+    primary_source: "onemap_themes_shopping_malls"
+    fallback_source: "osm_overpass_shopping_malls"
+    decision_ref: "shopping_malls"
+  supermarkets:
+    primary_source: "data_gov_sg_supermarkets"
+    fallback_source: "onemap_themes_supermarkets"
+    decision_ref: "supermarkets"

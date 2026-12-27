@@ -1,0 +1,100 @@
+{
+  "label": "supermarket",
+  "sample": {
+    "elements": [
+      {
+        "id": 369123892,
+        "lat": 1.3856119,
+        "lon": 103.9025772,
+        "tags": {
+          "brand": "NTUC Fairprice",
+          "name": "NTUC Fairprice",
+          "operator": "NTUC FairPrice",
+          "shop": "supermarket"
+        },
+        "type": "node"
+      },
+      {
+        "id": 369127276,
+        "lat": 1.3794345,
+        "lon": 103.88795,
+        "tags": {
+          "name": "Giant",
+          "shop": "supermarket"
+        },
+        "type": "node"
+      },
+      {
+        "id": 369128055,
+        "lat": 1.3725281,
+        "lon": 103.8939238,
+        "tags": {
+          "brand": "NTUC Fairprice",
+          "name": "NTUC FairPrice",
+          "shop": "supermarket"
+        },
+        "type": "node"
+      },
+      {
+        "id": 369128171,
+        "lat": 1.3824983,
+        "lon": 103.893624,
+        "tags": {
+          "brand": "NTUC Fairprice",
+          "name": "NTUC Fairprice",
+          "operator": "NTUC",
+          "shop": "supermarket"
+        },
+        "type": "node"
+      },
+      {
+        "id": 369130468,
+        "lat": 1.3923199,
+        "lon": 103.904213,
+        "tags": {
+          "brand": "NTUC Fairprice",
+          "name": "NTUC FairPrice",
+          "shop": "supermarket",
+          "website": "https://www.fairprice.com.sg/"
+        },
+        "type": "node"
+      }
+    ]
+  },
+  "schema": {
+    "element_type_counts": {
+      "node": 5
+    },
+    "format": "overpass_json",
+    "row_count": 600,
+    "sample_tag_keys": [
+      "addr:city",
+      "addr:housenumber",
+      "addr:postcode",
+      "addr:street",
+      "addr:unit",
+      "branch",
+      "brand",
+      "brand:wikidata",
+      "brand:wikipedia",
+      "level",
+      "name",
+      "name:en",
+      "name:zh",
+      "note",
+      "opening_hours",
+      "operator",
+      "phone",
+      "shop",
+      "website",
+      "wheelchair"
+    ],
+    "top_level_keys": [
+      "elements",
+      "generator",
+      "osm3s",
+      "version"
+    ]
+  },
+  "source": "osm_overpass"
+}

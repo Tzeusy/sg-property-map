@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "tools": [
+    {
+      "name": "python3",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "3.12.0",
+      "expected_prefix": "Python "
+    },
+    {
+      "name": "uv",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "0.5.0",
+      "expected_prefix": "uv "
+    },
+    {
+      "name": "node",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "22.0.0",
+      "expected_prefix": "v"
+    },
+    {
+      "name": "npm",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "10.0.0",
+      "expected_prefix": ""
+    },
+    {
+      "name": "git",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "2.40.0",
+      "expected_prefix": "git version "
+    },
+    {
+      "name": "bwrap",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "0.8.0",
+      "expected_prefix": "bubblewrap "
+    },
+    {
+      "name": "bash",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "4.0",
+      "expected_prefix": "GNU bash"
+    },
+    {
+      "name": "cat",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "0.0.1",
+      "expected_prefix": ""
+    },
+    {
+      "name": "cp",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "0.0.1",
+      "expected_prefix": ""
+    },
+    {
+      "name": "date",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "0.0.1",
+      "expected_prefix": ""
+    },
+    {
+      "name": "dirname",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "0.0.1",
+      "expected_prefix": ""
+    },
+    {
+      "name": "mkdir",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "0.0.1",
+      "expected_prefix": ""
+    },
+    {
+      "name": "mktemp",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "0.0.1",
+      "expected_prefix": ""
+    },
+    {
+      "name": "mv",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "0.0.1",
+      "expected_prefix": ""
+    },
+    {
+      "name": "rm",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "0.0.1",
+      "expected_prefix": ""
+    },
+    {
+      "name": "rsync",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "3.0.0",
+      "expected_prefix": "rsync"
+    },
+    {
+      "name": "sed",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "4.0",
+      "expected_prefix": "sed"
+    },
+    {
+      "name": "touch",
+      "version_args": ["--version"],
+      "required": true,
+      "min_version": "0.0.1",
+      "expected_prefix": ""
+    },
+    {
+      "name": "just",
+      "version_args": ["--version"],
+      "required": false,
+      "min_version": "1.20.0",
+      "expected_prefix": "just "
+    }
+  ]
+}

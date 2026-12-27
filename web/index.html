@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Explore what homes in Singapore sell and rent for, block by block." />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="icon" href="%BASE_URL%icon.svg" type="image/svg+xml" />
+    <title>Singapore property map</title>
+    <script>
+      // Start on the prices while the application itself is still arriving.
+      window.early = {}
+      early.manifest = fetch('%BASE_URL%homes/manifest.json', { cache: 'no-cache' })
+      early.index = early.manifest.then((r) => r.clone().json()).then((m) => fetch('%BASE_URL%homes/' + m.products.home_index.path))
+      early.manifest.catch(() => {}); early.index.catch(() => {})
+      try {
+        const t = localStorage.getItem('spm.theme') || localStorage.getItem('property_agent_theme')
+        document.documentElement.dataset.theme =
+          t === 'dark' || t === 'light' ? t : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+      } catch { document.documentElement.dataset.theme = 'light' }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

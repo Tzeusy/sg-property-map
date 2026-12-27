@@ -1,0 +1,488 @@
+{
+  "schema": 1,
+  "claim": "C7",
+  "mode": "singapore",
+  "dataset": {
+    "revision": "rev-e723fdadb32b5369",
+    "as_of": "2026-12-24",
+    "source_revision": "rev-5cadc4d5d341d930",
+    "homes_total": 13430
+  },
+  "timing_note": "advisory_duration_ms is recorded strictly as non-asserted operational metadata; benchmark pass/fail never asserts wall-clock timing.",
+  "summary": {
+    "passed_tasks": 8,
+    "total_tasks": 8,
+    "pass_rate": 1,
+    "provenance_complete": true,
+    "deep_links_valid": true,
+    "null_reasons_explained": true,
+    "null_yields_checked": 47,
+    "null_yields_explained": 47,
+    "documented_manual_null_alternative_total_minutes": 175,
+    "advisory_total_duration_ms": 173.1
+  },
+  "tasks": [
+    {
+      "id": "T1",
+      "name": "Queenstown vs Tampines 4-room HDB <=600m MRT in $700k-$950k budget",
+      "passed": true,
+      "matched_count": 45,
+      "sample_count": 167,
+      "provenance_complete": true,
+      "deep_links_valid": true,
+      "null_yields_checked": 20,
+      "null_yields_explained": 20,
+      "deep_link": "?type=0&flat=4%20ROOM&price=700000~950000&station=~600",
+      "checks": {
+        "both_towns_have_matches": true,
+        "screen_rows_non_empty": true,
+        "strict_4_room_membership_enforced": true,
+        "budget_and_mrt_constraints_satisfied": true,
+        "sample_counts_positive": true
+      },
+      "summary": {
+        "Queenstown": {
+          "matching_homes": 21,
+          "median_psf": 871,
+          "median_price": 900000,
+          "total_tx_samples": 100
+        },
+        "Tampines": {
+          "matching_homes": 24,
+          "median_psf": 682,
+          "median_price": 762500,
+          "total_tx_samples": 67
+        }
+      },
+      "null_alternative": {
+        "baseline_kind": "documented_manual_null_alternative",
+        "sources_required": [
+          "HDB Resale Flat Prices CSV (data.gov.sg)",
+          "LTA Train Station Coordinates",
+          "OneMap / HDB Map Services"
+        ],
+        "manual_steps": 7,
+        "estimated_manual_minutes": 25,
+        "typical_manual_workflow": "Download HDB resale CSV, filter Queenstown & Tampines + 4 ROOM + recent 12-36m, aggregate block medians, geocode each block, compute Haversine distance to MRT stations, filter <=600m and $700k-$950k, compare town medians.",
+        "error_modes_avoided": [
+          "Mixing 3-room/5-room transactions into 4-room block averages",
+          "Leaking HDB blocks with zero 4-room sales",
+          "Using stale unwindowed multi-year medians"
+        ]
+      },
+      "advisory_duration_ms": 49.16
+    },
+    {
+      "id": "T2",
+      "name": "D01 3-condo comparison (sale PSF, yield/withheld reason, 12m change, lease)",
+      "passed": true,
+      "matched_count": 3,
+      "sample_count": 815,
+      "provenance_complete": true,
+      "deep_links_valid": true,
+      "null_yields_checked": 1,
+      "null_yields_explained": 1,
+      "deep_link": "?page=compare&compare=marina-one-residences.one-shenton.v-on-shenton",
+      "checks": {
+        "all_three_homes_resolved": true,
+        "core_sale_psf_and_lease_present": true,
+        "at_least_one_positive_yield": true,
+        "null_yields_explicitly_explained": true,
+        "withheld_yield_case_verified": true,
+        "singapore_area_mismatch_explained": true,
+        "singapore_12m_change_present": true
+      },
+      "summary": [
+        {
+          "name": "Marina One Residences",
+          "psf": 1858,
+          "change_12m": -0.084,
+          "yield": null,
+          "yield_explanation": "withheld: >25% sale-vs-rent median floor-area mismatch (sold 786 sqft vs rented 1,023 sqft, 30.2% difference)",
+          "lease": "84 yrs left (2110)"
+        },
+        {
+          "name": "One Shenton",
+          "psf": 1849,
+          "change_12m": -0.011,
+          "yield": 0.0394,
+          "yield_explanation": null,
+          "lease": "78 yrs left (2104)"
+        },
+        {
+          "name": "V on Shenton",
+          "psf": 1830,
+          "change_12m": -0.061,
+          "yield": 0.0408,
+          "yield_explanation": null,
+          "lease": "84 yrs left (2110)"
+        }
+      ],
+      "null_alternative": {
+        "baseline_kind": "documented_manual_null_alternative",
+        "sources_required": [
+          "URA Private Residential Sales (REALIS)",
+          "URA Private Residential Rentals (REALIS)",
+          "Project Tenure / Lease Records"
+        ],
+        "manual_steps": 8,
+        "estimated_manual_minutes": 30,
+        "typical_manual_workflow": "Look up Marina One Residences, One Shenton, and V on Shenton separately across URA sales and rentals, compute 12m medians and YoY PSF deltas, cross-check sold vs rented median floor areas before computing gross yield, align dates.",
+        "error_modes_avoided": [
+          "Reporting a spurious gross yield when rented units are >25% larger/smaller than sold units (e.g. Marina One Residences)",
+          "Silently comparing mismatched 12m vs 36m periods"
+        ]
+      },
+      "advisory_duration_ms": 20.44
+    },
+    {
+      "id": "T3",
+      "name": "Freehold condos under $2.5M within 500m of MRT",
+      "passed": true,
+      "matched_count": 430,
+      "sample_count": 1972,
+      "provenance_complete": true,
+      "deep_links_valid": true,
+      "null_yields_checked": 6,
+      "null_yields_explained": 6,
+      "deep_link": "?type=1&price=~2500000&station=~500",
+      "checks": {
+        "has_matches": true,
+        "all_freehold_condos": true,
+        "price_and_mrt_constraints_satisfied": true,
+        "sorted_asc_with_thin_partition": true
+      },
+      "summary": {
+        "total_matching": 430,
+        "top_3": [
+          {
+            "name": "Race Course 138",
+            "area": "D08",
+            "psf": 1075,
+            "price": 1405004,
+            "station_m": 360
+          },
+          {
+            "name": "Torieview Mansions",
+            "area": "D14",
+            "psf": 1143,
+            "price": 1550000,
+            "station_m": 410
+          },
+          {
+            "name": "The Champagne",
+            "area": "D14",
+            "psf": 1167,
+            "price": 2100000,
+            "station_m": 390
+          }
+        ]
+      },
+      "null_alternative": {
+        "baseline_kind": "documented_manual_null_alternative",
+        "sources_required": [
+          "URA Private Residential Sales",
+          "Tenure / Freehold Registry",
+          "LTA MRT Station List"
+        ],
+        "manual_steps": 6,
+        "estimated_manual_minutes": 20,
+        "typical_manual_workflow": "Filter private condo sales by freehold tenure and <=$2.5M, geocode projects, compute straight-line distance to every MRT station, deduplicate project medians, sort by PSF.",
+        "error_modes_avoided": [
+          "Confusing 999-year leasehold with freehold",
+          "Including unverified/failed geocodes in distance filters"
+        ]
+      },
+      "advisory_duration_ms": 9.53
+    },
+    {
+      "id": "T4",
+      "name": "Top 5 HDB towns by 4-room resale PSF",
+      "passed": true,
+      "matched_count": 5,
+      "sample_count": 2157,
+      "provenance_complete": true,
+      "deep_links_valid": true,
+      "null_yields_checked": 0,
+      "null_yields_explained": 0,
+      "deep_link": "?type=0&flat=4%20ROOM&order=reverse&at=1.2981,103.79994,13.5",
+      "checks": {
+        "expected_town_count_returned": true,
+        "sorted_descending_by_median_psf": true,
+        "all_towns_have_positive_samples": true
+      },
+      "summary": [
+        {
+          "area": "Queenstown",
+          "matching_homes": 97,
+          "median_psf": 939,
+          "median_price": 953750,
+          "total_tx_samples": 504
+        },
+        {
+          "area": "Bukit Timah",
+          "matching_homes": 13,
+          "median_psf": 804,
+          "median_price": 900000,
+          "total_tx_samples": 48
+        },
+        {
+          "area": "Bukit Merah",
+          "matching_homes": 187,
+          "median_psf": 789,
+          "median_price": 830000,
+          "total_tx_samples": 775
+        },
+        {
+          "area": "Central Area",
+          "matching_homes": 34,
+          "median_psf": 745,
+          "median_price": 784500,
+          "total_tx_samples": 137
+        },
+        {
+          "area": "Toa Payoh",
+          "matching_homes": 149,
+          "median_psf": 745,
+          "median_price": 838000,
+          "total_tx_samples": 693
+        }
+      ],
+      "null_alternative": {
+        "baseline_kind": "documented_manual_null_alternative",
+        "sources_required": [
+          "HDB Resale Flat Prices CSV (data.gov.sg)"
+        ],
+        "manual_steps": 5,
+        "estimated_manual_minutes": 15,
+        "typical_manual_workflow": "Filter HDB resale records to 4 ROOM in the active rolling window, compute per-block median PSF, then aggregate median-of-block PSF by HDB town and rank top 5.",
+        "error_modes_avoided": [
+          "Double-counting high-volume blocks vs town-level block medians",
+          "Mixing flat types across towns"
+        ]
+      },
+      "advisory_duration_ms": 48.85
+    },
+    {
+      "id": "T5",
+      "name": "Private condos with gross yield >= 4.0% and >= 5 sale & >= 5 rent samples",
+      "passed": true,
+      "matched_count": 120,
+      "sample_count": 7897,
+      "provenance_complete": true,
+      "deep_links_valid": true,
+      "null_yields_checked": 0,
+      "null_yields_explained": 0,
+      "deep_link": "?by=yld&type=1&yld=0.04~",
+      "checks": {
+        "has_matches": true,
+        "yield_and_dual_sample_thresholds_met": true,
+        "sorted_descending_by_yield": true
+      },
+      "summary": {
+        "total_matching": 120,
+        "top_3": [
+          {
+            "name": "Central Imperial",
+            "area": "D14",
+            "yield": 0.0596,
+            "sale_n": 6,
+            "rent_n": 24
+          },
+          {
+            "name": "The Hillford",
+            "area": "D21",
+            "yield": 0.0592,
+            "sale_n": 13,
+            "rent_n": 70
+          },
+          {
+            "name": "Le Regal",
+            "area": "D14",
+            "yield": 0.0548,
+            "sale_n": 7,
+            "rent_n": 33
+          }
+        ]
+      },
+      "null_alternative": {
+        "baseline_kind": "documented_manual_null_alternative",
+        "sources_required": [
+          "URA Private Sales",
+          "URA Private Rentals"
+        ],
+        "manual_steps": 8,
+        "estimated_manual_minutes": 35,
+        "typical_manual_workflow": "Join URA sale and rental medians by project name, filter >=5 sale & >=5 rent samples, exclude open-ended rental floor-area bands (>300 sqm), check <=25% floor-area parity, compute annualized rent PSF / sale PSF >=4.0%.",
+        "error_modes_avoided": [
+          "Computing rent PSF from open-ended area bands",
+          "False high yields from 1-2 outlier transactions or area mismatch"
+        ]
+      },
+      "advisory_duration_ms": 10.11
+    },
+    {
+      "id": "T6",
+      "name": "Young HDB blocks (>= 85 yrs lease left) under $800k within 500m MRT",
+      "passed": true,
+      "matched_count": 443,
+      "sample_count": 2945,
+      "provenance_complete": true,
+      "deep_links_valid": true,
+      "null_yields_checked": 3,
+      "null_yields_explained": 3,
+      "deep_link": "?type=0&price=~800000&station=~500&lease=85~",
+      "checks": {
+        "has_matches": true,
+        "lease_price_and_mrt_constraints_met": true,
+        "sorted_asc_with_thin_partition": true
+      },
+      "summary": {
+        "total_matching": 443,
+        "top_3": [
+          {
+            "name": "570 Choa Chu Kang St 52",
+            "area": "Choa Chu Kang",
+            "psf": 566,
+            "price": 523000,
+            "lease_years_left": 88,
+            "station_m": 470
+          },
+          {
+            "name": "810A Choa Chu Kang Ave 7",
+            "area": "Choa Chu Kang",
+            "psf": 567,
+            "price": 690000,
+            "lease_years_left": 90,
+            "station_m": 490
+          },
+          {
+            "name": "807C Choa Chu Kang Ave 1",
+            "area": "Choa Chu Kang",
+            "psf": 578,
+            "price": 622500,
+            "lease_years_left": 90,
+            "station_m": 330
+          }
+        ]
+      },
+      "null_alternative": {
+        "baseline_kind": "documented_manual_null_alternative",
+        "sources_required": [
+          "HDB Resale Flat Prices CSV",
+          "Lease Commencement Data",
+          "LTA MRT Station Coordinates"
+        ],
+        "manual_steps": 6,
+        "estimated_manual_minutes": 20,
+        "typical_manual_workflow": "Parse lease commencement years into remaining lease as of publication year, filter >=85 years left and <=$800k, geocode blocks, measure MRT distance <=500m, sort by PSF.",
+        "error_modes_avoided": [
+          "Using stale remaining-lease text from old sale records instead of lease_end - as_of_year"
+        ]
+      },
+      "advisory_duration_ms": 19.54
+    },
+    {
+      "id": "T7",
+      "name": "Private rentals in D09/D10/D11 sorted by rent PSF",
+      "passed": true,
+      "matched_count": 833,
+      "sample_count": 20037,
+      "provenance_complete": true,
+      "deep_links_valid": true,
+      "null_yields_checked": 16,
+      "null_yields_explained": 16,
+      "deep_link": "?for=rent&by=rpsf&type=1.2",
+      "checks": {
+        "has_matches": true,
+        "all_private_in_target_districts_with_rent_psf": true,
+        "sorted_asc_with_thin_partition": true
+      },
+      "summary": {
+        "total_matching": 833,
+        "districts": [
+          "D09",
+          "D10",
+          "D11"
+        ],
+        "top_3": [
+          {
+            "name": "Villas @ Gilstead",
+            "area": "D11",
+            "rent_psf": 1.41,
+            "rent": 7600,
+            "rent_n": 5
+          },
+          {
+            "name": "Rainbow Mansion",
+            "area": "D10",
+            "rent_psf": 1.93,
+            "rent": 2800,
+            "rent_n": 13
+          },
+          {
+            "name": "Suites @ Sophia",
+            "area": "D09",
+            "rent_psf": 1.94,
+            "rent": 3450,
+            "rent_n": 4
+          }
+        ]
+      },
+      "null_alternative": {
+        "baseline_kind": "documented_manual_null_alternative",
+        "sources_required": [
+          "URA Private Residential Rentals (REALIS)"
+        ],
+        "manual_steps": 5,
+        "estimated_manual_minutes": 15,
+        "typical_manual_workflow": "Query D09, D10, and D11 rental contracts, map floor-area bands to midpoints, exclude open-ended bands, compute project median rent PSF, sort ascending.",
+        "error_modes_avoided": [
+          "Treating open-ended >300 sqm floor-area bounds as exact areas"
+        ]
+      },
+      "advisory_duration_ms": 9.46
+    },
+    {
+      "id": "T8",
+      "name": "Single-home shard transaction audit (per-row PSF + provenance)",
+      "passed": true,
+      "matched_count": 1,
+      "sample_count": 2041,
+      "provenance_complete": true,
+      "deep_links_valid": true,
+      "null_yields_checked": 1,
+      "null_yields_explained": 1,
+      "deep_link": "?home=marina-one-residences&at=1.27722,103.85369,16",
+      "checks": {
+        "shard_transactions_loaded": true,
+        "at_least_one_positive_psf_row": true,
+        "per_row_psf_and_area_bounds_valid": true,
+        "yield_present_or_explained": true
+      },
+      "summary": {
+        "home_id": "marina-one-residences",
+        "name": "Marina One Residences",
+        "total_transactions": 2041,
+        "audited_rows": 25,
+        "yield_available": false,
+        "yield_explanation": "withheld: >25% sale-vs-rent median floor-area mismatch (sold 786 sqft vs rented 1,023 sqft, 30.2% difference)"
+      },
+      "null_alternative": {
+        "baseline_kind": "documented_manual_null_alternative",
+        "sources_required": [
+          "URA Sales & Rentals Transaction Logs",
+          "Project Provenance / Source Window Metadata"
+        ],
+        "manual_steps": 5,
+        "estimated_manual_minutes": 15,
+        "typical_manual_workflow": "Pull individual transaction history for one home, distinguish exact sale areas from rental band midpoints and open-ended bounds, compute per-row PSF safely, attach publication dates and caveats.",
+        "error_modes_avoided": [
+          "Computing misleading per-row PSF on open-ended rental area bands",
+          "Losing transaction-level audit trail behind opaque averages"
+        ]
+      },
+      "advisory_duration_ms": 6.01
+    }
+  ]
+}

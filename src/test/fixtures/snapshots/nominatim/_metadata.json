@@ -1,0 +1,7 @@
+{
+  "captured_at": "2026-02-25T07:46:45Z",
+  "url": "https://nominatim.openstreetmap.org/search?q=One+Shenton+Way+Singapore&format=json&limit=5&countrycodes=sg",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "notes": "Nominatim geocode search for 'One Shenton Way Singapore' CBD address. Returns location results with lat/lon fields."
+}

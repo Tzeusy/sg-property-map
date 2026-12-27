@@ -1,0 +1,44 @@
+[
+  {
+    "place_id": 236093414,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 47345021,
+    "lat": "1.2793797",
+    "lon": "103.8506068",
+    "class": "building",
+    "type": "residential",
+    "place_rank": 30,
+    "importance": 0.2827546027204031,
+    "addresstype": "building",
+    "name": "One Shenton",
+    "display_name": "One Shenton, 1, Shenton Way, Cecil, Civic District, Downtown Core, Central Region, Singapore, 068803, Singapore",
+    "boundingbox": [
+      "1.2788423",
+      "1.2797418",
+      "103.8502056",
+      "103.8509009"
+    ]
+  },
+  {
+    "place_id": 235984299,
+    "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+    "osm_type": "way",
+    "osm_id": 47345025,
+    "lat": "1.2796389",
+    "lon": "103.8500381",
+    "class": "building",
+    "type": "yes",
+    "place_rank": 30,
+    "importance": 8.432822156095243e-05,
+    "addresstype": "building",
+    "name": "Unity Tower One",
+    "display_name": "Unity Tower One, 2, Shenton Way, Golden Shoe, Civic District, Downtown Core, Central Region, Singapore, 068807, Singapore",
+    "boundingbox": [
+      "1.2794700",
+      "1.2799223",
+      "103.8498466",
+      "103.8502516"
+    ]
+  }
+]

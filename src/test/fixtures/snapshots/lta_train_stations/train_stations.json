@@ -1,0 +1,79 @@
+[
+  {
+    "typ_cd": "MRT",
+    "stn_nam": "ADMIRALTY",
+    "attachemen": null,
+    "shape_area": 8472.3,
+    "shape_len": 432.1,
+    "typ_cd_des": "MRT",
+    "stn_nam_de": "ADMIRALTY MRT STATION",
+    "lat": 1.440561,
+    "lon": 103.800751
+  },
+  {
+    "typ_cd": "MRT",
+    "stn_nam": "BAYFRONT",
+    "attachemen": null,
+    "shape_area": 9103.5,
+    "shape_len": 481.2,
+    "typ_cd_des": "MRT",
+    "stn_nam_de": "BAYFRONT MRT STATION",
+    "lat": 1.281867,
+    "lon": 103.859118
+  },
+  {
+    "typ_cd": "MRT",
+    "stn_nam": "DHOBY GHAUT",
+    "attachemen": null,
+    "shape_area": 7621.0,
+    "shape_len": 398.4,
+    "typ_cd_des": "MRT",
+    "stn_nam_de": "DHOBY GHAUT MRT STATION",
+    "lat": 1.299237,
+    "lon": 103.845774
+  },
+  {
+    "typ_cd": "MRT",
+    "stn_nam": "DHOBY GHAUT",
+    "attachemen": null,
+    "shape_area": 6540.8,
+    "shape_len": 365.2,
+    "typ_cd_des": "MRT",
+    "stn_nam_de": "DHOBY GHAUT MRT STATION",
+    "lat": 1.299381,
+    "lon": 103.845902
+  },
+  {
+    "typ_cd": "MRT",
+    "stn_nam": "DHOBY GHAUT",
+    "attachemen": null,
+    "shape_area": 5812.3,
+    "shape_len": 347.1,
+    "typ_cd_des": "MRT",
+    "stn_nam_de": "DHOBY GHAUT MRT STATION",
+    "lat": 1.299498,
+    "lon": 103.845998
+  },
+  {
+    "typ_cd": "LRT",
+    "stn_nam": "BAKAU",
+    "attachemen": null,
+    "shape_area": 4210.5,
+    "shape_len": 268.9,
+    "typ_cd_des": "LRT",
+    "stn_nam_de": "BAKAU LRT STATION",
+    "lat": 1.388113,
+    "lon": 103.905533
+  },
+  {
+    "typ_cd": "MRT",
+    "stn_nam": "MARINA BAY",
+    "attachemen": null,
+    "shape_area": 10321.7,
+    "shape_len": 512.3,
+    "typ_cd_des": "MRT",
+    "stn_nam_de": "MARINA BAY MRT STATION",
+    "lat": 1.276530,
+    "lon": 103.854503
+  }
+]

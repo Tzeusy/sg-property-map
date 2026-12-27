@@ -1,0 +1,58 @@
+# shortlist.yaml — Shortlisted developments and filtering criteria
+#
+# Each development entry contains:
+#   canonical  - Official/canonical name used internally
+#   aliases    - Alternative names seen across official and geocoding records
+#   address    - Street address with postal code
+#   coordinates - [lat, lon] from Singapore OneMap API
+#   district   - Singapore URA postal district number
+
+# Area-level names that are not specific developments but map to a known district.
+# These are resolved by DevelopmentRegistry.district_for() for district-level lookups.
+areas:
+  - name: "Shenton Way"
+    district: 1
+
+developments:
+  - canonical: "One Shenton"
+    aliases:
+      - "One Shenton Way"
+      - "1 Shenton"
+      - "ONE SHENTON"
+    address: "1 Shenton Way, Singapore 068803"
+    coordinates: [1.2793, 103.8506]
+    district: 1
+
+  - canonical: "V on Shenton"
+    aliases:
+      - "V On Shenton"
+      - "VOS"
+      - "Five on Shenton"
+    address: "5 Shenton Way, Singapore 068814"
+    coordinates: [1.2777, 103.8496]
+    district: 1
+
+  - canonical: "One Bernam"
+    aliases:
+      - "ONE BERNAM"
+      - "1 Bernam"
+    address: "1 Bernam Street, Singapore 078852"
+    coordinates: [1.2739, 103.8437]
+    district: 1
+
+  - canonical: "Marina One Residences"
+    aliases:
+      - "Marina One"
+      - "MARINA ONE RESIDENCES"
+    address: "21 Marina Way, Singapore 018978"
+    coordinates: [1.2767, 103.8533]
+    district: 1
+
+  - canonical: "Marina View Residences"
+    aliases:
+      - "W Residences Marina View"
+      - "W Residences Singapore - Marina View"
+      - "MARINA VIEW RESIDENCES"
+    address: "22 Marina View, Singapore 019959"
+    coordinates: [1.2767, 103.8497]
+    district: 1

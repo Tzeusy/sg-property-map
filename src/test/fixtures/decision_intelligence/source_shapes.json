@@ -1,0 +1,45 @@
+{
+  "fixture_policy": {
+    "synthetic": true,
+    "contains_source_bytes": false,
+    "purpose": "Preserve representative field shapes and edge cases without redistributing source artifacts."
+  },
+  "ura_private_price_index": [
+    {"quarter": "2098-Q4", "property_type": "All Residential", "index": "100.0"},
+    {"quarter": "2099-Q1", "property_type": "All Residential", "index": "102.0"}
+  ],
+  "ura_private_rental_index": [
+    {"quarter": "2099-Q1", "property_type": "Non-Landed", "locality": "Whole Island", "index": "101.0"}
+  ],
+  "hdb_resale_price_index": [
+    {"quarter": "2098-Q4", "index": "100.0"},
+    {"quarter": "2099-Q1", "index": "101.5"}
+  ],
+  "hdb_median_rent": [
+    {"quarter": "2099-Q1", "town": "EXAMPLE TOWN", "flat_type": "4-RM", "median_rent": "3000"},
+    {"quarter": "2099-Q1", "town": "EXAMPLE TOWN", "flat_type": "1-RM", "median_rent": "na"}
+  ],
+  "ura_private_pipeline": [
+    {"reference_quarter": "2099-Q1", "market_segment": "OCR", "development_status": "under_construction", "expected_completion": "2101", "units": 1200},
+    {"reference_quarter": "2099-Q1", "market_segment": "RCR", "development_status": "planned", "expected_completion": ">2102", "units": 800}
+  ],
+  "iras_bsd_rules": [
+    {"rule_version": "synthetic-example-only", "effective_from": "2099-01-01", "effective_to": null, "lower_bound": "0", "upper_bound": "123456", "rate": "0.011"}
+  ],
+  "iras_absd_rules": [
+    {"rule_version": "synthetic-example-only", "effective_from": "2099-01-01", "effective_to": null, "buyer_profile": "SC", "property_count_band": "2", "rate": "0.22", "qualifier": "simple profile only"}
+  ],
+  "financing_assumptions": {
+    "purchase_price": "1500000.00",
+    "down_payment": "375000.00",
+    "annual_interest_rate": "0.035",
+    "loan_tenure_months": 300,
+    "recurring_costs": [{"label": "user-entered maintenance", "amount": "400.00", "period": "month"}]
+  },
+  "lta_static_network": {
+    "stops": [{"bus_stop_code": "EXAMPLE-A", "lat": 1.3, "lon": 103.8}],
+    "routes": [{"service_no": "X1", "direction": 1, "stop_sequence": 1, "bus_stop_code": "EXAMPLE-A", "distance_km": 0.0}],
+    "services": [{"service_no": "X1", "direction": 1, "am_peak_frequency_minutes": "8-12"}],
+    "rail_stations": [{"station_code": "EX1", "status": "operational", "lat": 1.31, "lon": 103.81}]
+  }
+}

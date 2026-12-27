@@ -1,0 +1,26 @@
+{
+    "Result": [
+        {
+            "project": "MARINA ONE RESIDENCES",
+            "street": "MARINA WAY",
+            "rental": [
+                {
+                    "areaSqm": "80 - 100",
+                    "leaseDate": "0225",
+                    "district": "01",
+                    "propertyType": "Condominium",
+                    "noOfBedRoom": "2",
+                    "monthlyRent": "6,200"
+                },
+                {
+                    "areaSqm": "120",
+                    "leaseDate": "0325",
+                    "district": "01",
+                    "propertyType": "Apartment",
+                    "noOfBedRoom": "3",
+                    "monthlyRent": "7,800"
+                }
+            ]
+        }
+    ]
+}

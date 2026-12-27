@@ -1,0 +1,77 @@
+{
+  "scenarios": [
+    {
+      "dataset_key": "heatmap",
+      "query_key": "dataset=all&max_points=2000&metric=psf&zoom=15",
+      "route_id": "/api/stats/transactions/heatmap",
+      "scenario_id": "heatmap_all_psf"
+    },
+    {
+      "dataset_key": "heatmap_sale",
+      "query_key": "dataset=sale&max_points=2000&metric=psf&zoom=15",
+      "route_id": "/api/stats/transactions/heatmap",
+      "scenario_id": "heatmap_sale_psf"
+    },
+    {
+      "dataset_key": "heatmap_rental",
+      "query_key": "dataset=rental&max_points=2000&metric=psf&zoom=15",
+      "route_id": "/api/stats/transactions/heatmap",
+      "scenario_id": "heatmap_rental_psf"
+    },
+    {
+      "dataset_key": "heatmap_price_sale",
+      "query_key": "dataset=sale&max_points=2000&metric=price&zoom=15",
+      "route_id": "/api/stats/transactions/heatmap",
+      "scenario_id": "heatmap_sale_price"
+    },
+    {
+      "dataset_key": "heatmap_price_rental",
+      "query_key": "dataset=rental&max_points=2000&metric=price&zoom=15",
+      "route_id": "/api/stats/transactions/heatmap",
+      "scenario_id": "heatmap_rental_price"
+    },
+    {
+      "dataset_key": "heatmap_accessibility",
+      "query_key": "dataset=all&max_points=2000&metric=accessibility&zoom=15",
+      "route_id": "/api/stats/transactions/heatmap",
+      "scenario_id": "heatmap_all_accessibility"
+    },
+    {
+      "dataset_key": "heatmap_accessibility_sale",
+      "query_key": "dataset=sale&max_points=2000&metric=accessibility&zoom=15",
+      "route_id": "/api/stats/transactions/heatmap",
+      "scenario_id": "heatmap_sale_accessibility"
+    },
+    {
+      "dataset_key": "heatmap_accessibility_rental",
+      "query_key": "dataset=rental&max_points=2000&metric=accessibility&zoom=15",
+      "route_id": "/api/stats/transactions/heatmap",
+      "scenario_id": "heatmap_rental_accessibility"
+    },
+    {
+      "dataset_key": "amenities",
+      "query_key": "as_of=runtime-default&bbox=none&facility_type=all&include_construction=false",
+      "route_id": "/api/geo/amenities",
+      "scenario_id": "amenities_default"
+    },
+    {
+      "dataset_key": "road_overlay",
+      "query_key": "as_of=runtime-default&bbox=none&include_construction=false",
+      "route_id": "/api/geo/road-overlay",
+      "scenario_id": "road_overlay_default"
+    },
+    {
+      "dataset_key": "transit_overlay",
+      "query_key": "as_of=runtime-default&bbox=none&include_construction=false",
+      "route_id": "/api/geo/transit-overlay",
+      "scenario_id": "transit_overlay_default"
+    },
+    {
+      "dataset_key": "transport_style",
+      "query_key": "default",
+      "route_id": "/api/geo/transport-style",
+      "scenario_id": "transport_style_default"
+    }
+  ],
+  "version": 1
+}

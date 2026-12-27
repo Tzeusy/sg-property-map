@@ -1,0 +1,176 @@
+{
+  "datasets": {
+    "accessibility_signals": {
+      "contract": {
+        "id": "static-public/accessibility-signals",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/accessibility-signals",
+      "contract_version": "1.0.0",
+      "schema_sha256": "ab3a16f1aed9afc57576b8736970a33bd01627ece4a6c629f0a813243b46d43c"
+    },
+    "amenities": {
+      "contract": {
+        "id": "static-public/geo-amenities",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/geo-amenities",
+      "contract_version": "1.0.0",
+      "schema_sha256": "f3a4c66aa28635de98e0f28f730783881b4eaca6b7cee4822f41ec451e50267f"
+    },
+    "geodata_freshness": {
+      "contract": {
+        "id": "static-public/geo-freshness",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/geo-freshness",
+      "contract_version": "1.0.0",
+      "schema_sha256": "d9d678094bba4d257e15c4b5b696af1f5f6932106becd5c194e4e8212fdf5af1"
+    },
+    "heatmap": {
+      "contract": {
+        "id": "static-public/transactions-heatmap",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/transactions-heatmap",
+      "contract_version": "1.0.0",
+      "schema_sha256": "da0ab9a5968b8415ec4afd840dfb65403a3478d18a69b2ff7a302207c9c2e441"
+    },
+    "heatmap_accessibility": {
+      "contract": {
+        "id": "static-public/transactions-heatmap",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/transactions-heatmap",
+      "contract_version": "1.0.0",
+      "schema_sha256": "da0ab9a5968b8415ec4afd840dfb65403a3478d18a69b2ff7a302207c9c2e441"
+    },
+    "heatmap_accessibility_rental": {
+      "contract": {
+        "id": "static-public/transactions-heatmap",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/transactions-heatmap",
+      "contract_version": "1.0.0",
+      "schema_sha256": "da0ab9a5968b8415ec4afd840dfb65403a3478d18a69b2ff7a302207c9c2e441"
+    },
+    "heatmap_accessibility_sale": {
+      "contract": {
+        "id": "static-public/transactions-heatmap",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/transactions-heatmap",
+      "contract_version": "1.0.0",
+      "schema_sha256": "da0ab9a5968b8415ec4afd840dfb65403a3478d18a69b2ff7a302207c9c2e441"
+    },
+    "heatmap_bootstrap": {
+      "contract": {
+        "id": "static-public/transactions-heatmap-bootstrap-index",
+        "version": "2.0.0"
+      },
+      "contract_id": "static-public/transactions-heatmap-bootstrap-index",
+      "contract_version": "2.0.0",
+      "schema_sha256": "3c5e9ab90576b21bfbbb4c303f3320ff9c1adaec459544782ded9a952fea4c0d"
+    },
+    "heatmap_filterable_rental": {
+      "contract": {
+        "id": "static-public/transactions-heatmap-filterable",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/transactions-heatmap-filterable",
+      "contract_version": "1.0.0",
+      "schema_sha256": "6311a398f6e903afc5a4e2927af641913ea015fdcb966346d0e9b5826c3f569e"
+    },
+    "heatmap_filterable_sale": {
+      "contract": {
+        "id": "static-public/transactions-heatmap-filterable",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/transactions-heatmap-filterable",
+      "contract_version": "1.0.0",
+      "schema_sha256": "6311a398f6e903afc5a4e2927af641913ea015fdcb966346d0e9b5826c3f569e"
+    },
+    "heatmap_price_rental": {
+      "contract": {
+        "id": "static-public/transactions-heatmap",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/transactions-heatmap",
+      "contract_version": "1.0.0",
+      "schema_sha256": "da0ab9a5968b8415ec4afd840dfb65403a3478d18a69b2ff7a302207c9c2e441"
+    },
+    "heatmap_price_sale": {
+      "contract": {
+        "id": "static-public/transactions-heatmap",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/transactions-heatmap",
+      "contract_version": "1.0.0",
+      "schema_sha256": "da0ab9a5968b8415ec4afd840dfb65403a3478d18a69b2ff7a302207c9c2e441"
+    },
+    "heatmap_rental": {
+      "contract": {
+        "id": "static-public/transactions-heatmap",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/transactions-heatmap",
+      "contract_version": "1.0.0",
+      "schema_sha256": "da0ab9a5968b8415ec4afd840dfb65403a3478d18a69b2ff7a302207c9c2e441"
+    },
+    "heatmap_sale": {
+      "contract": {
+        "id": "static-public/transactions-heatmap",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/transactions-heatmap",
+      "contract_version": "1.0.0",
+      "schema_sha256": "da0ab9a5968b8415ec4afd840dfb65403a3478d18a69b2ff7a302207c9c2e441"
+    },
+    "residential_listings": {
+      "contract": {
+        "id": "static-public/geo-residential-listings",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/geo-residential-listings",
+      "contract_version": "1.0.0",
+      "schema_sha256": "c14a07499251ca54f4cc547afddf945b7b2f1daaa9e195b0a4454cb348a0d2e3"
+    },
+    "road_overlay": {
+      "contract": {
+        "id": "static-public/geo-road-overlay",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/geo-road-overlay",
+      "contract_version": "1.0.0",
+      "schema_sha256": "cfeb133c0e8ecbf51d608bcfb61cdbbd28b0e12772e1013dc957f5f376331d94"
+    },
+    "transactions_browsable": {
+      "contract": {
+        "id": "static-public/transactions-browsable",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/transactions-browsable",
+      "contract_version": "1.0.0",
+      "schema_sha256": "c4f2f1724ff78f3cad9a69532ecb57bcd407f6248ad0df253e343f731fffc3d7"
+    },
+    "transit_overlay": {
+      "contract": {
+        "id": "static-public/geo-transit-overlay",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/geo-transit-overlay",
+      "contract_version": "1.0.0",
+      "schema_sha256": "d55bce172685465391bd4dfab6f633a2cad50234998565f5c7a2891f209dd6df"
+    },
+    "transport_style": {
+      "contract": {
+        "id": "static-public/geo-transport-style",
+        "version": "1.0.0"
+      },
+      "contract_id": "static-public/geo-transport-style",
+      "contract_version": "1.0.0",
+      "schema_sha256": "eb0527b6c4c1f0769b7f42c3ed5c0872ae39b3571f86986fbdfd549ac4df50fe"
+    }
+  },
+  "versioning_policy": "semver"
+}

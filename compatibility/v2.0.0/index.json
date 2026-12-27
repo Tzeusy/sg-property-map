@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "end_month": {
+    "sale_hdb": 24317,
+    "sale_private": 24317,
+    "rent_hdb": 24317,
+    "rent_private": 24317
+  },
+  "stations": [
+    "City Hall MRT"
+  ],
+  "homes": {
+    "id": {},
+    "name": [
+      "101 Synthetic Street",
+      "The Marina Baseline"
+    ],
+    "cls": [
+      0,
+      1
+    ],
+    "area": [
+      "Central Area",
+      "D01"
+    ],
+    "alt": [
+      "",
+      "1 Marina Way"
+    ],
+    "lat": [
+      1.2897,
+      1.2816
+    ],
+    "lon": [
+      103.8501,
+      103.8535
+    ],
+    "loc": [
+      0,
+      0
+    ],
+    "lease_end": [
+      2099,
+      0
+    ],
+    "psf": [
+      650,
+      2000
+    ],
+    "price": [
+      650000,
+      2000000
+    ],
+    "sale_n": [
+      3,
+      3
+    ],
+    "sale_w": [
+      12,
+      12
+    ],
+    "sale_area": [
+      1000,
+      1000
+    ],
+    "rent": [
+      3500,
+      5500
+    ],
+    "rent_psf": [
+      3.5,
+      5.5
+    ],
+    "rent_n": [
+      3,
+      3
+    ],
+    "rent_w": [
+      12,
+      12
+    ],
+    "rent_area": [
+      1000,
+      1000
+    ],
+    "chg": [
+      null,
+      null
+    ],
+    "chg_mix": [
+      0,
+      0
+    ],
+    "chg_n0": [
+      0,
+      0
+    ],
+    "chg_n1": [
+      3,
+      3
+    ],
+    "mixed": [
+      0,
+      0
+    ],
+    "yld": [
+      0.0646,
+      0.033
+    ]
+  }
+}

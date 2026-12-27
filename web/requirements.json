@@ -1,0 +1,21 @@
+{
+  "comment": "Requirements a citing test cannot prove alone. Everything else in the map specs must be cited by a test. With --cutover the gate refuses open items, and evidence that missed a limit or was measured on uncommitted code.",
+  "evidence": {
+    "REQ-property-map-responsiveness-001": [
+      "web/evidence/bench-desktop.json",
+      "web/evidence/bench-phone.json"
+    ],
+    "REQ-property-map-responsiveness-002": [
+      "web/evidence/bench-desktop.json",
+      "web/evidence/bench-phone.json"
+    ],
+    "REQ-property-map-responsiveness-003": [
+      "web/evidence/bench-desktop.json",
+      "web/evidence/bench-phone.json"
+    ]
+  },
+  "open": {
+    "REQ-property-map-data-products-008": "Failed and successful promotion are tested; the monthly schedule needs the owner to choose where it runs.",
+    "REQ-agentic-landing-004": "Landing never publishes, and two journeys can run against the public address. Running the full set there and naming a rollback command come with the first publication."
+  }
+}
