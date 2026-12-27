@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Singapore static housing-price and preference map data pipeline and offline build"
 requires-python = ">=3.12"
 dependencies = [
-    "sqlalchemy==2.0.46",
+    "sqlalchemy==2.1.10",
     "asyncpg>=0.30",
     "psycopg[binary]>=3.2",
     "alembic>=1.14",
@@ -20,7 +20,7 @@ dependencies = [
     "opentelemetry-instrumentation-httpx>=0.44b0",
     "uuid-utils>=0.9",
     "structlog>=24.1",
-    "pyshp==3.0.3",
+    "pyshp==3.2.0",
     "pyproj>=3.6",
     "numpy>=2.4.3",
     "geoalchemy2>=0.20.0",
