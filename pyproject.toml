@@ -39,10 +39,10 @@ public-map-verify = "main.public_export.verify:main"
 
 [dependency-groups]
 dev = [
-    "pip-audit==2.10.0",
-    "pip-licenses==5.5.0",
+    "pip-audit==2.10.1",
+    "pip-licenses==6.0.2",
     "ruff>=0.9",
-    "ty==0.0.15",
+    "ty==1.5.0",
     "pytest>=8.3",
     "pytest-asyncio>=0.25",
     {include-group = "footprints"},
