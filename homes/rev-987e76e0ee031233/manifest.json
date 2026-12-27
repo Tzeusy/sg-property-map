@@ -1,0 +1,144 @@
+{
+ "as_of": "2026-12-24",
+ "basemap": {
+  "bbox": [
+   103.55,
+   1.1299999,
+   104.15,
+   1.5
+  ],
+  "bytes": 31019757,
+  "path": "shared/basemap-be15e75f2bbf.pmtiles",
+  "sha256": "be15e75f2bbfbf5572db79db434b51b4a418fb4db50ea89613a62974e07a2362",
+  "source_build": "20261224"
+ },
+ "counts": {
+  "estates_named": 4706,
+  "excluded_unclassed": 52,
+  "footprints_inside": 11806,
+  "footprints_more_blocks": 3976,
+  "footprints_near": 1250,
+  "footprints_none": 369,
+  "footprints_site": 5,
+  "homes": 13430,
+  "homes_split": 21,
+  "homes_split_private": 21,
+  "location_approx": 113,
+  "location_failed": 24,
+  "location_ok": 13293,
+  "shared_located": 7,
+  "split_approx": 0,
+  "split_failed": 21,
+  "split_located": 0,
+  "tx_kept_spelling_private": 18,
+  "tx_moved_private": 0,
+  "tx_total": 978014,
+  "tx_unlinked": {
+   "no_location": 872,
+   "project_not_named": 17033
+  }
+ },
+ "end_month": {
+  "rent_hdb": 24322,
+  "rent_private": 24322,
+  "sale_hdb": 24323,
+  "sale_private": 24323
+ },
+ "expected_by": {
+  "rent_hdb": "2027-01-31",
+  "rent_private": "2027-01-31",
+  "sale_hdb": "2027-02-28",
+  "sale_private": "2027-02-28"
+ },
+ "fonts": "shared/fonts-434e385e84a0",
+ "previous_revision": null,
+ "products": {
+  "catalog": {
+   "bytes": 5720,
+   "path": "rev-987e76e0ee031233/catalog.json.gz",
+   "sha256": "d6d2bf01b38ddc8d87e4f3ed477ed4f154f8604f08cb86c2aa6ba5905111d4d1",
+   "version": 1
+  },
+  "home_flat_types": {
+   "bytes": 647841,
+   "path": "rev-987e76e0ee031233/home-flat-types.json.gz",
+   "sha256": "7d44dac0ae492c83e948f57bb40bbaf3892974698893abed268ce5acf1bb9757",
+   "version": 1
+  },
+  "home_footprints": {
+   "bytes": 1589363,
+   "path": "rev-987e76e0ee031233/home-footprints.json.gz",
+   "sha256": "2c7a44c991680d6c1ddba50fb59dd0797df9508a722d5cb0ab14bc67c92a3e74",
+   "version": 2
+  },
+  "home_index": {
+   "bytes": 376309,
+   "path": "rev-987e76e0ee031233/home-index.json.gz",
+   "sha256": "1855fbaaa68e89cf055972149e7ee716a691e76f6e6475d41e4720d1039d2d0d",
+   "version": 1
+  },
+  "home_rent_slices": {
+   "bytes": 74494,
+   "path": "rev-987e76e0ee031233/home-rent-slices.json.gz",
+   "sha256": "738448ab2a8047ed10a0cf0fa90ac972e12aba64709df4edf3554c9d6d1165f6",
+   "version": 1
+  },
+  "home_signals": {
+   "bytes": 221030,
+   "path": "rev-987e76e0ee031233/home-signals.json.gz",
+   "sha256": "8031e6bac8dcca63177feafe9f06df5ccfa46d70222855eaa7067f913c2c9afa",
+   "version": 1
+  },
+  "home_transactions": {
+   "bytes": 4497658,
+   "bytes_total": 4497658,
+   "max_bytes": 57442,
+   "path": "rev-987e76e0ee031233/tx/{shard}.json.gz",
+   "sha256": "0f7c7d1632557d6da5342a7d2dd53cbcce3d2f09e2a3bc6db3e8880799710f79",
+   "shards": 128,
+   "version": 1
+  },
+  "home_trends": {
+   "bytes": 380933,
+   "path": "rev-987e76e0ee031233/home-trends.json.gz",
+   "sha256": "abd0acdfd94b1891ced353e13bb09eda95327316c9c0d92133a0d7102f1027d0",
+   "version": 1
+  },
+  "home_unit_rent": {
+   "bytes": 552732,
+   "path": "rev-987e76e0ee031233/home-unit-rent.json.gz",
+   "sha256": "f8e20105ab26fda5e539a0faf3a22c336f4519b790efc284e923b3de5c07cc04",
+   "version": 1
+  },
+  "home_unit_sale": {
+   "bytes": 483921,
+   "path": "rev-987e76e0ee031233/home-unit-sale.json.gz",
+   "sha256": "6f7897710213b57e1ff097672fce9eec1baf4f790b2e4c52fab124cc41f43ae8",
+   "version": 1
+  },
+  "nearby_amenities": {
+   "bytes": 17652,
+   "path": "rev-987e76e0ee031233/nearby-amenities.json.gz",
+   "sha256": "f816746f911ea07a06c4e8b23edfac31e1308d02fcc77fa13bdc0a369d37cfdc",
+   "version": 1
+  },
+  "primary_schools": {
+   "bytes": 2719,
+   "path": "rev-987e76e0ee031233/primary-schools.json.gz",
+   "sha256": "bf2cedba8086f4dcb77e984eb81e29eece15ad0b41afca2dd19b447228abbc4e",
+   "version": 1
+  },
+  "transit": {
+   "bytes": 4455,
+   "path": "rev-987e76e0ee031233/transit.json.gz",
+   "sha256": "19394566f08f54e021331151365767a35910eb1197e5b760e88e9cd53f311aa9",
+   "version": 1
+  }
+ },
+ "revision": "rev-987e76e0ee031233",
+ "schema": 1,
+ "source": {
+  "revision": null,
+  "sha256": "71257ebaec39f9eee8a587ba2d7ff8667d79369b6aa472bfbac87a7eb299e45c"
+ }
+}
