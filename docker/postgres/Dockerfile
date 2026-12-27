@@ -1,4 +1,4 @@
-FROM postgis/postgis:17-3.5@sha256:4e8c30197f7ce4190cf11a1b8c44bea35a58507558cffa48570814beba77b099
+FROM postgis/postgis:18-3.7@sha256:5444531ee802df86c55f9c9b36f95b1c56b99768278c48105e9e927fe8359a7a
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends postgresql-17-pgvector && \
