@@ -2,26 +2,26 @@
 
 This repository treats dependency updates as reviewed code changes. Python, `web/` npm,
 GitHub Actions, and PostgreSQL container bases are locked, checked by the authoritative local
-quality runner, and updated through grouped pull requests.
+quality runner, and updated manually on the operator's schedule.
 The policy source is `config/dependency_policy.json`; `scripts/check_supply_chain_policy.py`
 validates that configuration and the generated reports.
 
-## Automated updates
+## Manual dependency updates
 
-Dependabot reads `.github/dependabot.yml` and opens grouped pull requests on these cadences:
+Automated Dependabot PRs are intentionally disabled to avoid recurring bot churn on a
+personal-homelab static map repository. Update locked dependencies intentionally in batches:
 
-| Ecosystem | Scope | Cadence | Groups |
-| --- | --- | --- | --- |
-| uv | `/pyproject.toml` + `/uv.lock` | Weekly | `python-runtime` and `python-development` |
-| npm | `/web/package.json` + `/web/package-lock.json` | Weekly | `browser-compatibility-data`, `web-runtime`, and `web-development` |
-| GitHub Actions | `/.github/workflows` | Monthly | `github-actions` |
-| Docker | `/docker/postgres/Dockerfile` | Monthly | `database-base-images` |
+| Ecosystem | Scope | Update command |
+| --- | --- | --- |
+| uv | `/pyproject.toml` + `/uv.lock` | `uv lock --upgrade && uv sync --frozen` |
+| npm | `/web/package.json` + `/web/package-lock.json` | `npm --prefix web update` |
+| GitHub Actions | `/.github/workflows` | Pin updated full commit SHAs with release comment |
+| Docker | `/docker/postgres/Dockerfile` | Pin updated tag + multi-platform digest |
 
 GitHub Actions use full commit SHAs with a release comment. Docker bases in
 `docker/postgres/Dockerfile` use a readable tag plus an immutable multi-platform digest. Tool
 versions such as Node, `uv`, and OpenSpec are exact. Keep the tag/version when updating a
-digest or SHA so reviewers can identify the intended release and Dependabot can continue
-proposing updates.
+digest or SHA so reviewers can identify the intended release.
 
 ## Vulnerability policy
 
@@ -61,9 +61,8 @@ ecosystem, package, exact version, introduction and review-by dates, concrete re
 Python has one dated compatibility tuple in `config/dependency_policy.json`
 (`python-typing-toolchain`, reviewed by `2027-03-31`): `ty==0.0.15`, `pyshp==3.0.3`, and
 `sqlalchemy==2.0.46`. This is not a vulnerability hold: it preserves the mandatory `uv run ty check`
-type gate while carrying zero known advisories. Dependabot is not allowed to ignore these
-packages, and the local runner tests removal in an isolated environment so the hold fails
-policy once an unpinned resolution passes `uv run ty check`.
+type gate while carrying zero known advisories. The local runner tests removal in an isolated
+environment so the hold fails policy once an unpinned resolution passes `uv run ty check`.
 
 ## Local reproduction
 

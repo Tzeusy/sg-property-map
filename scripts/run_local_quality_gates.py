@@ -26,7 +26,6 @@ CONDITIONAL_SELECTIONS = ("specs", "shape", "static_public", "browser")
 
 GATE_POLICY_PATHS = (
     ".github/workflows/ci.yml",
-    ".github/dependabot.yml",
     "config/dependency_policy.json",
     "scripts/run_local_quality_gates.py",
     "scripts/prepare_local_test_database.py",

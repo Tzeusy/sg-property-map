@@ -3,7 +3,7 @@
 # requires-python = ">=3.12"
 # dependencies = ["pyyaml>=6.0"]
 # ///
-"""Validate dependency automation, immutable pins, reports, and override hygiene."""
+"""Validate immutable pins, dependency reports, and override hygiene."""
 
 from __future__ import annotations
 
@@ -21,16 +21,11 @@ from typing import Any
 
 import yaml
 
-DEPENDABOT_PATH = Path(".github/dependabot.yml")
 CI_WORKFLOW_PATH = Path(".github/workflows/ci.yml")
 POLICY_PATH = Path("config/dependency_policy.json")
 WEB_PACKAGE_PATH = Path("web/package.json")
 WEB_LOCK_PATH = Path("web/package-lock.json")
 
-REQUIRED_ECOSYSTEMS = frozenset({"uv", "npm", "github-actions", "docker"})
-REQUIRED_BROWSER_DATA_PACKAGES = frozenset(
-    {"browserslist", "caniuse-lite", "update-browserslist-db"}
-)
 ACTION_SHA_PATTERN = re.compile(r"^[0-9a-f]{40}$")
 DIGEST_PATTERN = re.compile(r"@sha256:[0-9a-f]{64}$")
 SEMVER_PATTERN = re.compile(r"^\d+\.\d+\.\d+$")
@@ -72,63 +67,6 @@ def _iter_steps(workflow: Mapping[Any, Any]) -> list[Mapping[Any, Any]]:
         for job in _mapping(workflow.get("jobs")).values()
         for step in _sequence(_mapping(job).get("steps"))
     ]
-
-
-def _validate_dependabot(root: Path) -> list[str]:
-    errors: list[str] = []
-    path = root / DEPENDABOT_PATH
-    try:
-        config = _mapping(_load_yaml(path))
-    except (OSError, ValueError, yaml.YAMLError) as exc:
-        return [f"Unable to load Dependabot configuration: {exc}"]
-
-    updates = [_mapping(update) for update in _sequence(config.get("updates"))]
-    ecosystems = {str(update.get("package-ecosystem", "")) for update in updates}
-    for ecosystem in sorted(REQUIRED_ECOSYSTEMS - ecosystems):
-        errors.append(f"Dependabot must cover the {ecosystem} package ecosystem")
-
-    for update in updates:
-        ecosystem = str(update.get("package-ecosystem", ""))
-        groups = _mapping(update.get("groups"))
-        if ecosystem in REQUIRED_ECOSYSTEMS and not groups:
-            errors.append(f"Dependabot {ecosystem} updates must define a grouped PR policy")
-        schedule = _mapping(update.get("schedule"))
-        if schedule.get("interval") not in {"weekly", "monthly"}:
-            errors.append(f"Dependabot {ecosystem} updates must use a reviewable cadence")
-
-    npm_updates = [update for update in updates if update.get("package-ecosystem") == "npm"]
-    if len(npm_updates) != 1 or npm_updates[0].get("directory") != "/web":
-        errors.append("Dependabot npm updates must target the canonical /web lockfile")
-    elif npm_updates:
-        browser_group = _mapping(
-            _mapping(npm_updates[0].get("groups")).get("browser-compatibility-data")
-        )
-        patterns = {str(pattern) for pattern in _sequence(browser_group.get("patterns"))}
-        missing = REQUIRED_BROWSER_DATA_PACKAGES - patterns
-        if missing:
-            errors.append(
-                "Dependabot browser compatibility group must refresh " + ", ".join(sorted(missing))
-            )
-
-    for ecosystem in ("uv", "github-actions"):
-        ecosystem_updates = [
-            update for update in updates if update.get("package-ecosystem") == ecosystem
-        ]
-        if len(ecosystem_updates) != 1 or ecosystem_updates[0].get("directory") != "/":
-            errors.append(
-                f"Dependabot {ecosystem} updates must target the canonical repository root"
-            )
-
-    docker_directories = {
-        str(update.get("directory"))
-        for update in updates
-        if update.get("package-ecosystem") == "docker"
-    }
-    for directory in ("/docker/postgres",):
-        if directory not in docker_directories:
-            errors.append(f"Dependabot Docker updates must cover {directory}")
-
-    return errors
 
 
 def _validate_action_and_tool_pins(root: Path) -> list[str]:
@@ -280,8 +218,7 @@ def _validate_compatibility_constraints(root: Path, today: date) -> list[str]:
         policy = _mapping(_load_json(root / POLICY_PATH))
         pyproject = _mapping(tomllib.loads((root / "pyproject.toml").read_text(encoding="utf-8")))
         web_package = _mapping(_load_json(root / WEB_PACKAGE_PATH))
-        dependabot = _mapping(_load_yaml(root / DEPENDABOT_PATH))
-    except (OSError, ValueError, tomllib.TOMLDecodeError, yaml.YAMLError) as exc:
+    except (OSError, ValueError, tomllib.TOMLDecodeError) as exc:
         return [f"Unable to load compatibility constraints: {exc}"]
 
     errors: list[str] = []
@@ -372,18 +309,6 @@ def _validate_compatibility_constraints(root: Path, today: date) -> list[str]:
                     f"web/package.json ({version})"
                 )
 
-    ignored_packages = {
-        (str(_mapping(update).get("package-ecosystem", "")), dependency_name)
-        for update in _sequence(dependabot.get("updates"))
-        for ignored in _sequence(_mapping(update).get("ignore"))
-        for dependency_name in [str(_mapping(ignored).get("dependency-name", ""))]
-        if dependency_name
-    }
-    for ecosystem, package in sorted(constrained_packages & ignored_packages):
-        errors.append(
-            f"Dependabot must surface {ecosystem} compatibility constraint {package} "
-            "for review, not ignore it"
-        )
     return errors
 
 
@@ -413,7 +338,6 @@ def validate_repository(root: Path, *, today: date | None = None) -> list[str]:
 
     effective_today = today or datetime.now(UTC).date()
     errors: list[str] = []
-    errors.extend(_validate_dependabot(root))
     errors.extend(_validate_action_and_tool_pins(root))
     errors.extend(_validate_image_pins(root))
     errors.extend(_validate_override_policy(root, effective_today))

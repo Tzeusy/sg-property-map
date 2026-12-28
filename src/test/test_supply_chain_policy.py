@@ -10,7 +10,6 @@ from pathlib import Path
 from typing import Any, cast
 
 import pytest
-import yaml
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO_ROOT))
@@ -22,7 +21,6 @@ from scripts.check_supply_chain_policy import (  # noqa: E402
 )
 
 POLICY_PATHS = (
-    ".github/dependabot.yml",
     ".github/workflows/ci.yml",
     "config/dependency_policy.json",
     "web/package.json",
@@ -515,44 +513,6 @@ def test_unpinned_base_image_is_rejected(tmp_path: Path) -> None:
     dockerfile.write_text("\n".join(unpinned) + "\n", encoding="utf-8")
 
     assert any("digest-pinned" in error for error in validate_repository(root))
-
-
-def test_each_dependency_ecosystem_is_grouped(tmp_path: Path) -> None:
-    root = _copy_policy_fixture(tmp_path)
-    dependabot_path = root / ".github/dependabot.yml"
-    dependabot = yaml.safe_load(dependabot_path.read_text(encoding="utf-8"))
-    dependabot["updates"] = [
-        update for update in dependabot["updates"] if update["package-ecosystem"] != "uv"
-    ]
-    dependabot_path.write_text(yaml.safe_dump(dependabot, sort_keys=False), encoding="utf-8")
-
-    assert any("uv" in error and "Dependabot" in error for error in validate_repository(root))
-
-
-def test_python_updates_must_target_the_repository_root(tmp_path: Path) -> None:
-    root = _copy_policy_fixture(tmp_path)
-    dependabot_path = root / ".github/dependabot.yml"
-    dependabot = yaml.safe_load(dependabot_path.read_text(encoding="utf-8"))
-    uv_update = next(
-        update for update in dependabot["updates"] if update["package-ecosystem"] == "uv"
-    )
-    uv_update["directory"] = "/src"
-    dependabot_path.write_text(yaml.safe_dump(dependabot, sort_keys=False), encoding="utf-8")
-
-    assert any("canonical repository root" in error for error in validate_repository(root))
-
-
-def test_browser_compatibility_refresh_group_is_required(tmp_path: Path) -> None:
-    root = _copy_policy_fixture(tmp_path)
-    dependabot_path = root / ".github/dependabot.yml"
-    dependabot = yaml.safe_load(dependabot_path.read_text(encoding="utf-8"))
-    npm_update = next(
-        update for update in dependabot["updates"] if update["package-ecosystem"] == "npm"
-    )
-    del npm_update["groups"]["browser-compatibility-data"]
-    dependabot_path.write_text(yaml.safe_dump(dependabot, sort_keys=False), encoding="utf-8")
-
-    assert any("browser compatibility" in error for error in validate_repository(root))
 
 
 def test_undocumented_override_is_rejected(tmp_path: Path) -> None:
